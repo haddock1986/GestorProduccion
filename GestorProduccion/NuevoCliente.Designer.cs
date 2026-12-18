@@ -1,4 +1,5 @@
-﻿namespace GestorProduccion
+﻿
+namespace GestorProduccion
 {
     partial class NuevoCliente
     {
@@ -49,70 +50,63 @@
             // 
             // txtNombre
             // 
-            this.txtNombre.Location = new System.Drawing.Point(131, 7);
-            this.txtNombre.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNombre.Location = new System.Drawing.Point(196, 11);
             this.txtNombre.Name = "txtNombre";
-            this.txtNombre.Size = new System.Drawing.Size(104, 20);
+            this.txtNombre.Size = new System.Drawing.Size(154, 26);
             this.txtNombre.TabIndex = 0;
             this.txtNombre.Text = "algo";
             this.txtNombre.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtNIF
             // 
-            this.txtNIF.Location = new System.Drawing.Point(127, 31);
-            this.txtNIF.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNIF.Location = new System.Drawing.Point(190, 48);
             this.txtNIF.Name = "txtNIF";
-            this.txtNIF.Size = new System.Drawing.Size(108, 20);
+            this.txtNIF.Size = new System.Drawing.Size(160, 26);
             this.txtNIF.TabIndex = 1;
             this.txtNIF.Text = "algo";
             this.txtNIF.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtDireccion
             // 
-            this.txtDireccion.Location = new System.Drawing.Point(127, 55);
-            this.txtDireccion.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtDireccion.Location = new System.Drawing.Point(190, 85);
             this.txtDireccion.Multiline = true;
             this.txtDireccion.Name = "txtDireccion";
-            this.txtDireccion.Size = new System.Drawing.Size(108, 60);
+            this.txtDireccion.Size = new System.Drawing.Size(160, 90);
             this.txtDireccion.TabIndex = 2;
             this.txtDireccion.Text = "calle, polígono, plaza, nº100";
             // 
             // txtCodPostal
             // 
-            this.txtCodPostal.Location = new System.Drawing.Point(127, 119);
-            this.txtCodPostal.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtCodPostal.Location = new System.Drawing.Point(190, 183);
             this.txtCodPostal.Name = "txtCodPostal";
-            this.txtCodPostal.Size = new System.Drawing.Size(108, 20);
+            this.txtCodPostal.Size = new System.Drawing.Size(160, 26);
             this.txtCodPostal.TabIndex = 3;
             this.txtCodPostal.Text = "algo";
             this.txtCodPostal.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtPoblacion
             // 
-            this.txtPoblacion.Location = new System.Drawing.Point(127, 143);
-            this.txtPoblacion.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtPoblacion.Location = new System.Drawing.Point(190, 220);
             this.txtPoblacion.Name = "txtPoblacion";
-            this.txtPoblacion.Size = new System.Drawing.Size(108, 20);
+            this.txtPoblacion.Size = new System.Drawing.Size(160, 26);
             this.txtPoblacion.TabIndex = 4;
             this.txtPoblacion.Text = "algo";
             this.txtPoblacion.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtTelefono
             // 
-            this.txtTelefono.Location = new System.Drawing.Point(127, 167);
-            this.txtTelefono.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtTelefono.Location = new System.Drawing.Point(190, 257);
             this.txtTelefono.Name = "txtTelefono";
-            this.txtTelefono.Size = new System.Drawing.Size(108, 20);
+            this.txtTelefono.Size = new System.Drawing.Size(160, 26);
             this.txtTelefono.TabIndex = 5;
             this.txtTelefono.Text = "algo";
             this.txtTelefono.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtEmail
             // 
-            this.txtEmail.Location = new System.Drawing.Point(77, 191);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtEmail.Location = new System.Drawing.Point(116, 294);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(158, 20);
+            this.txtEmail.Size = new System.Drawing.Size(235, 26);
             this.txtEmail.TabIndex = 6;
             this.txtEmail.Text = "algo@algo.com";
             this.txtEmail.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
@@ -120,80 +114,72 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(6, 8);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(9, 12);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(122, 13);
+            this.label1.Size = new System.Drawing.Size(180, 20);
             this.label1.TabIndex = 7;
             this.label1.Text = "Nombre o Razón Social:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(7, 33);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Location = new System.Drawing.Point(10, 51);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(27, 13);
+            this.label2.Size = new System.Drawing.Size(39, 20);
             this.label2.TabIndex = 8;
             this.label2.Text = "NIF:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(7, 57);
-            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label3.Location = new System.Drawing.Point(10, 88);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(55, 13);
+            this.label3.Size = new System.Drawing.Size(79, 20);
             this.label3.TabIndex = 9;
             this.label3.Text = "Dirección:";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(7, 121);
-            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label4.Location = new System.Drawing.Point(10, 186);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(75, 13);
+            this.label4.Size = new System.Drawing.Size(111, 20);
             this.label4.TabIndex = 10;
             this.label4.Text = "Código Postal:";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(7, 145);
-            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label5.Location = new System.Drawing.Point(10, 223);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(57, 13);
+            this.label5.Size = new System.Drawing.Size(82, 20);
             this.label5.TabIndex = 11;
             this.label5.Text = "Población:";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(7, 168);
-            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label6.Location = new System.Drawing.Point(10, 258);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(52, 13);
+            this.label6.Size = new System.Drawing.Size(75, 20);
             this.label6.TabIndex = 12;
             this.label6.Text = "Teléfono:";
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(7, 192);
-            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label7.Location = new System.Drawing.Point(10, 295);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(39, 13);
+            this.label7.Size = new System.Drawing.Size(57, 20);
             this.label7.TabIndex = 13;
             this.label7.Text = "E-Mail:";
             // 
             // btnCancelar
             // 
             this.btnCancelar.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnCancelar.Location = new System.Drawing.Point(134, 215);
-            this.btnCancelar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnCancelar.Location = new System.Drawing.Point(201, 331);
             this.btnCancelar.Name = "btnCancelar";
-            this.btnCancelar.Size = new System.Drawing.Size(93, 32);
+            this.btnCancelar.Size = new System.Drawing.Size(140, 49);
             this.btnCancelar.TabIndex = 14;
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
@@ -201,10 +187,9 @@
             // 
             // btnAceptar
             // 
-            this.btnAceptar.Location = new System.Drawing.Point(35, 215);
-            this.btnAceptar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAceptar.Location = new System.Drawing.Point(52, 331);
             this.btnAceptar.Name = "btnAceptar";
-            this.btnAceptar.Size = new System.Drawing.Size(93, 32);
+            this.btnAceptar.Size = new System.Drawing.Size(140, 49);
             this.btnAceptar.TabIndex = 15;
             this.btnAceptar.Text = "Registrar";
             this.btnAceptar.UseVisualStyleBackColor = true;
@@ -213,10 +198,10 @@
             // NuevoCliente
             // 
             this.AcceptButton = this.btnAceptar;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnCancelar;
-            this.ClientSize = new System.Drawing.Size(238, 257);
+            this.ClientSize = new System.Drawing.Size(357, 395);
             this.Controls.Add(this.btnAceptar);
             this.Controls.Add(this.btnCancelar);
             this.Controls.Add(this.label7);
@@ -234,7 +219,6 @@
             this.Controls.Add(this.txtNIF);
             this.Controls.Add(this.txtNombre);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "NuevoCliente";

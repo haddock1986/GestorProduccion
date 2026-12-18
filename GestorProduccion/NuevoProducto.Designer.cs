@@ -1,4 +1,5 @@
-﻿namespace GestorProduccion
+﻿
+namespace GestorProduccion
 {
     partial class NuevoProducto
     {
@@ -49,117 +50,130 @@
             // cbCliente
             // 
             this.cbCliente.FormattingEnabled = true;
-            this.cbCliente.Location = new System.Drawing.Point(100, 13);
+            this.cbCliente.Location = new System.Drawing.Point(150, 20);
+            this.cbCliente.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.cbCliente.MaxDropDownItems = 10;
             this.cbCliente.Name = "cbCliente";
-            this.cbCliente.Size = new System.Drawing.Size(152, 21);
+            this.cbCliente.Size = new System.Drawing.Size(226, 28);
             this.cbCliente.TabIndex = 0;
             // 
             // txtCodigo
             // 
-            this.txtCodigo.Location = new System.Drawing.Point(100, 41);
+            this.txtCodigo.Location = new System.Drawing.Point(150, 63);
+            this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtCodigo.Name = "txtCodigo";
-            this.txtCodigo.Size = new System.Drawing.Size(151, 20);
+            this.txtCodigo.Size = new System.Drawing.Size(224, 26);
             this.txtCodigo.TabIndex = 1;
             this.txtCodigo.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtNombre
             // 
-            this.txtNombre.Location = new System.Drawing.Point(100, 67);
+            this.txtNombre.Location = new System.Drawing.Point(150, 103);
+            this.txtNombre.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtNombre.Name = "txtNombre";
-            this.txtNombre.Size = new System.Drawing.Size(151, 20);
+            this.txtNombre.Size = new System.Drawing.Size(224, 26);
             this.txtNombre.TabIndex = 2;
             this.txtNombre.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtDescripcion
             // 
-            this.txtDescripcion.Location = new System.Drawing.Point(100, 93);
+            this.txtDescripcion.Location = new System.Drawing.Point(150, 143);
+            this.txtDescripcion.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtDescripcion.Multiline = true;
             this.txtDescripcion.Name = "txtDescripcion";
-            this.txtDescripcion.Size = new System.Drawing.Size(151, 72);
+            this.txtDescripcion.Size = new System.Drawing.Size(224, 109);
             this.txtDescripcion.TabIndex = 3;
             this.txtDescripcion.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // nudRendimiento
             // 
-            this.nudRendimiento.Location = new System.Drawing.Point(167, 172);
+            this.nudRendimiento.Location = new System.Drawing.Point(250, 265);
+            this.nudRendimiento.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.nudRendimiento.Maximum = new decimal(new int[] {
             1000000000,
             0,
             0,
             0});
             this.nudRendimiento.Name = "nudRendimiento";
-            this.nudRendimiento.Size = new System.Drawing.Size(83, 20);
+            this.nudRendimiento.Size = new System.Drawing.Size(124, 26);
             this.nudRendimiento.TabIndex = 4;
             this.nudRendimiento.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // txtPrecio
             // 
-            this.txtPrecio.Location = new System.Drawing.Point(167, 199);
+            this.txtPrecio.Location = new System.Drawing.Point(250, 306);
+            this.txtPrecio.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtPrecio.Name = "txtPrecio";
-            this.txtPrecio.Size = new System.Drawing.Size(82, 20);
+            this.txtPrecio.Size = new System.Drawing.Size(121, 26);
             this.txtPrecio.TabIndex = 5;
             this.txtPrecio.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // lCliente
             // 
             this.lCliente.AutoSize = true;
-            this.lCliente.Location = new System.Drawing.Point(12, 16);
+            this.lCliente.Location = new System.Drawing.Point(18, 25);
+            this.lCliente.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lCliente.Name = "lCliente";
-            this.lCliente.Size = new System.Drawing.Size(42, 13);
+            this.lCliente.Size = new System.Drawing.Size(62, 20);
             this.lCliente.TabIndex = 6;
             this.lCliente.Text = "Cliente:";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(12, 44);
+            this.label1.Location = new System.Drawing.Point(18, 68);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(43, 13);
+            this.label1.Size = new System.Drawing.Size(63, 20);
             this.label1.TabIndex = 7;
             this.label1.Text = "Código:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(12, 70);
+            this.label2.Location = new System.Drawing.Point(18, 108);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(53, 13);
+            this.label2.Size = new System.Drawing.Size(77, 20);
             this.label2.TabIndex = 8;
             this.label2.Text = "Producto:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(12, 96);
+            this.label3.Location = new System.Drawing.Point(18, 148);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(66, 13);
+            this.label3.Size = new System.Drawing.Size(96, 20);
             this.label3.TabIndex = 9;
             this.label3.Text = "Descripción:";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(12, 174);
+            this.label4.Location = new System.Drawing.Point(18, 268);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(69, 13);
+            this.label4.Size = new System.Drawing.Size(99, 20);
             this.label4.TabIndex = 10;
             this.label4.Text = "Piezas/Hora:";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(12, 202);
+            this.label5.Location = new System.Drawing.Point(18, 311);
+            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(145, 13);
+            this.label5.Size = new System.Drawing.Size(207, 20);
             this.label5.TabIndex = 11;
             this.label5.Text = "Precio/Unidad (ej. \"1,2555\"):";
             // 
             // btnCancelar
             // 
-            this.btnCancelar.Location = new System.Drawing.Point(137, 226);
+            this.btnCancelar.Location = new System.Drawing.Point(206, 348);
+            this.btnCancelar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnCancelar.Name = "btnCancelar";
-            this.btnCancelar.Size = new System.Drawing.Size(111, 41);
+            this.btnCancelar.Size = new System.Drawing.Size(166, 63);
             this.btnCancelar.TabIndex = 12;
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
@@ -167,9 +181,10 @@
             // 
             // btnAceptar
             // 
-            this.btnAceptar.Location = new System.Drawing.Point(20, 226);
+            this.btnAceptar.Location = new System.Drawing.Point(30, 348);
+            this.btnAceptar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnAceptar.Name = "btnAceptar";
-            this.btnAceptar.Size = new System.Drawing.Size(111, 41);
+            this.btnAceptar.Size = new System.Drawing.Size(166, 63);
             this.btnAceptar.TabIndex = 13;
             this.btnAceptar.Text = "Aceptar";
             this.btnAceptar.UseVisualStyleBackColor = true;
@@ -177,9 +192,9 @@
             // 
             // NuevoProducto
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(264, 278);
+            this.ClientSize = new System.Drawing.Size(396, 428);
             this.Controls.Add(this.btnAceptar);
             this.Controls.Add(this.btnCancelar);
             this.Controls.Add(this.label5);
@@ -196,6 +211,7 @@
             this.Controls.Add(this.cbCliente);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "NuevoProducto";

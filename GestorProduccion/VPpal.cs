@@ -1,12 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
+
 using System.Data;
 using System.Data.SqlClient;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+
 using System.Windows.Forms;
 
 namespace GestorProduccion
@@ -646,6 +643,18 @@ namespace GestorProduccion
             conn.Close();
             NuevoParteTrabajo nuevoParteTrabajo = new NuevoParteTrabajo();
             nuevoParteTrabajo.Visible = true;
+        }
+
+        private void tsmiSobrePrograma_Click(object sender, EventArgs e)
+        {
+            SobrePrograma sobrePrograma = new SobrePrograma();
+            sobrePrograma.Visible = true;
+        }
+
+        private void tsmiSobreAutor_Click(object sender, EventArgs e)
+        {
+            SobreAutor sobreAutor = new SobreAutor();
+            sobreAutor.Visible = true;
         }
     }
 }
