@@ -103,6 +103,7 @@
             this.button1.TabIndex = 6;
             this.button1.Text = "Aceptar Y Salir";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // label4
             // 
@@ -120,10 +121,10 @@
             this.listBox1.HorizontalScrollbar = true;
             this.listBox1.ItemHeight = 20;
             this.listBox1.Items.AddRange(new object[] {
-            "Pablo Luis Blanco Cervilla (Base y Idioma Castellano)"});
-            this.listBox1.Location = new System.Drawing.Point(136, 195);
+            "Autor (Base del Programa y Idioma Castellano)"});
+            this.listBox1.Location = new System.Drawing.Point(16, 235);
             this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(310, 184);
+            this.listBox1.Size = new System.Drawing.Size(430, 144);
             this.listBox1.Sorted = true;
             this.listBox1.TabIndex = 8;
             // 

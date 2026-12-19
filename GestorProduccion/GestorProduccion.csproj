@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -49,6 +49,9 @@
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>Icono.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
@@ -110,6 +113,12 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Info_Ayuda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Info_Ayuda.Designer.cs">
+      <DependentUpon>Info_Ayuda.cs</DependentUpon>
+    </Compile>
     <Compile Include="ModificarCliente.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -160,6 +169,12 @@
     </Compile>
     <Compile Include="ParteTrabajo.cs" />
     <Compile Include="RendimientoPrima.cs" />
+    <Compile Include="SeleccionPreviaParteTrabajo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeleccionPreviaParteTrabajo.Designer.cs">
+      <DependentUpon>SeleccionPreviaParteTrabajo.cs</DependentUpon>
+    </Compile>
     <Compile Include="SobreAutor.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -183,6 +198,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Info_Ayuda.resx">
+      <DependentUpon>Info_Ayuda.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ModificarCliente.resx">
       <DependentUpon>ModificarCliente.cs</DependentUpon>
     </EmbeddedResource>
@@ -207,11 +225,17 @@
     <EmbeddedResource Include="NuevoTrabajador.resx">
       <DependentUpon>NuevoTrabajador.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="SeleccionPreviaParteTrabajo.resx">
+      <DependentUpon>SeleccionPreviaParteTrabajo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="SobreAutor.resx">
       <DependentUpon>SobreAutor.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SobrePrograma.resx">
       <DependentUpon>SobrePrograma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VPpal.es-ES.resx">
+      <DependentUpon>VPpal.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="VPpal.resx">
       <DependentUpon>VPpal.cs</DependentUpon>
@@ -249,6 +273,9 @@
     <Content Include="Iconos\AlbaranConsultaNumero.png" />
     <Content Include="Iconos\AlbaranNuevo.png" />
     <Content Include="Iconos\Autor.png" />
+    <Content Include="Iconos\BalanceAnual.png" />
+    <Content Include="Iconos\BalanceMensual.png" />
+    <Content Include="Iconos\BalanceTrimestral.png" />
     <Content Include="Iconos\ConsultaAnual.png" />
     <Content Include="Iconos\ConsultaDia.png" />
     <Content Include="Iconos\ConsultaMensual.png" />
@@ -257,6 +284,7 @@
     <Content Include="Iconos\DB.png" />
     <Content Include="Iconos\EditarParte.png" />
     <Content Include="Iconos\EditarTrabajador.png" />
+    <Content Include="Iconos\FacturaGastos.png" />
     <Content Include="Iconos\FacturaNueva.png" />
     <Content Include="Iconos\Icono.ico" />
     <Content Include="Iconos\informacion.png" />
@@ -265,7 +293,16 @@
     <Content Include="Iconos\NuevoTrabajador.png" />
     <Content Include="Iconos\ParteNuevo.png" />
     <Content Include="Iconos\Programa.png" />
+    <Content Include="Iconos\Rechazo.png" />
     <Content Include="Iconos\Salir.png" />
+    <Content Include="SplashImagen.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SQL\Cliente.sql" />
+    <Content Include="SQL\Parte de Trabajo.sql" />
+    <Content Include="SQL\Producto.sql" />
+    <Content Include="SQL\Rendimiento.sql" />
+    <Content Include="SQL\Trabajador.sql" />
   </ItemGroup>
   <ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.8">
@@ -279,8 +316,6 @@
       <Install>false</Install>
     </BootstrapperPackage>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="SQL\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

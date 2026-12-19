@@ -31,23 +31,10 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModificarParteTrabajo));
             this.dgvParteTrabajo = new System.Windows.Forms.DataGridView();
-            this.idDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreTrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.apellido1TrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.apellido2TrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.fechaDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreClienteDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.codigoProductoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreProductoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.piezasDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.tiempoInvertidoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colEliminarTarea = new System.Windows.Forms.DataGridViewLinkColumn();
             this.parteTrabajoBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.PanelOpciones = new System.Windows.Forms.Panel();
-            this.cbTrabajador = new System.Windows.Forms.ComboBox();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.dtpFecha = new System.Windows.Forms.DateTimePicker();
             this.cbCliente = new System.Windows.Forms.ComboBox();
             this.cbProducto = new System.Windows.Forms.ComboBox();
             this.label1 = new System.Windows.Forms.Label();
@@ -65,6 +52,19 @@
             this.txtRendimiento = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
             this.btnSalir = new System.Windows.Forms.Button();
+            this.dtpFecha = new System.Windows.Forms.TextBox();
+            this.cbTrabajador = new System.Windows.Forms.TextBox();
+            this.idDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreTrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.apellido1TrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.apellido2TrabajadorDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.fechaDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreClienteDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.codigoProductoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreProductoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.piezasDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.tiempoInvertidoDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colEliminarTarea = new System.Windows.Forms.DataGridViewLinkColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvParteTrabajo)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.parteTrabajoBindingSource)).BeginInit();
             this.PanelOpciones.SuspendLayout();
@@ -101,106 +101,6 @@
             this.dgvParteTrabajo.TabIndex = 0;
             this.dgvParteTrabajo.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvParte_CellContentClick);
             // 
-            // idDataGridViewTextBoxColumn
-            // 
-            this.idDataGridViewTextBoxColumn.DataPropertyName = "id";
-            this.idDataGridViewTextBoxColumn.HeaderText = "ID";
-            this.idDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
-            this.idDataGridViewTextBoxColumn.ReadOnly = true;
-            this.idDataGridViewTextBoxColumn.Width = 40;
-            // 
-            // nombreTrabajadorDataGridViewTextBoxColumn
-            // 
-            this.nombreTrabajadorDataGridViewTextBoxColumn.DataPropertyName = "nombreTrabajador";
-            this.nombreTrabajadorDataGridViewTextBoxColumn.HeaderText = "Nombre del Trabajador";
-            this.nombreTrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.nombreTrabajadorDataGridViewTextBoxColumn.Name = "nombreTrabajadorDataGridViewTextBoxColumn";
-            this.nombreTrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
-            this.nombreTrabajadorDataGridViewTextBoxColumn.Width = 80;
-            // 
-            // apellido1TrabajadorDataGridViewTextBoxColumn
-            // 
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.DataPropertyName = "apellido1Trabajador";
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.HeaderText = "1er Apellido";
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.Name = "apellido1TrabajadorDataGridViewTextBoxColumn";
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
-            this.apellido1TrabajadorDataGridViewTextBoxColumn.Width = 80;
-            // 
-            // apellido2TrabajadorDataGridViewTextBoxColumn
-            // 
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.DataPropertyName = "apellido2Trabajador";
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.HeaderText = "2º Apellido";
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.Name = "apellido2TrabajadorDataGridViewTextBoxColumn";
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
-            this.apellido2TrabajadorDataGridViewTextBoxColumn.Width = 80;
-            // 
-            // fechaDataGridViewTextBoxColumn
-            // 
-            this.fechaDataGridViewTextBoxColumn.DataPropertyName = "fecha";
-            this.fechaDataGridViewTextBoxColumn.HeaderText = "Fecha";
-            this.fechaDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.fechaDataGridViewTextBoxColumn.Name = "fechaDataGridViewTextBoxColumn";
-            this.fechaDataGridViewTextBoxColumn.ReadOnly = true;
-            this.fechaDataGridViewTextBoxColumn.Width = 70;
-            // 
-            // nombreClienteDataGridViewTextBoxColumn
-            // 
-            this.nombreClienteDataGridViewTextBoxColumn.DataPropertyName = "nombreCliente";
-            this.nombreClienteDataGridViewTextBoxColumn.HeaderText = "Cliente";
-            this.nombreClienteDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.nombreClienteDataGridViewTextBoxColumn.Name = "nombreClienteDataGridViewTextBoxColumn";
-            this.nombreClienteDataGridViewTextBoxColumn.ReadOnly = true;
-            this.nombreClienteDataGridViewTextBoxColumn.Width = 80;
-            // 
-            // codigoProductoDataGridViewTextBoxColumn
-            // 
-            this.codigoProductoDataGridViewTextBoxColumn.DataPropertyName = "codigoProducto";
-            this.codigoProductoDataGridViewTextBoxColumn.HeaderText = "Código Producto";
-            this.codigoProductoDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.codigoProductoDataGridViewTextBoxColumn.Name = "codigoProductoDataGridViewTextBoxColumn";
-            this.codigoProductoDataGridViewTextBoxColumn.ReadOnly = true;
-            this.codigoProductoDataGridViewTextBoxColumn.Width = 90;
-            // 
-            // nombreProductoDataGridViewTextBoxColumn
-            // 
-            this.nombreProductoDataGridViewTextBoxColumn.DataPropertyName = "nombreProducto";
-            this.nombreProductoDataGridViewTextBoxColumn.HeaderText = "Producto";
-            this.nombreProductoDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.nombreProductoDataGridViewTextBoxColumn.Name = "nombreProductoDataGridViewTextBoxColumn";
-            this.nombreProductoDataGridViewTextBoxColumn.ReadOnly = true;
-            this.nombreProductoDataGridViewTextBoxColumn.Width = 90;
-            // 
-            // piezasDataGridViewTextBoxColumn
-            // 
-            this.piezasDataGridViewTextBoxColumn.DataPropertyName = "piezas";
-            this.piezasDataGridViewTextBoxColumn.HeaderText = "Piezas Realizadas";
-            this.piezasDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.piezasDataGridViewTextBoxColumn.Name = "piezasDataGridViewTextBoxColumn";
-            this.piezasDataGridViewTextBoxColumn.ReadOnly = true;
-            this.piezasDataGridViewTextBoxColumn.Width = 70;
-            // 
-            // tiempoInvertidoDataGridViewTextBoxColumn
-            // 
-            this.tiempoInvertidoDataGridViewTextBoxColumn.DataPropertyName = "tiempoInvertido";
-            this.tiempoInvertidoDataGridViewTextBoxColumn.HeaderText = "Tiempo Invertido";
-            this.tiempoInvertidoDataGridViewTextBoxColumn.MinimumWidth = 10;
-            this.tiempoInvertidoDataGridViewTextBoxColumn.Name = "tiempoInvertidoDataGridViewTextBoxColumn";
-            this.tiempoInvertidoDataGridViewTextBoxColumn.ReadOnly = true;
-            this.tiempoInvertidoDataGridViewTextBoxColumn.Width = 50;
-            // 
-            // colEliminarTarea
-            // 
-            this.colEliminarTarea.HeaderText = "Eliminar";
-            this.colEliminarTarea.MinimumWidth = 10;
-            this.colEliminarTarea.Name = "colEliminarTarea";
-            this.colEliminarTarea.ReadOnly = true;
-            this.colEliminarTarea.Text = "Eliminar";
-            this.colEliminarTarea.UseColumnTextForLinkValue = true;
-            this.colEliminarTarea.Width = 90;
-            // 
             // parteTrabajoBindingSource
             // 
             this.parteTrabajoBindingSource.DataSource = typeof(GestorProduccion.ParteTrabajo);
@@ -209,24 +109,14 @@
             // 
             this.PanelOpciones.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.PanelOpciones.Controls.Add(this.cbTrabajador);
+            this.PanelOpciones.Controls.Add(this.dtpFecha);
             this.PanelOpciones.Controls.Add(this.label4);
             this.PanelOpciones.Controls.Add(this.label3);
-            this.PanelOpciones.Controls.Add(this.dtpFecha);
             this.PanelOpciones.Location = new System.Drawing.Point(20, 392);
             this.PanelOpciones.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.PanelOpciones.Name = "PanelOpciones";
             this.PanelOpciones.Size = new System.Drawing.Size(365, 124);
             this.PanelOpciones.TabIndex = 1;
-            // 
-            // cbTrabajador
-            // 
-            this.cbTrabajador.Enabled = false;
-            this.cbTrabajador.FormattingEnabled = true;
-            this.cbTrabajador.Location = new System.Drawing.Point(12, 75);
-            this.cbTrabajador.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.cbTrabajador.Name = "cbTrabajador";
-            this.cbTrabajador.Size = new System.Drawing.Size(344, 28);
-            this.cbTrabajador.TabIndex = 8;
             // 
             // label4
             // 
@@ -234,9 +124,9 @@
             this.label4.Location = new System.Drawing.Point(4, 50);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(204, 20);
+            this.label4.Size = new System.Drawing.Size(162, 20);
             this.label4.TabIndex = 7;
-            this.label4.Text = "2º - Seleccionar Trabajador:";
+            this.label4.Text = "Operario / Trabajador:";
             // 
             // label3
             // 
@@ -244,20 +134,9 @@
             this.label3.Location = new System.Drawing.Point(4, 10);
             this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(173, 20);
+            this.label3.Size = new System.Drawing.Size(58, 20);
             this.label3.TabIndex = 6;
-            this.label3.Text = "1º - Seleccionar Fecha:";
-            // 
-            // dtpFecha
-            // 
-            this.dtpFecha.CustomFormat = "dd/MM/yyyy";
-            this.dtpFecha.Enabled = false;
-            this.dtpFecha.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpFecha.Location = new System.Drawing.Point(215, 7);
-            this.dtpFecha.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.dtpFecha.Name = "dtpFecha";
-            this.dtpFecha.Size = new System.Drawing.Size(141, 26);
-            this.dtpFecha.TabIndex = 5;
+            this.label3.Text = "Fecha:";
             // 
             // cbCliente
             // 
@@ -453,6 +332,124 @@
             this.btnSalir.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnSalir.UseVisualStyleBackColor = true;
             // 
+            // dtpFecha
+            // 
+            this.dtpFecha.Enabled = false;
+            this.dtpFecha.Location = new System.Drawing.Point(199, 7);
+            this.dtpFecha.Name = "dtpFecha";
+            this.dtpFecha.Size = new System.Drawing.Size(147, 26);
+            this.dtpFecha.TabIndex = 8;
+            this.dtpFecha.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // cbTrabajador
+            // 
+            this.cbTrabajador.Enabled = false;
+            this.cbTrabajador.Location = new System.Drawing.Point(8, 74);
+            this.cbTrabajador.Name = "cbTrabajador";
+            this.cbTrabajador.Size = new System.Drawing.Size(338, 26);
+            this.cbTrabajador.TabIndex = 9;
+            this.cbTrabajador.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // idDataGridViewTextBoxColumn
+            // 
+            this.idDataGridViewTextBoxColumn.DataPropertyName = "id";
+            this.idDataGridViewTextBoxColumn.HeaderText = "ID";
+            this.idDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
+            this.idDataGridViewTextBoxColumn.ReadOnly = true;
+            this.idDataGridViewTextBoxColumn.Width = 40;
+            // 
+            // nombreTrabajadorDataGridViewTextBoxColumn
+            // 
+            this.nombreTrabajadorDataGridViewTextBoxColumn.DataPropertyName = "nombreTrabajador";
+            this.nombreTrabajadorDataGridViewTextBoxColumn.HeaderText = "Nombre del Trabajador";
+            this.nombreTrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.nombreTrabajadorDataGridViewTextBoxColumn.Name = "nombreTrabajadorDataGridViewTextBoxColumn";
+            this.nombreTrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
+            this.nombreTrabajadorDataGridViewTextBoxColumn.Width = 80;
+            // 
+            // apellido1TrabajadorDataGridViewTextBoxColumn
+            // 
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.DataPropertyName = "apellido1Trabajador";
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.HeaderText = "1er Apellido";
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.Name = "apellido1TrabajadorDataGridViewTextBoxColumn";
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
+            this.apellido1TrabajadorDataGridViewTextBoxColumn.Width = 80;
+            // 
+            // apellido2TrabajadorDataGridViewTextBoxColumn
+            // 
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.DataPropertyName = "apellido2Trabajador";
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.HeaderText = "2º Apellido";
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.Name = "apellido2TrabajadorDataGridViewTextBoxColumn";
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.ReadOnly = true;
+            this.apellido2TrabajadorDataGridViewTextBoxColumn.Width = 80;
+            // 
+            // fechaDataGridViewTextBoxColumn
+            // 
+            this.fechaDataGridViewTextBoxColumn.DataPropertyName = "fecha";
+            this.fechaDataGridViewTextBoxColumn.HeaderText = "Fecha";
+            this.fechaDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.fechaDataGridViewTextBoxColumn.Name = "fechaDataGridViewTextBoxColumn";
+            this.fechaDataGridViewTextBoxColumn.ReadOnly = true;
+            this.fechaDataGridViewTextBoxColumn.Width = 70;
+            // 
+            // nombreClienteDataGridViewTextBoxColumn
+            // 
+            this.nombreClienteDataGridViewTextBoxColumn.DataPropertyName = "nombreCliente";
+            this.nombreClienteDataGridViewTextBoxColumn.HeaderText = "Cliente";
+            this.nombreClienteDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.nombreClienteDataGridViewTextBoxColumn.Name = "nombreClienteDataGridViewTextBoxColumn";
+            this.nombreClienteDataGridViewTextBoxColumn.ReadOnly = true;
+            this.nombreClienteDataGridViewTextBoxColumn.Width = 80;
+            // 
+            // codigoProductoDataGridViewTextBoxColumn
+            // 
+            this.codigoProductoDataGridViewTextBoxColumn.DataPropertyName = "codigoProducto";
+            this.codigoProductoDataGridViewTextBoxColumn.HeaderText = "Código Producto";
+            this.codigoProductoDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.codigoProductoDataGridViewTextBoxColumn.Name = "codigoProductoDataGridViewTextBoxColumn";
+            this.codigoProductoDataGridViewTextBoxColumn.ReadOnly = true;
+            this.codigoProductoDataGridViewTextBoxColumn.Width = 90;
+            // 
+            // nombreProductoDataGridViewTextBoxColumn
+            // 
+            this.nombreProductoDataGridViewTextBoxColumn.DataPropertyName = "nombreProducto";
+            this.nombreProductoDataGridViewTextBoxColumn.HeaderText = "Producto";
+            this.nombreProductoDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.nombreProductoDataGridViewTextBoxColumn.Name = "nombreProductoDataGridViewTextBoxColumn";
+            this.nombreProductoDataGridViewTextBoxColumn.ReadOnly = true;
+            this.nombreProductoDataGridViewTextBoxColumn.Width = 90;
+            // 
+            // piezasDataGridViewTextBoxColumn
+            // 
+            this.piezasDataGridViewTextBoxColumn.DataPropertyName = "piezas";
+            this.piezasDataGridViewTextBoxColumn.HeaderText = "Piezas Realizadas";
+            this.piezasDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.piezasDataGridViewTextBoxColumn.Name = "piezasDataGridViewTextBoxColumn";
+            this.piezasDataGridViewTextBoxColumn.ReadOnly = true;
+            this.piezasDataGridViewTextBoxColumn.Width = 90;
+            // 
+            // tiempoInvertidoDataGridViewTextBoxColumn
+            // 
+            this.tiempoInvertidoDataGridViewTextBoxColumn.DataPropertyName = "tiempoInvertido";
+            this.tiempoInvertidoDataGridViewTextBoxColumn.HeaderText = "Tiempo Invertido";
+            this.tiempoInvertidoDataGridViewTextBoxColumn.MinimumWidth = 10;
+            this.tiempoInvertidoDataGridViewTextBoxColumn.Name = "tiempoInvertidoDataGridViewTextBoxColumn";
+            this.tiempoInvertidoDataGridViewTextBoxColumn.ReadOnly = true;
+            this.tiempoInvertidoDataGridViewTextBoxColumn.Width = 90;
+            // 
+            // colEliminarTarea
+            // 
+            this.colEliminarTarea.HeaderText = "Eliminar";
+            this.colEliminarTarea.MinimumWidth = 10;
+            this.colEliminarTarea.Name = "colEliminarTarea";
+            this.colEliminarTarea.ReadOnly = true;
+            this.colEliminarTarea.Text = "Eliminar";
+            this.colEliminarTarea.UseColumnTextForLinkValue = true;
+            this.colEliminarTarea.Width = 90;
+            // 
             // ModificarParteTrabajo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
@@ -492,10 +489,8 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.ComboBox cbProducto;
-        private System.Windows.Forms.DateTimePicker dtpFecha;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.ComboBox cbTrabajador;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.NumericUpDown nudCantidadPiezas;
         private System.Windows.Forms.Label label6;
@@ -510,6 +505,9 @@
         private System.Windows.Forms.TextBox txtProducto;
         private System.Windows.Forms.DataGridView dgvParteTrabajo;
         private System.Windows.Forms.BindingSource parteTrabajoBindingSource;
+        private System.Windows.Forms.Button btnSalir;
+        private System.Windows.Forms.TextBox dtpFecha;
+        private System.Windows.Forms.TextBox cbTrabajador;
         private System.Windows.Forms.DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn nombreTrabajadorDataGridViewTextBoxColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn apellido1TrabajadorDataGridViewTextBoxColumn;
@@ -521,6 +519,5 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn piezasDataGridViewTextBoxColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn tiempoInvertidoDataGridViewTextBoxColumn;
         private System.Windows.Forms.DataGridViewLinkColumn colEliminarTarea;
-        private System.Windows.Forms.Button btnSalir;
     }
 }

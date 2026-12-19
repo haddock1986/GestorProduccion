@@ -22,7 +22,7 @@ namespace GestorProduccion
         public static DataGridView DgvProductos { get; private set; }
         public static DataGridView DgvTrabajadores { get; private set; }
 
-        public static SqlConnection conn = new SqlConnection("Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\\GestorDB.mdf;Integrated Security=True");
+        public static SqlConnection conn = new SqlConnection("server=localhost;port=3306;database=GestorDB;user id=root;password=H@ddockheimKapitein40105010;sslmode=None;");
 
         public static void insertarCliente(Cliente cliente)
         {
@@ -30,7 +30,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = @"INSERT INTO clientes (nombre, nif, direccion, codPostal, poblacion, telefono, email)
+                string query = @"INSERT INTO cliente (nombre, nif, direccion, codPostal, poblacion, telefono, email)
                             VALUES (@nombre, @nif, @direccion, @codPostal, @poblacion, @telefono, @email)";
 
                 SqlParameter nombreParameter = new SqlParameter();
@@ -93,7 +93,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = "SELECT nombre FROM clientes";
+                string query = "SELECT nombre FROM cliente";
                 SqlCommand command = new SqlCommand(query, conn);
                 SqlDataReader reader = command.ExecuteReader();
                 while (reader.Read())
@@ -116,7 +116,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = @"UPDATE clientes 
+                string query = @"UPDATE cliente
                                 SET nombre = @nombre, 
                                 nif = @nif, 
                                 direccion = @direccion, 
@@ -187,7 +187,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"DELETE FROM clientes WHERE Id = @id";
+                string query = @"DELETE FROM cliente WHERE Id = @id";
                 SqlParameter nombreClienteParameter = new SqlParameter("@id", ID);
                 SqlCommand command = new SqlCommand(query, conn);
                 command.Parameters.Add(nombreClienteParameter);
@@ -202,7 +202,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"DELETE FROM productos WHERE nombreCliente = @nombreCliente";
+                string query = @"DELETE FROM producto WHERE nombreCliente = @nombreCliente";
                 SqlParameter nombreClienteParameter = new SqlParameter("@nombreCliente", nombreCliente);
                 SqlCommand command = new SqlCommand(query, conn);
                 command.Parameters.Add(nombreClienteParameter);
@@ -220,7 +220,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = "SELECT * FROM clientes";
+                string query = "SELECT * FROM cliente";
 
                 SqlCommand command = new SqlCommand(query, conn);
 
@@ -255,7 +255,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = @"INSERT INTO productos (nombreCliente, codigo, nombre, descripcion, rendimiento, precio)
+                string query = @"INSERT INTO producto (nombreCliente, codigo, nombre, descripcion, rendimiento, precio)
                             VALUES (@nombreCliente, @codigo, @nombre, @descripcion, @rendimiento, @precio)";
 
 
@@ -296,7 +296,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"UPDATE productos 
+                string query = @"UPDATE producto 
                                 SET nombreCliente = @nombreCliente, 
                                 codigo = @codigo, 
                                 nombre = @nombre, 
@@ -340,7 +340,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"DELETE FROM productos WHERE Id = @id";
+                string query = @"DELETE FROM producto WHERE Id = @id";
                 SqlParameter nombreClienteParameter = new SqlParameter("@id", ID);
                 SqlCommand command = new SqlCommand(query, conn);
                 command.Parameters.Add(nombreClienteParameter);
@@ -358,7 +358,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = "SELECT * FROM productos";
+                string query = "SELECT * FROM producto";
 
                 SqlCommand command = new SqlCommand(query, conn);
 
@@ -392,7 +392,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = @"INSERT INTO trabajadores (nombre, apellido1, apellido2, dni, segSocial, telefono, email)
+                string query = @"INSERT INTO trabajador (nombre, apellido1, apellido2, dni, segSocial, telefono, email)
                             VALUES (@nombre, @apellido1, @apellido2, @dni, @segSocial, @telefono, @email)";
 
                 SqlParameter nombreParameter = new SqlParameter("@nombre", trabajador.nombre);
@@ -431,7 +431,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"UPDATE trabajadores 
+                string query = @"UPDATE trabajador
                                 SET nombre = @nombre, 
                                 apellido1 = @apellido1, 
                                 apellido2 = @apellido2, 
@@ -480,7 +480,7 @@ namespace GestorProduccion
             try
             {
                 conn.Open();
-                string query = @"DELETE FROM trabajadores WHERE Id = @id";
+                string query = @"DELETE FROM trabajador WHERE Id = @id";
                 SqlParameter nombreClienteParameter = new SqlParameter("@id", ID);
                 SqlCommand command = new SqlCommand(query, conn);
                 command.Parameters.Add(nombreClienteParameter);
@@ -498,7 +498,7 @@ namespace GestorProduccion
             {
                 conn.Open();
 
-                string query = "SELECT * FROM trabajadores";
+                string query = "SELECT * FROM trabajador";
 
                 SqlCommand command = new SqlCommand(query, conn);
 
@@ -655,6 +655,12 @@ namespace GestorProduccion
         {
             SobreAutor sobreAutor = new SobreAutor();
             sobreAutor.Visible = true;
+        }
+
+        private void tsbEditarParte_Click(object sender, EventArgs e)
+        {
+            SeleccionPreviaParteTrabajo seleccionPreviaParteTrabajo = new SeleccionPreviaParteTrabajo();
+            seleccionPreviaParteTrabajo.Visible = true;
         }
     }
 }

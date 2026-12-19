@@ -11,30 +11,9 @@ namespace GestorProduccion
 {
     public partial class ModificarParteTrabajo : Form
     {
-        private void ListaTrabajadores()
-        {
-            try
-            {
-                VPpal.conn.Open();
-                List<string> listaTrabajadores = new List<string>();
-                SqlCommand cmd = new SqlCommand("SELECT * FROM trabajadores", VPpal.conn);
-                SqlDataReader dr = cmd.ExecuteReader();
-                while (dr.Read())
-                {
-                    listaTrabajadores.Add(dr["nombre"] + "," + dr["apellido1"] + "," + dr["apellido2"]);
-                }
-                cbTrabajador.DataSource = listaTrabajadores;
-                
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
-            finally
-            {
-                VPpal.conn.Close();
-            }
-        }
+        public string fecha;
+
+        public string Trabajador;
 
         private void ListaClientes()
         {
@@ -120,10 +99,10 @@ namespace GestorProduccion
             }
         }
 
-        public NuevoParteTrabajo()
+        public ModificarParteTrabajo()
         {
             InitializeComponent();
-            ListaTrabajadores();
+            RellenarParte(fecha, Trabajador);
             VPpal.conn.Close();
             ListaClientes();
             VPpal.conn.Close();
@@ -133,10 +112,9 @@ namespace GestorProduccion
             VPpal.conn.Close();
         }
 
-        private void btnBloquearFechaAndTrabajador_Click(object sender, EventArgs e)
+        private void RellenarParte(string fecha, string trabajador)
         {
-            dtpFecha.Enabled = false;
-            cbTrabajador.Enabled = false;
+            throw new NotImplementedException();
         }
 
         private void nudCantidadPiezas_ValueChanged(object sender, EventArgs e)
@@ -304,7 +282,7 @@ namespace GestorProduccion
                 VPpal.conn.Open();    
 
 
-                string queryInsertarPrima = "INSERT INTO PrimaDiaria (fecha, nombreTrabajador, apellido1Trabajador, apellido2Trabajador, Prima) VALUES (@fecha, @nombreTrabajador, @apellido1Trabajador, @apellido2Trabajador, @Prima)";
+                string queryInsertarPrima = "UPDATE PrimaDiaria SET Prima = @Prima WHERE fecha = @fecha AND nombreTrabajador = @nombreTrabajador AND apellido1Trabajador = @apellido1Trabajador AND apellido2Trabajador = @apellido2Trabajador";
                 SqlCommand cmdInsertarPrima = new SqlCommand(queryInsertarPrima, VPpal.conn);
                 cmdInsertarPrima.Parameters.AddWithValue("@fecha", dtpFecha.Text);
                 cmdInsertarPrima.Parameters.AddWithValue("@nombreTrabajador", cbTrabajador.Text.Split(',')[0]);

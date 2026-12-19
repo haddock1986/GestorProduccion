@@ -117,23 +117,724 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <metadata name="BarraMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>17, 17</value>
-  </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="tsmiConectarDB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="partesDeTrabajoToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>162, 29</value>
+  </data>
+  <data name="clientesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Clientes</value>
+  </data>
+  <data name="tsmiBuscarAlbaranXNumero.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 34</value>
+  </data>
+  <data name="facturaciónesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Fácturaciones</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ListaClientes.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator16.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="precioDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator9.Name" xml:space="preserve">
+    <value>toolStripSeparator9</value>
+  </data>
+  <data name="tsmiRegistrarProductoRechazado.Text" xml:space="preserve">
+    <value>Registrar un Rechazo de un Producto Entregado</value>
+  </data>
+  <data name="PanelPestañas.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 80</value>
+  </data>
+  <data name="tsbNuevoAlbaran.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAbVJREFUWEft10GITVEcx/EPxU42ZENYyWZmihIlWUqYxVgqU1hZWdhYKFLKgrJT
+        pKywGSzsNLOaZiWLURbIwiRia6t/nVun031v7rtn3tjMr37d7v+e/7/vO/f8z7mPDQ3WLO5W+GRZcFQt
+        4RLO9/Bj/MWpsugoCoBdZbCjruIBlnG2fNhVDcAEVvA5+Qe+4St+ZvHvOJ1yA+A+pvGr70w0ACfwNIs/
+        Se93L+az+M20bkJH8CL5NRazcZ01DOBhWmiDAHJFjag1sgYBPMICXuJdFl83gO3Ygk3YkcXXDWCQ/gvA
+        HrzCF/zBtXLAOAE24z1m0v2BdB/XXGMDOIy5NOYgPuIybhTj1gTgDQ4VvoC3uIffOJY2oOtFnWqAfXie
+        bSy541dfwX4cxyfsLupUAwzTtrQpfUizNFkOGDdAF1UDxKZzu+W8X823Um41QOx451rO/NUcx3DkVgOE
+        4kguu6BxrINhqgbYimctHdD4aJlYqBqgVtUAMQPRZs2XT1dHzposwlpVA8QM3Glps8ZTZWKhaoBopTMt
+        bdZ4Z5lYqBqgVlUAff+Y5I4avQAutrzvvo5aG2rVP3r1p+0msS8yAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn2.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsmiProductos.Text" xml:space="preserve">
+    <value>Productos</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaMensual.Name" xml:space="preserve">
+    <value>tsmiConsultaMensual</value>
+  </data>
+  <data name="&gt;&gt;emailDataGridViewTextBoxColumn1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;partesDeTrabajoToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;telefonoDataGridViewTextBoxColumn1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;trabajadorBindingSource.Type" xml:space="preserve">
+    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="tsmiModParte.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsbVisualizarParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;colModCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;partesDeTrabajoToolStripMenuItem.Name" xml:space="preserve">
+    <value>partesDeTrabajoToolStripMenuItem</value>
+  </data>
+  <data name="tsmiConsultarFacturaParaEditar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoProducto.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiBalanceTrimestral.Name" xml:space="preserve">
+    <value>tsmiBalanceTrimestral</value>
+  </data>
+  <data name="tsbNuevoTrabajador.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAfxJREFUSEut1UvITlEUxvEfISSXiZGIUlIyQbkbMBFDBiRlQMZKFAYmkoH6Qikj
+        DJCJy0CMXGIiIZeIUJTkUq7JtVXr1Omc9/2+/cpTq7P22Zf/3uusvQ5lWoBP+NODHWwu0k2L8Tkn9WFj
+        gb0sBVSL303A8uaAmiZgSvp3SgBVWK5gegHgOK6lPyCgvvgoTCwATMWM9PsFLMmwvMV6rMLmLoA42Zqa
+        Lc33/QKudsiIypqAbY3+ohAF4CTGdbChjbHDMLpmI/P9gIBj6e/Cnh5sU84rBkR6vujBTue8YsC/qhhw
+        AudrNqs2bmyG5SiW1d6H/gvgYt6V+/iJ2bW+YkA3RTb9wpb0v2BHrb8rIG7tQ3zEY1zAOgxuDsQ9PM2U
+        jjuwstbXETAZz/AVZ3EA13Pyucz5SovwIU9RVdo4dbWRFiA64uUTTMOQvDih1fiBvdkOUJTjCOV4DMIG
+        /M5nqAVYkbuInYWirkS7guzLk0UI52bfvNr80GWcSb8F2I13uZudWVNikYhvwOdnO55Rj8KPrDpVs+d5
+        qo6A2OHr9A/hUS5yA2szBaO9EHNwqYvtzzVagCokMxvtKkSRgt+z4JWoBRiRteRWfrgx+fOIjx8/n4j/
+        N9wstBjfStM4+nu8yRTdmjc5bultHO7RIgotTcIRvMqQPMB2DG8OLNVf8o3RzmLQGYYAAAAASUVORK5C
+        YII=
+</value>
+  </data>
+  <data name="tsmiNuevoTrabajador.Size" type="System.Drawing.Size, System.Drawing">
+    <value>328, 34</value>
+  </data>
+  <data name="BarraBotones.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 3, 0</value>
+  </data>
+  <data name="tsmiConsultaMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAGxSURBVEhLrZY7
-        SyRREIU/RU1cNdFVVkxkM80WWY0WFR9oYqKygSwIppqsuPgIxFB8baCB/lj54PZQc3va6ZnxQDHVVafO
-        7Z66XbehjHFgC7gAnoA74DH50YyZ05drjbWVWAKegWtgA/iaEz6AXGusVWMxJ6yluxjIE11AjUtgNQYf
-        gLkY6BHzSbMB/89b4Az4FhMdYhr4l7TUbKBYbRY4B/6n5unvAZupRz6lpm9sP/A1fTWiZvkiYCo1bB3Y
-        BY6S6RszJ6cVai3QC7paYBT4kgcrUGryrxiowEjNBZbzJntxGhYaismasMZaN0eh1UDxOMPA7zQC3BXG
-        r4Bj4A+wk0zfmDk5cq2xVo2oWb4I6E/zxa33Iz26pm/MnJxWqLVALyg1uQ6847pDsNTkgxiogINsMA+2
-        gD0qNdmR8AocAt+BvkhoA7nWWPuWtCp7sACchEPFX3fJDfA3mX4xrwqONda20qzV5DFgJpl+O3S8QKdo
-        0rz/YD9HODmd+e2glpoNeLx5zH3Gkeku8w1fyRPO9pcuD/3JcOir8TMnREwA2+kjoJhH+SdLYcUckmuN
-        tU14Bz2EUGR3F026AAAAAElFTkSuQmCC
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAK4SURBVEhLlZTp
+        y89pFMY/1igyRU3GmmUwyJoQXpH1lWkkeccbM2SZZCmSJTNNo8zINmSbUsgydhqye8M7NSb+CP4CfZ6u
+        ++n2zaPHVaff+Z37nOt7n+2Gz2MMsBO4B7wGZkb+j20XMLoZ1B58B1wC/gbmAF2ArcDciLo2z84AF4FR
+        TZK2sBK4A4yobB2B36oPqGsr0NeYFZWtTWwADgMdgEHAX8Bt4E+gb0Rdm2f66GuMsW3Cm2+K7u9D4DIw
+        vuFXY0J89C2xm8P1Eay5Kf4BbI9tXMPHhi8G5gHDG2fF11g55JKzFTbp26TqdEyqzhYCj9LwtcBG4DTw
+        LzC78pucWDlGhrMFjpmTIAZnegrGps69KlvBV8B54Mf8l/hKOIScLSPsLJebSGZd2wtJh0XMeiJwNGeO
+        sDvUkqoz7dg5GQX7K10sBW7GZw+wF7iV8t0A3gPdUn8/3DXcvAF+AQ4BB0JmDc2mYAlwItl5y1fAVaAn
+        sAp4nA0Xcsglp9xMS4mUr+PUOTUuuB5ibyuZMe/S1C2pQIEchW+qhvnADxGX5lPwto7iM+B5duMtMKTp
+        CAys+Bxp/suSmFJdlhqOqhNjifyQ+qKmU3AsXHLK3dKoHmnyk6Z3BW/jbF8oN2sDcthkOW0+O4AFOTwI
+        zPjY/4swK++UMOttKta9LNfQjFb9UoojwH3gbkTdx62GMcaWvsg5oByeqxbs5yxfjZfAlCyTov6i4bMb
+        WB/diTtbH/qlB9W4OcsGdMp/U9dmJoq6NqGPi1dKI4dc/fO/FcvziJmqTVqdUtQPWhM+B/r8lBhjfYOW
+        NR0LTPEk0D3/+wH7gKd5TX+NqGv7HfgmvsacAtZVfJ/E99lYt7WGC6RNaW1eMD0xxrYLTtZx4FrS7d10
+        APrkTB+Xywt8MQxaA/yTd8fmKera7NNniT8AZjCM+u6P/sIAAAAASUVORK5CYII=
 </value>
+  </data>
+  <data name="&gt;&gt;colEliminarProducto.Name" xml:space="preserve">
+    <value>colEliminarProducto</value>
+  </data>
+  <data name="&gt;&gt;apellido1DataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dgvListaTrabajadores.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>62</value>
+  </data>
+  <data name="precioDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>90</value>
+  </data>
+  <data name="tsbEditarParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="ListaTrabajadores.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1381, 705</value>
+  </data>
+  <data name="tsbNuevoParte.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsbRegistrarProductoRechazado.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsmiRegistrarGastos.Text" xml:space="preserve">
+    <value>Registrar una Fáctura de Gastos</value>
+  </data>
+  <data name="&gt;&gt;dgvListaProductos.Name" xml:space="preserve">
+    <value>dgvListaProductos</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>E-Mail</value>
+  </data>
+  <data name="&gt;&gt;direccionDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;telefonoDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="albaranesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Albaranes</value>
+  </data>
+  <data name="&gt;&gt;trabajadoresToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="PanelPestañas.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1389, 738</value>
+  </data>
+  <data name="&gt;&gt;colEliminarProducto.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator17.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rendimientosToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;trabajadorBindingSource.Name" xml:space="preserve">
+    <value>trabajadorBindingSource</value>
+  </data>
+  <data name="&gt;&gt;ListaProductos.Name" xml:space="preserve">
+    <value>ListaProductos</value>
+  </data>
+  <data name="tsbVisualizarParte.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="telefonoDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator1.Name" xml:space="preserve">
+    <value>toolStripSeparator1</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceAnual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbNuevoAlbaran.Text" xml:space="preserve">
+    <value>toolStripButton18</value>
+  </data>
+  <data name="tsmiConsultaMensual.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsbBuscarAlbaran_Cliente_Fecha.Text" xml:space="preserve">
+    <value>toolStripButton2</value>
+  </data>
+  <data name="tsbRegistrarProductoRechazado.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbRegistrarFacturaGastos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAA2VJREFUWEfVl/vLj2ccx1/OLMeQQ5Sa5lRCw3LOMGzO5wiTww9KZkZb04iGFGlz
+        ts1hDMNsmNMPDj8sQyklSvlb9KrPt66unq/nub/f51Hedffc3+u+rvv63J/P+/3+XA+8h+gObAVa5Q/e
+        BRoBfwJLgX+BIfmEhsZaYA1wCpgB/AJ8CzTJJzYE+gJ/RPqXADuBvcBi4BrQO19Qn2gGXAc+B44Au4Fj
+        wOwoxWTgIrAiX1hf2A4sAG7Epj8DC4HXwHTgBLAJeAK0zRdXixHAQeCn2OxWbHgIGBDjlmM5cD9UUsIr
+        4EJwpiK0Bm4C84AfgZPAwHwSMCXmyZFxybibp38Lw6/8Iur/JbAxn5BAIhrAqmSsqgBM9zbg9yDZlSDj
+        aOCT8IQUfwGLYk0JFQfQJb5oJfBVvNxNzcQ3kYmrQLdkzSzg/whSPE8y5rjyrTPOAZ8Bl2JDdW8mNKJf
+        gXZAD+BMtqZP8nt4kLVDELdN8uytUOtu8neQq8RgLXg9cBq4G88cE9bd4HIY/NNQS52hrRrxsjCZjjFu
+        SVoAYyP9mtE/wIdhQjknhGP988Ha4CbWT+0rvxL0fl1QfnQGDgNzI5hU++IDYBAwLMpVGJJP4lmKFNbV
+        IHTCkcD3EUQJZu+HKI0ElMByR7PSU+oMyWOTMcXl8DFwPBszOLO2IzaWpG4+PoJqns0vi6bAFuBhGW83
+        xTpfml5V4xefDa9wXU/go5CvviKJC2FoNCBfKKFGAZOAA8CYbO5RYCbwdfz+DbgdHzMV2BBlLQy/1jQ+
+        iqZzPhSQw3RvjqDFvjiwNI76K+fL2ZpCUPfK0kul5DAw+8Wc+K0xWULr3i+CNiNVQU/QAWvCujgr2DOc
+        p/l8CrRMeGEmK8bgaCpeajyHp2RVo1HpovvjqyXrxFiX9o7CUF7plUPTuRMuqhq0dEm5OszqQSilYtQW
+        gBt0jXuzYB/4DpgWBiVvnmVrCqFcAL7cunv8UmYakJt7RPP/B+WnYUnel8m6QvBI/l+cjvwi70ut12f2
+        +3uhdwkoX7x3rvZt/7BEFatAM7GOvUIFdsaSrSoxz4p7gMfAi2jXbmZmJJ/kVJLts/cWgrbqi7y8L8ET
+        kDLTuj01dYqyeACxVXucNwituGpMiKsmmGI7oG3aw6lWvAuYX+2XNyjeANcZrLrxLIDEAAAAAElFTkSu
+        QmCC
+</value>
+  </data>
+  <data name="tsmiBalanceMensual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
+  </data>
+  <data name="&gt;&gt;codigoDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;clientesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator6.Name" xml:space="preserve">
+    <value>toolStripSeparator6</value>
+  </data>
+  <data name="tsmiConsultaAnual.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="dniDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>nombreDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;codPostalDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbNuevoProducto.ToolTipText" xml:space="preserve">
+    <value>Registrar Nuevo Producto...</value>
+  </data>
+  <data name="&gt;&gt;BarraBotones.Name" xml:space="preserve">
+    <value>BarraBotones</value>
+  </data>
+  <data name="&gt;&gt;tsbInfoAyuda.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn1.HeaderText" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoAlbaran.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="poblacionDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Población</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaAnual.Name" xml:space="preserve">
+    <value>tsmiConsultaAnual</value>
+  </data>
+  <data name="&gt;&gt;clienteBindingSource.Type" xml:space="preserve">
+    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;emailDataGridViewTextBoxColumn1.Name" xml:space="preserve">
+    <value>emailDataGridViewTextBoxColumn1</value>
+  </data>
+  <data name="tsbConsultaEdicionFacturaCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAy5JREFUWEe112nIp1MYBvDfWJJs8WEi+wclxJSGyBKNGJRPzHzQxEyZiUxIpGzx
+        ASmRIWRJKHxSihoNJlkaZJuxNYiyjH1PtnTp/r89nZ7nnXeZ/1V3PZ1zn3Ouc597e5g9tsX5uHyKchn2
+        bDeZDY7DJ7hxihLdjdi73WimOAmr28FJEN0QiOzVTs4EQwSOx024DWdhmxo/D8/gI1zZrJkRWgJb4QF8
+        XIffgZfxCnbt6F1bMmu0BC7EOuyOJ/AeDsQ9eKSjNzYCb+IELMEb5fkx9Y74HbuU3tgIfIc9ysHW4gcs
+        qrm8e6wRjI3AqzgFF+BR3IknsRt+K0sEYyNwLtZjfzyGd3B4fd/d0RsbgeBmfIX7S97F09ihozNWAsEh
+        lXavxont5DgInFwJppX72gWFLU4gSWZBj8xrFxS2OIEzK8yG5NZm3WYJJKXmBpdUuT2gVSiMCGxd3j4k
+        qX6x0s61blIC++J1vF25PCn067pFDupiRGAxvp+CfFvJaJDAdhU28d5YYYS5eAHXd8aCoSjYHAYJnIM1
+        7WBhH/zYMWNwZMX849OUDbi4s88EUrXy7kNIpUuxGWFO+UqcsJWk4Wd7xiNnYPvOPhPIoskIvIZj28EB
+        LJ0kDwzibDxXN2uxX1W77hP0IXpH4FP8iYU4tFUaQpwwNf26xuPTYLyEqzpjfUgR+rJi/5oyd5qSED+9
+        VR5Cank2SDTcVU6Tun5vExl9mF9rk5o/x8+4FA/hola5D2EZC3yBf/AUPsM3+LVqfBrLIYnZc/McflRZ
+        LnulP0geOKg9cITc7PZqJtPNJhGdhr+rvifeN9XT/FFhlPreSubSAf1Uh6cbfr98K5cIqV6swvNVs+OA
+        L5bkGXLzEFpZujFzyHTDcYR0Q3nzRFJunsPzhImGNolNIDf9ADt1xuLFv1RGDImEX37DRkiNz9N01wSH
+        lanz5jF7bp7DP8TyRncCb+HUdrDqeULoQSxrJ/Fwdb0t4kexVoikhuTZcnhfaP9fr+M4fZP5j4uZ87Y3
+        tJM4pqwzhINxdDvYYkWnf28lNSHO9C9u6Zm/An81fzzTRnq39g92OhIfSfKaEf4DSff0aMj7UlsAAAAA
+        SUVORK5CYII=
+</value>
+  </data>
+  <data name="dgvListaProductos.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 11</value>
+  </data>
+  <data name="ListaClientes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1381, 705</value>
+  </data>
+  <data name="tsmiVisualizarParte.Text" xml:space="preserve">
+    <value>Búscar y Visualizar un Parte de Trabajo existente</value>
+  </data>
+  <data name="tsbConectarDB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAbFJREFUSEutljtLJFEQhT9FTVw10VVWTGQzzRZZjRYVH2hiorKBLAimmqy4+AjE
+        UHxtoIH+WPng9lBze9rpmfFAMdVVp87tnrpdt6GMcWALuACegDvgMfnRjJnTl2uNtZVYAp6Ba2AD+JoT
+        PoBca6xVYzEnrKW7GMgTXUCNS2A1Bh+AuRjoEfNJswH/z1vgDPgWEx1iGviXtNRsoFhtFjgH/qfm6e8B
+        m6lHPqWmb2w/8DV9NaJm+SJgKjVsHdgFjpLpGzMnpxVqLdALulpgFPiSBytQavKvGKjASM0FlvMme3Ea
+        FhqKyZqwxlo3R6HVQPE4w8DvNALcFcavgGPgD7CTTN+YOTlyrbFWjahZvgjoT/PFrfcjPbqmb8ycnFao
+        tUAvKDW5DrzjukOw1OSDGKiAg2wwD7aAPSo12ZHwChwC34G+SGgDudZY+5a0KnuwAJyEQ8Vfd8kN8DeZ
+        fjGvCo411rbSrNXkMWAmmX47dLxAp2jSvP9gP0c4OZ357aCWmg14vHnMfcaR6S7zDV/JE872ly4P/clw
+        6KvxMydETADb6SOgmEf5J0thxRySa421TXgHPYRQZHcXTboAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="toolStripSeparator14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="telefonoDataGridViewTextBoxColumn1.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="colEliminarProducto.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="BarraMenu.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 2, 0, 2</value>
+  </data>
+  <data name="codigoDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Código</value>
+  </data>
+  <data name="apellido1DataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsbEditarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAZ5JREFUSEudlj0oh1EUxn9iYGFRJF+TxWCTSBnZGNhISRlkUQalDEZlk8FgQMJk
+        YDVLyeyzDGRgYiDRU+f9u53/173/p566955znuftvvc994V/NAG7wDPwm8Av4AqYDLTyUA88WsG3jWP5
+        GpgteuEMK5ZwBrT4YBlUAaPAD/AJ1PoE4cQMBn0gAaem0ecDwrkFO30gAVumMewDgjfoAaYjOAHUWU2S
+        QcpJmreaJIMRYDWCS0Cj1SQZVIIkg1lgJ4KbQIfVrJtGf6Cbgzd4KrDXxThnNeoE4/Zd5MEbKHkogr3F
+        BD28QaXQgzX4RcEbaH99zxHvgBlXK7QCB9b4PoBtoCZM8AbZ3FP9ZjksNPEbi1/bQ2g8FiZ5g1iE4uIa
+        MGDjvTCxEoNQXF34zcbZ2lSYnGoQih/ZfutEaQu19uDbdopBcwHxauAwEM8+vhxSDDYs9zgQ1wnS2j3Q
+        7guElAsnOyV6Sonv21zrbT45Q+yV2W15L1ZzafPbUuJCqUtfe5tB7Vk5IfVHoZdeFsV+Wy6CfqPL/d3u
+        3wWgy2nk4Q/sfM1I65XQ5gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsbEditarParte.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsmiBuscarAlbaran_Cliente_Fecha.Text" xml:space="preserve">
+    <value>Buscar un Albaran por Cliente y Fecha</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn1.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsmiNuevoCliente.Size" type="System.Drawing.Size, System.Drawing">
+    <value>298, 34</value>
+  </data>
+  <data name="tsmiConsultarFacturaParaEditar.Text" xml:space="preserve">
+    <value>Consultar para Editar una Fáctura de un Cliente</value>
+  </data>
+  <data name="tsmiInformacionAyuda.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsmiInformacionAyuda.Text" xml:space="preserve">
+    <value>Información y Ayuda</value>
+  </data>
+  <data name="&gt;&gt;tsmiRegistrarProductoRechazado.Name" xml:space="preserve">
+    <value>tsmiRegistrarProductoRechazado</value>
+  </data>
+  <data name="tsbSobreAutor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceMensual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator4.Name" xml:space="preserve">
+    <value>toolStripSeparator4</value>
+  </data>
+  <data name="tsbNuevoAlbaran.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;tsmiBalanceMensual.Name" xml:space="preserve">
+    <value>tsmiBalanceMensual</value>
+  </data>
+  <data name="telefonoDataGridViewTextBoxColumn1.HeaderText" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="dgvClientes.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="dgvListaTrabajadores.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 11</value>
+  </data>
+  <data name="&gt;&gt;ListaTrabajadores.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="ListaTrabajadores.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="colEliminarProducto.HeaderText" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="codPostalDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>CP</value>
+  </data>
+  <data name="tsbConectarDB.ToolTipText" xml:space="preserve">
+    <value>Conectar a la Base de Datos y Generar Listados</value>
+  </data>
+  <data name="&gt;&gt;colModProducto.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ListaProductos.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="&gt;&gt;dgvListaTrabajadores.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="clientesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>89, 29</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaMensual.Name" xml:space="preserve">
+    <value>tsbConsultaMensual</value>
+  </data>
+  <data name="&gt;&gt;colModTrabajador.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator16.Name" xml:space="preserve">
+    <value>toolStripSeparator16</value>
+  </data>
+  <data name="&gt;&gt;tsmiRegistrarGastos.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiVisualizarParte.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsbConsultaAnual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ListaProductos.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1381, 705</value>
+  </data>
+  <data name="&gt;&gt;precioDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;nifDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="apellido2DataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;ListaProductos.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="toolStripSeparator16.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;apellido2DataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>apellido2DataGridViewTextBoxColumn</value>
+  </data>
+  <data name="ListaTrabajadores.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="&gt;&gt;nifDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>nifDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="precioDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Precio/Unidad(€)</value>
+  </data>
+  <data name="tsbRegistrarFacturaGastos.Text" xml:space="preserve">
+    <value>toolStripButton4</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator13.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="rendimientosToolStripMenuItem.Text" xml:space="preserve">
+    <value>Rendimientos</value>
+  </data>
+  <data name="tsbBalanceAnual.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsbBuscarAlbaranXNumero.Text" xml:space="preserve">
+    <value>toolStripButton1</value>
+  </data>
+  <data name="toolStripSeparator6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>140</value>
+  </data>
+  <data name="tsmiVisualizarParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>487, 34</value>
+  </data>
+  <data name="tsbSalir.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1426, 837</value>
+  </data>
+  <data name="toolStripSeparator1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>331, 6</value>
+  </data>
+  <data name="tsbRealizarFacturaCliente.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;precioDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>precioDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;nombreClienteDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>nombreClienteDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;tsmiInformacion.Name" xml:space="preserve">
+    <value>tsmiInformacion</value>
+  </data>
+  <data name="&gt;&gt;descripcionDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoCliente.Name" xml:space="preserve">
+    <value>tsbNuevoCliente</value>
+  </data>
+  <data name="tsmiGenerarFacturaCliente.Text" xml:space="preserve">
+    <value>Crear una Fáctura a un Cliente</value>
+  </data>
+  <data name="colModCliente.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="dgvListaProductos.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn1.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsmiConsultaAnual.Text" xml:space="preserve">
+    <value>Consulta el Rendimiento Anual de un Trabajador</value>
+  </data>
+  <data name="tsbNuevoTrabajador.ToolTipText" xml:space="preserve">
+    <value>Registrar un Nuevo Trabajador...</value>
+  </data>
+  <data name="&gt;&gt;colEliminarTrabajador.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoAlbaran.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 34</value>
+  </data>
+  <data name="&gt;&gt;codPostalDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>codPostalDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceTrimestral.Name" xml:space="preserve">
+    <value>tsbBalanceTrimestral</value>
+  </data>
+  <data name="&gt;&gt;colModProducto.Name" xml:space="preserve">
+    <value>colModProducto</value>
+  </data>
+  <data name="tsbConsultaDia.ToolTipText" xml:space="preserve">
+    <value>Consultar el Rendimiento de un día de un Trabajador...</value>
+  </data>
+  <data name="codPostalDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="tsbBalanceTrimestral.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAbhJREFUWEftl00uRUEQhT8iLMCciakNYCDBJjBjA34SwVhiBSyAkR34WYWRiA2Y
+        GjFBTtKddCrVnXp945m8k1TurerqU6erb793L0zgYxF4Ar6AnxHtA1i3hKNCxU+BWTsQgES8DxWhldvi
+        M8AWcJhM94pZSICKDxIhkhJrwKvTbsVWTW6eO0hEKUDFP4uiz8myr7GVytxuEZlELbYr3wM2jYiXYju0
+        ffMFV5eILED7XBa/A5aBEyNAtpHmXFROj05HGFnAkSG5SQJ0/TZjejBbyJwh1ASo6G0SoeufC7BboLZf
+        Fl0ox/IW1NAlwD6EEqBTsW+Klw9hDV0CBJ3z6DFcAo6T6b5EtwBBBbTKctV55eVvwBtwBVynzpWwnE14
+        yWqx9vkgme5t28t5lsP6TUSSvXaPVYDX7rEK8Ip5sZrfhE2OttuL1fwmbHK03V6s5jdhkz3iaKzmN2GT
+        PeJorOY3YZM94mis5jeRk6eB3eTrHUCW7yMxzZ0ynCHk5Fx8iO0YzhBy8r8JyK/lap8I9A7QY9uJYy79
+        a4bxCJw53wY9EMc58GAHWtCnmSZ4L5ejmjjugQVbZALhFzdiGtfxputBAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ListaTrabajadores.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbInfoAyuda.ToolTipText" xml:space="preserve">
+    <value>Información y Ayuda...</value>
+  </data>
+  <data name="&gt;&gt;tsbRegistrarProductoRechazado.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="descripcionDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="ListaProductos.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 29</value>
+  </data>
+  <data name="tsbBalanceAnual.ToolTipText" xml:space="preserve">
+    <value>Consultar Balance Anual de un año en concreto...</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Razón Social</value>
+  </data>
+  <data name="&gt;&gt;tsmiSobrePrograma.Name" xml:space="preserve">
+    <value>tsmiSobrePrograma</value>
+  </data>
+  <data name="tsbSobrePrograma.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAe5JREFUWEftlj1LHUEUhh9jYYIGFPJRKaYSREURAhIwGFMFURv/gIUoBEQtFCRF
+        MBELBUEDAauQNBKDYKFoQJGIBgKCpZYp/RXy6tnr7Dj3wq7X5RY+cGDvuTvzvvN1ZuGeKx4AHcDbjEJa
+        0szxA5gHJjOKBeB7JP4I2HTdZMSWaVMNrFuyAngTmLIk0RbXyYs0pR0z8AyYBeZuEe/jOnkJGsiS0jSg
+        PdAdWNdQvIr3d4M6oMZPOgQNPE2wBz4AZdZOZnqv+6Ye+Avs2b4aASqd/0XQQBr67Eid2QwKnfMh4Bcw
+        A3wDdjwTRTHwzmrIMvDRclXAAbBoR1pLcQiMAduOyaCBhwX2QJO94/ITGLDRR6PTMRwH/jjvDQMrwAbQ
+        bLmgAe0Bv2xGISGfF8CRjU4zUW6jnQIG7Z0uW6Il4LPTNmggDZGJE6DHNqhMaDbFBPAP+OS1K5oBoXXX
+        7LUAx7brI3RSdCp8imogDaVl4Bz4nXFIs3RmII2BVueI6jkpOQOPrUAk5blTpPScFGlK+5Jdq+ntGUW/
+        aeaIKqB/4+WL/4GcyrI69fOhkJY0U6HP6Zh7o9O5kO6UJ8CanwQagS9+8i5oAL76SfvwWPWTxUL1fNTW
+        TrfafuC2nAZOnd8v/U5uy+vAN0KhqPU7uCfEBev2qaeNJt9HAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoProducto.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbBalanceMensual.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;tsmiRegistrarGastos.Name" xml:space="preserve">
+    <value>tsmiRegistrarGastos</value>
+  </data>
+  <data name="&gt;&gt;colModCliente.Name" xml:space="preserve">
+    <value>colModCliente</value>
+  </data>
+  <data name="dniDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>DNI</value>
+  </data>
+  <data name="tsbConsultaAnual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAPpJREFUSEvt0z8rh1EYxvGPP1EGJQubDCgZEIOSxeYdWLwDq4Uy+bNgMZBIComU
+        F+CNWXTqVk+3P4Pz/Lbft+4697nOc666z/XQpYOMYDVvtsUGPnCRhTbowRGesJnFWgZxia3oe5NexTTe
+        sJaFWkZxFvMez2LQh8mo/iz+xhzOcY/5LCbK2I7jbe6y+BNTOMREFoKhiOlA9A8Nrbn+F+vxFmVk7xhu
+        22AbK7Hex0yNQcn8bWT+FcttG4xFggqz2K01KJfsRC2EwWlD26s1eMQSFvHSCYN8sGvwjYP4gUqVWF7h
+        OfqbiGt5pxLdslf66zj79d1JvrTLn3wCFLxCWDFVxfAAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="tsbConsultaDia.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>VPpal</value>
+  </data>
+  <data name="tsbSalir.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;dniDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;albaranesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbSalir.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAdtJREFUSEu1VbtOwzAUtVjZKkGpfdPS+FZFDCwg8Q8IEN/B8wf4CUYELIwwMPH4
+        BjYkEDCxUIFqO9DCgASo6IYkqp3SpqI90lly7XNi34cZ64Kg4Bc1yA3F8cKAvDPgv/9S3tE3DXLdcOm5
+        +3pCQ0VowN1rwC8D2OrGK8BvA3j0UqpOujodoUCuGCi9uUK96TWVJ5ddPQta4Fb0Rx0EepP2alHZdHVD
+        0J/TgjqUNR35b/rHOpf7cMXbTVIn0QIhuRaBJ1awA4wo37jCNum6qrxtgzxIgpHBU35mVBXlbIqeP2fy
+        5ce0qE3FcS8Up1K0qiUy0KIy727qh6RJN8Oozq1gBgMNlW3D8dL97lKBXGOK47kVyGJQxOkWYyNhownR
+        cOPJOsBTZgDvexnUCvj6PI5BTMWr1Th/lMyowlIG1PGMMt7VYMKvxWLdYIS/oKCkbAOvOVCDqIdcgyFf
+        0dCTHC7q1yBjmQaAq4zm+TAa7QFKn2GjRQnaT4IDGhX0nsR5Ch+YpJoGMeyEaNSLUwVrE43YQY3rgOOS
+        JR6DHot/PzggN1xdC3SSVPNloRCNgOOiq9cRzQkcMyB3qBJSQg6jEx+m7jwLqMxo5CrAMwPy9vfVI8pb
+        aiKq86QU/8APD3VeYhY6drEAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="ListaTrabajadores.Text" xml:space="preserve">
+    <value>Lista de Trabajadores</value>
+  </data>
+  <data name="dgvClientes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1364, 680</value>
+  </data>
+  <data name="trabajadoresToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>128, 29</value>
+  </data>
+  <data name="colModProducto.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsbSobrePrograma.ToolTipText" xml:space="preserve">
+    <value>Sobre el Programa y su propósito...</value>
+  </data>
+  <data name="&gt;&gt;tsmiSobreAutor.Name" xml:space="preserve">
+    <value>tsmiSobreAutor</value>
+  </data>
+  <data name="tsmiSobrePrograma.Size" type="System.Drawing.Size, System.Drawing">
+    <value>408, 34</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbSobreAutor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="tsmiSalir.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -149,63 +850,53 @@
         kQBr8a3HrHETcZ33S3EI/gD7wGHlIZnT4wAAAABJRU5ErkJggg==
 </value>
   </data>
-  <data name="tsmiNuevoCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAF
-        hgAABYYBG6Yz4AAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAGESURBVEhLzdWx
-        a1RBEMfxj5FEA4ZEBDuNiGBhEZBgp4QgRFBBC0Eigig2KoKkEQvRRkMICnZCtBHsxEKrGFGJ+nfYCtYW
-        aQwDG1iGd+e9nEi+8OOW38zOvX27b5YtwjacwJ2i48X7J4zjI57gbFGMV7A/J7dlBN9wJAeKF7HI2TT3
-        cDGbFZdwN5ttiNewI5sVEYucTfMpGw30ktOR99idzYo9eJfNNlzG/WxWPMBsNtswgLe4mgO4hjclpy+G
-        8BireFr0FY8wmJP7YSeOFsW4b3bhAhbwvINif07lib1wBd8xh2M42KBDmC6toxUP8azF+409ilXEQZjM
-        wcxpvMhmFybwA38qvcZwTtzgC8ay2YEoUhe/WY0Xc3JwGC+z2YVz6cmnqvHvph52Hrez2YUbpVjMOVla
-        SvwuFX9vnnCmnJpeiRuu0wp+Nt140bg+tzg90SI+VEU3njwU+9FIfFjLpYHFcrtpH0bxCmul8C/cykUz
-        cQdfx/xfNFPNiT86gO2V939YB6MqUpGFf99HAAAAAElFTkSuQmCC
-</value>
+  <data name="tsmiBuscarAlbaran_Cliente_Fecha.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 34</value>
   </data>
-  <data name="tsmiNuevoProducto.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIMSURBVEhLrZTP
-        i81hFMY/MRRNygIroZlSFHYWLBgRCzYaYSFRNpQdGxYU+TFKya+s2FhoLFBSRITs7BBl4w+wsddnem69
-        8879ft17zVOnzj3nec57v+d9z4H+sDM2q7gFXAOOAc9j+sZu1uRB8BrYCpwHFsb0jZkbGD+At8CTOlHA
-        nBy5feMocAbYDYwA24BTwA5gczgHgLPAkUr7TywGbgP30oaXwHXgJ7AXmAC2JCdHrpqecTXi4YYDXsRK
-        jpq+4Gdb2BezHNiUy90OXAQuAfuBV4O0SFwG9tXBLpDjYT1jLjAG/AG+AL9qQgFzcuSqUduIeRmer/lH
-        6xO3v+eAN8BoTN9YZw7kqlFrDWvNwAXgSl7Fh1yqT/M4sAdYDXyM6RszJ0euGrXWsNY0+K4fF7/nABtz
-        me+Ah7nQdTF9Y+bkyFXTwWQxKyzKv1paEGqsAk4C32P6xpqwJF9k7alpfQasqVkVVgK/Y/ptsNbT1GYI
-        2AXcBz4Dp4EVtSJ7x15r3faTGrXWsJZr3drT4Gc5qY8yZCfSuoOZi8MxX4wxc3LkqlFrjUaU69f+Hcqn
-        fsqa7hywIDFbK2eq111qzEBrsjigDa01WpOzccC39LTbJYu2A9SotUYj3OnjwAPgfS7TgekMUX3A2rwc
-        V7cvy827rMi3Yn5W840M4l3gTkzfmDk5cv8bGzI4mn5P+AuxRnqIYJYjxQAAAABJRU5ErkJggg==
-</value>
+  <data name="tsbConsultaEdicionFacturaCliente.Text" xml:space="preserve">
+    <value>toolStripButton6</value>
   </data>
-  <data name="tsmiNuevoTrabajador.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAH8SURBVEhLrdVL
-        yE5RFMbxHyEkl4mRiFJSMkG5GzARQwYkZUDGShQGJpKB+kIpIwyQictAjFxiIiGXiFCU5FKuybVV69Tp
-        nPf9vv3KU6uz9tmX/97rrL0OZVqAT/jTgx1sLtJNi/E5J/VhY4G9LAVUi99NwPLmgJomYEr6d0oAVViu
-        YHoB4DiupT8goL74KEwsAEzFjPT7BSzJsLzFeqzC5i6AONmami3N9/0CrnbIiMqagG2N/qIQBeAkxnWw
-        oY2xwzC6ZiPz/YCAY+nvwp4ebFPOKwZEer7owU7nvGLAv6oYcALnazarNm5shuUoltXeh/4L4GLelfv4
-        idm1vmJAN0U2/cKW9L9gR62/KyBu7UN8xGNcwDoMbg7EPTzNlI47sLLW1xEwGc/wFWdxANdz8rnM+UqL
-        8CFPUVXaOHW1kRYgOuLlE0zDkLw4odX4gb3ZDlCU4wjleAzCBvzOZ6gFWJG7iJ2Foq5Eu4Lsy5NFCOdm
-        37za/NBlnEm/BdiNd7mbnVlTYpGIb8DnZzueUY/Cj6w6VbPneaqOgNjh6/QP4VEucgNrMwWjvRBzcKmL
-        7c81WoAqJDMb7SpEkYLfs+CVqAUYkbXkVn64MfnziI8fP5+I/zfcLLQY30rTOPp7vMkU3Zo3OW7pbRzu
-        0SIKLU3CEbzKkDzAdgxvDizVX/KN0c5i0BmGAAAAAElFTkSuQmCC
-</value>
+  <data name="&gt;&gt;tsbNuevoProducto.Name" xml:space="preserve">
+    <value>tsbNuevoProducto</value>
   </data>
-  <data name="tsmiNuevoParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qgAAAKoBBgpwTwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAICSURBVEhLlZZN
-        iI9RFMZ/UxNGNpISUoPVNKEsbCx8lTQLH2VlM1lYTJMSUVhJJLJhI6SURLKhGR/FYtJsWFtMQ9lQvrOQ
-        ED3T886czvvO+3/fp546/3vOvc8955733j/MYDmwFdjWgUvDnMY4DPwB/jXgF2BzXqAO2rkWvwCsBlbW
-        8JlFfgGDeaHZsN2TerOjAg+BJ8ANzzkNdOWgjAEHr8iOCkjgMbDQGWvebWBeDoxoI3C/4kzE8zkwoo2A
-        yrg38TVwKwdGZIHFFa0ZqfJEjLUVuFdRgshrjpsL7ATeAq+AHUB3WHcaWWABsL6GPV74ved9Bb7ZfgNs
-        SuuXBNYBBxI3hnjV/S/wAOjzmFp1g8ulb2RLiC8JXK0oyyP7VH/t+E7of21gt22VTR/jO9tTyAJ1GPIO
-        F4WxfMhrvN6eYiALaDdXEvfbdx14YVtj8uksJmzvsu8jcMZ2SeAk8DLxkn03gee2NSbfD+Cz7RP2TfpL
-        n0IWqMNx4Husb0WJlrgJiqxLAoeAp4lFurpRfzvLApeBY+G3SqWsps8pC+wD7iYenJnPKe/wKDAnjM8P
-        F+BwGC8JdILa86xFPgCjwIjbVx12JE9oK1CgHzgHfHLfK7NVOUho8+BUYdzdNSuW+eAuNngyM5X9TzdG
-        LRQgkXxFNKGuhtoXrYAyafK3JXJtpzf5P/kCsto1FFhTAAAAAElFTkSuQmCC
-</value>
+  <data name="&gt;&gt;BarraMenu.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="tsmiConsultaAnual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>599, 34</value>
+  </data>
+  <data name="&gt;&gt;tsmiSobrePrograma.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;BarraMenu.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;tsbBuscarAlbaranXNumero.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;emailDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>emailDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="rendimientoDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;tsmiBuscarAlbaran_Cliente_Fecha.Name" xml:space="preserve">
+    <value>tsmiBuscarAlbaran_Cliente_Fecha</value>
+  </data>
+  <data name="toolStripSeparator7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn1.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsbConsultaEdicionFacturaCliente.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;tsmiRegistrarProductoRechazado.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbConsultaEdicionFacturaCliente.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
   </data>
   <data name="tsmiModParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -221,106 +912,287 @@
         QmCC
 </value>
   </data>
-  <data name="tsmiVisualizarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="&gt;&gt;tsmiBalanceTrimestral.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn1.Width" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="tsbRealizarFacturaCliente.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;BarraBotones.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="ListaProductos.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="tsmiNuevoCliente.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="nombreClienteDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator3.Name" xml:space="preserve">
+    <value>toolStripSeparator3</value>
+  </data>
+  <data name="descripcionDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="ListaClientes.Text" xml:space="preserve">
+    <value>Lista de Clientes</value>
+  </data>
+  <data name="tsbRegistrarProductoRechazado.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qgAAAKoBBgpwTwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJDSURBVEhLtdXd
-        y45ZFAbwnzCRwihNHBBCag4YzTQiaQZFIYrR+ChTSMp8RMSBaMoINQczk+/PI0qNGUI+c6AkBxwMU3Pu
-        YA7mX5jW29pv97uf+/Hylquu7ufe+97r2nvtda0HjuLKAHkSH+gHt/DhAHkaWzGyDtrEn/XAO+AXnMEP
-        9UQTtcDcllQULq++DYH12F2N90Et8C5YgSXvU+AzLHxbgUW4k7yOOY33mutyTZ2iYfnsgyIwPnfTxk8w
-        pfE+E2Mrgaiqe9hWxe8VmIEtXbgsL/8fvMKF5DM8wr/4CL/hiyp+r8A8nHgDIzVrsRN/4Bp+xBPsyLGp
-        VeweFIHhmNyF97Na4rkSozAEN9JsI3AbP1exe1AEJmB1C/dkjm9iIr7J9+D3OIjnON/NcEVgekvug09z
-        10ey76zChuTXedmXsSlP1IEiML8l78G/c3EE+7hlfnEWyKFMUweKwNCWZhaM+a/wHWZ1aR9RIHu7mbYM
-        RnnVi4OR37iLMN8gTMJPyc9z7fFsGxcbcXtRBEZjdsVow+HwqJ5vcTgrpszHCSN9UT2X0pAdKAKfNnZW
-        GCk5gFO5y814mIY6ls7dj134K+c7UAQiWCm/NoahXmRlrcl72Yi7+C9N+DKdPa5NYExLitoY1RQlG3+1
-        j7Ed+/J3iE/LE3YIDATNZvclfm901DhRz0nO4XVeZN2W++PVLILSrsMTRSSM+6Ds5FecbZhnae6oNlUb
-        o+k1L7eIxMVHKnswuDJXmC6aWW26NkZ511hQ+tL/H9evroxqluQAAAAASUVORK5CYII=
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAkFJREFUWEfFl7eOFEEQQF+EESZBuMsIcBLuYxACPuBIMBHCe8Ef4JE4/gVPgggw
+        AT7AiAyQgAT0TjVorm52x+yu5kkjzXRVm6mqrq6G5iwH9gA3gcfAV+BPPL4/Aq4Du4FlufMorAWuAj+B
+        v8ALYAa4BByMx/c7IVNH3cvAmjxYGxYDF4AfwGfgGLAhK1WwMXS/RN9zwMKsVMd64FkMcBpYmhUaYB8n
+        1xr321hjR6z+DbA1CzuwHXgHfAC2ZGHGP3fyB8DKLByBVRGk74HVWViwCHgaq7XDuFkBvA53VMaEAfd9
+        TGYfhO4wJtw1c5gqBdykOQ/8BtaVG68BnzpGe1tMUsaZc85ihtMsR+bqzeMkcCA3VmBiOpEbE8fD3Uv8
+        2BvZqy7JHAo9k8wgHFgdFzGMzaG3049bwPOsMYDD0VFrZIbJqngVKZ4nwO0sHULVRFVtdfjjbkm+VW2L
+        GsoTdplcjsYZM3uc7s/SBhQTd5lc9gG/fOl9Ab27wOqmryC854slVl/b8Iov1nl2bJqITDaDMAOq0yoR
+        FalYnwzjVIOBxYXWWcGF/k/F4sFgQPRyGImVr8fxmXLjhKg8jqWogLdlwRix3tTdF7NALMmsBSddkrn1
+        Kksy0RUfgYd9FKUFusBFvB2TOzR747K8QEvoDmPibMfdYbQbcPr8bpM/zxgTDlBczUxAm7JSBeqo61Yz
+        2g24BVmpDfly+hK4EYlrOh7LNFO6MnVctDfleVttFDSpV28HNqDy9dzANbnsKme4Ov4BDwqtUNIbnCwA
+        AAAASUVORK5CYII=
 </value>
   </data>
-  <data name="tsmiConsultaDia.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qgAAAKoBBgpwTwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIlSURBVEhLrdZb
-        y85ZGMfxj72EQolsskshxcEcOMCBzSHZxuk0JieDbJpxRBnZzChOJOLAbsYLEEXMFJoMBkemKG/BG5B+
-        T5f6P/+e536e+863Vt1rreu61v/arGvddGYhDuMh3uJjjfx+gENY0FYaDlG6gcf4ATNq/ccaIWt7SuY6
-        5jf0O7ITL7EeY7Adt/EPXuPf2r+D3RiLDbUW2Y4cwX1MxmY8xwkswYiW7PLa+w87Sie6CemA7MK9UriE
-        W5jaFhqAKfgTV0s3NhKFfswuFyfhCk62BYbBKVwrT2JrVnPzJtZha8W7HY7hEk8SruQvie8jX/8Ic/E/
-        FvXX6YqEK2FK4lNdfV4cxPeVsM/4UJtHsaIHb36tfKa8D2QhmZ+OP6oCXuAi9lai31QCU4KbKgTj2lYb
-        pLoSqpmV8L5SDElMvnZ0XabU/E8Yj9X4hN9xBk+HOCQfGXJnvCuDUWoyocL0qsr2bGPvt7ongxFbsRnb
-        1tRkaVuqmIbLOIdtNXLAlrZgg2VlM7aHRVrGEzyr8fcQIeqa5CUHJIHxNIfk0G/GcfyMjTV+wbG2UK+s
-        rJCMarTrkXU5v2sLd0vinDa9uObN9yCPUUo8Zdwzp7GvMW8eEPZXk+uJVfirwvGV9gHZy3Oai9gVuWS5
-        YAlDkzTEOa21edXgJrbWO3Kh3ts2qaA8j23i1fn24mCsxd1BuuhAHoTIRie6Q5KO+r4aVjcjOvkb048v
-        A/tynjTF5loAAAAASUVORK5CYII=
-</value>
+  <data name="&gt;&gt;tsbVisualizarParte.Name" xml:space="preserve">
+    <value>tsbVisualizarParte</value>
   </data>
-  <data name="tsmiConsultaMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qgAAAKoBBgpwTwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAK4SURBVEhLlZTp
-        y89pFMY/1igyRU3GmmUwyJoQXpH1lWkkeccbM2SZZCmSJTNNo8zINmSbUsgydhqye8M7NSb+CP4CfZ6u
-        ++n2zaPHVaff+Z37nOt7n+2Gz2MMsBO4B7wGZkb+j20XMLoZ1B58B1wC/gbmAF2ArcDciLo2z84AF4FR
-        TZK2sBK4A4yobB2B36oPqGsr0NeYFZWtTWwADgMdgEHAX8Bt4E+gb0Rdm2f66GuMsW3Cm2+K7u9D4DIw
-        vuFXY0J89C2xm8P1Eay5Kf4BbI9tXMPHhi8G5gHDG2fF11g55JKzFTbp26TqdEyqzhYCj9LwtcBG4DTw
-        LzC78pucWDlGhrMFjpmTIAZnegrGps69KlvBV8B54Mf8l/hKOIScLSPsLJebSGZd2wtJh0XMeiJwNGeO
-        sDvUkqoz7dg5GQX7K10sBW7GZw+wF7iV8t0A3gPdUn8/3DXcvAF+AQ4BB0JmDc2mYAlwItl5y1fAVaAn
-        sAp4nA0Xcsglp9xMS4mUr+PUOTUuuB5ibyuZMe/S1C2pQIEchW+qhvnADxGX5lPwto7iM+B5duMtMKTp
-        CAys+Bxp/suSmFJdlhqOqhNjifyQ+qKmU3AsXHLK3dKoHmnyk6Z3BW/jbF8oN2sDcthkOW0+O4AFOTwI
-        zPjY/4swK++UMOttKta9LNfQjFb9UoojwH3gbkTdx62GMcaWvsg5oByeqxbs5yxfjZfAlCyTov6i4bMb
-        WB/diTtbH/qlB9W4OcsGdMp/U9dmJoq6NqGPi1dKI4dc/fO/FcvziJmqTVqdUtQPWhM+B/r8lBhjfYOW
-        NR0LTPEk0D3/+wH7gKd5TX+NqGv7HfgmvsacAtZVfJ/E99lYt7WGC6RNaW1eMD0xxrYLTtZx4FrS7d10
-        APrkTB+Xywt8MQxaA/yTd8fmKera7NNniT8AZjCM+u6P/sIAAAAASUVORK5CYII=
-</value>
+  <data name="telefonoDataGridViewTextBoxColumn1.Width" type="System.Int32, mscorlib">
+    <value>150</value>
   </data>
-  <data name="tsmiConsultaAnual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        qgAAAKoBBgpwTwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAD6SURBVEhL7dM/
-        K4dRGMbxjz9RBiULmwwoGRCDksXmHVi8A6uFMvmzYDGQSAqJlBfgjVl06lZPtz+D8/y237fuOve5znOu
-        us/10KWDjGA1b7bFBj5wkYU26MERnrCZxVoGcYmt6HuTXsU03rCWhVpGcRbzHs9i0IfJqP4s/sYcznGP
-        +SwmytiO423usvgTUzjERBaCoYjpQPQPDa25/hfr8RZlZO8YbttgGyux3sdMjUHJ/G1k/hXLbRuMRYIK
-        s9itNSiX7EQthMFpQ9urNXjEEhbx0gmDfLBr8I2D+IFKlVhe4Tn6m4hreacS3bJX+us4+/XdSb60y598
-        AhS8QlgxVcXwAAAAAElFTkSuQmCC
-</value>
+  <data name="&gt;&gt;tsmiNuevoTrabajador.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="registrarNuevoAlbaranToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="nifDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>NIF</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator11.Name" xml:space="preserve">
+    <value>toolStripSeparator11</value>
+  </data>
+  <data name="tsmiConsultarFacturaParaEditar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAG1SURBVFhH7ddB
-        iE1RHMfxD8VONmRDWMlmZooSJVlKmMVYKlNYWVnYWChSyoKyU6SssBks7DSzmmYli1EWyMIkYmurf51b
-        p9N9b+67Z97YzK9+3e7/nv+/7zv3/M+5jw0N1izuVvhkWXBULeESzvfwY/zFqbLoKAqAXWWwo67iAZZx
-        tnzYVQ3ABFbwOfkHvuErfmbx7zidcgPgPqbxq+9MNAAn8DSLP0nvdy/ms/jNtG5CR/Ai+TUWs3GdNQzg
-        YVpogwByRY2oNbIGATzCAl7iXRZfN4Dt2IJN2JHF1w1gkP4LwB68whf8wbVywDgBNuM9ZtL9gXQf11xj
-        AziMuTTmID7iMm4U49YE4A0OFb6At7iH3ziWNqDrRZ1qgH14nm0sueNXX8F+HMcn7C7qVAMM07a0KX1I
-        szRZDhg3QBdVA8Smc7vlvF/Nt1JuNUDseOdazvzVHMdw5FYDhOJILrugcayDYaoG2IpnLR3Q+GiZWKga
-        oFbVADED0WbNl09XR86aLMJaVQPEDNxpabPGU2VioWqAaKUzLW3WeGeZWKgaoFZVAH3/mOSOGr0ALra8
-        776OWhtq1T969aftJrEvMgAAAABJRU5ErkJggg==
+        4wAAAOMBD+bfpwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAMuSURBVFhHtddp
+        yKdTGAbw31iSbPFhIvsHJcSUhsgSjRiUT8x80MRMmYlMSKRs8QEpkSFkSSh8UooaDSZZGmSbsTWIsox9
+        T7Z06f6/PZ2e5513mf9Vdz2dc59zrnOfe3uYPbbF+bh8inIZ9mw3mQ2Owye4cYoS3Y3Yu91opjgJq9vB
+        SRDdEIjs1U7OBEMEjsdNuA1nYZsaPw/P4CNc2ayZEVoCW+EBfFyH34GX8Qp27ehdWzJrtAQuxDrsjifw
+        Hg7EPXikozc2Am/iBCzBG+X5MfWO+B27lN7YCHyHPcrB1uIHLKq5vHusEYyNwKs4BRfgUdyJJ7EbfitL
+        BGMjcC7WY388hndweH3f3dEbG4HgZnyF+0vexdPYoaMzVgLBIZV2r8aJ7eQ4CJxcCaaV+9oFhS1OIElm
+        QY/MaxcUtjiBMyvMhuTWZt1mCSSl5gaXVLk9oFUojAhsXd4+JKl+sdLOtW5SAvvidbxduTwp9Ou6RQ7q
+        YkRgMb6fgnxbyWiQwHYVNvHeWGGEuXgB13fGgqEo2BwGCZyDNe1gYR/82DFjcGTF/OPTlA24uLPPBFK1
+        8u5DSKVLsRlhTvlKnLCVpOFne8YjZ2D7zj4TyKLJCLyGY9vBASydJA8M4mw8VzdrsV9Vu+4T9CF6R+BT
+        /ImFOLRVGkKcMDX9usbj02C8hKs6Y31IEfqyYv+aMneakhA/vVUeQmp5Nkg03FVOk7p+bxMZfZhfa5Oa
+        P8fPuBQP4aJWuQ9hGQt8gX/wFD7DN/i1anwayyGJ2XPzHH5UWS57pT9IHjioPXCE3Oz2aibTzSYRnYa/
+        q74n3jfV0/xRYZT63krm0gH9VIenG36/fCuXCKlerMLzVbPjgC+W5Bly8xBaWboxc8h0w3GEdEN580RS
+        bp7D84SJhjaJTSA3/QA7dcbixb9URgyJhF9+w0ZIjc/TdNcEh5Wp8+Yxe26ewz/E8kZ3Am/h1Haw6nlC
+        6EEsayfxcHW9LeJHsVaIpIbk2XJ4X2j/X6/jOH2T+Y+LmfO2N7STOKasM4SDcXQ72GJFp39vJTUhzvQv
+        bumZvwJ/NX8800Z6t/YPdjoSH0nymhH+A0n39GjI+1JbAAAAAElFTkSuQmCC
 </value>
   </data>
-  <data name="buscarUnAlbaranPorNúmeroToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="rendimientosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 29</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>9, 20</value>
+  </data>
+  <data name="ListaProductos.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;descripcionDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>descripcionDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;tsbRealizarFacturaCliente.Name" xml:space="preserve">
+    <value>tsbRealizarFacturaCliente</value>
+  </data>
+  <data name="tsmiInformacion.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 29</value>
+  </data>
+  <data name="tsbNuevoParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="dgvListaTrabajadores.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1358, 678</value>
+  </data>
+  <data name="colEliminarTrabajador.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;tsmiBalanceAnual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dgvListaProductos.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1352, 678</value>
+  </data>
+  <data name="&gt;&gt;ssDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>ssDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;dgvListaProductos.Parent" xml:space="preserve">
+    <value>ListaProductos</value>
+  </data>
+  <data name="tsmiConsultaDia.Size" type="System.Drawing.Size, System.Drawing">
+    <value>599, 34</value>
+  </data>
+  <data name="&gt;&gt;tsbBuscarAlbaran_Cliente_Fecha.Name" xml:space="preserve">
+    <value>tsbBuscarAlbaran_Cliente_Fecha</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaMensual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbSobreAutor.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        rgAAAK4B+ff3XQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANXSURBVFhHrZfJ
-        j01BFMa/7yyMbVrQNqZuog0dc2IjISIhLMxhKWLWSAwbCy1i3pCYgz1BzLSpRViQiIQFa3+JfNe5nXPr
-        3dfvdb/+JfVu1Tn3VJ1XdepUXaB+RgFYb2bXSb7w8trM7uuptpldA7AOwNDUuBGmmtlVDQBgr9rpCw4B
-        tADoCM5MSF/qC0PM7BTJBwDmpco6WEjykZmdBTAoVdZiIsl3Pp2Nssn7ak0VZcwBcIjkbwDHAexsoKwM
-        /U4i2Q1gZpBVQvKVPAaw1Z/9LiT/AjgQum92JyYHWYHBJH+G9jAA8xULQVY3HoiXARwM4laSb0v7NLOT
-        JH94cyTJDx6Eb+QcgHYzOx8LgOlJNz34rqE7EWdinZmdCe2MaSQfupFYDuCwKmZ22ndBM4AVHifLvD7D
-        t5q2YIHQV4UTJJ8UlsLMrmi6g9EYkh8BHCH53hPLfDO7CWCEZkv1vPhyFQh9Zc3EiblmdiNXjlImy94q
-        Go32fzoiyOqG5OckMDeTfAnghOs1Zub4RgC7XRgdaJQlJVtzF8kvrteYm/Lpb5NkgB0oJYzRZmaXJOjK
-        g6gXB3Yom2kLeekm+T20VZcsbyvzbU87ETE4syXxdUmVBUh+8gDq8NJpZndyvdc7g/6A21QQxyD5PBVU
-        c0A7YVUo28zsVq73+rb4jttUUDGeL0GFMlIib/FTcrWK13UU91Bik5E40KUf5ecKZaRELge0dPtUvN4f
-        B7r1owOo1yAskY8j+S0E3TcAY+MLJTYZQf4/CH39smOyDqO6qWYT5DPzbLgFwJ5EWaCavDeq2QS5rnfK
-        kGjyE6+mkZnd1SXUzC4CmAJgbVJmpzYpudxzRVMmNLPbfoerZSRHdVApj88qSbWLU5sUly/yQ6wHHcdP
-        ahjp+cfMzpH8CmCNR/9SM7sHYHyZTYrkJB+nu0azcCFcSAqEbKkzY0GFcQkxw0Y0RtmFRAwh+cvXNuWY
-        ZsjXv2Yh+RTA0bQTzx+69umGVcp4z4yFPT1AKHeob92seqXdL46TUkUDTPY+21NFNTQTzwbow2SD91Xz
-        n6donXTsKsJ1Ee0rcxXtfqmtuub10Owfp/nhU+3jVEi3X+eLp9mygO43ylqb/fO8y8tLL/o87/IvYqXX
-        4alxNf4BkujEvqJHkMQAAAAASUVORK5CYII=
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAvhJREFUWEe9l1nITVEUx3+GzDNPhhQyRIiMGcpMJNODJzMlY4iIQsqDBxkSXpAh
+        JYknUYQ8yJg5GR+UkqQ8edH/+9a63/qOc+49Pu7917+79j5n7/3f66y19r5QjSHADeAz8K2M/Ao8BdYB
+        9W1tugOvgMHeUWa0Ac4Dm7xjN7DI7ClAR2Ax0B6YWTOugFXA3n9gP6A58NonPAuMMLsH0AwYADQGetes
+        W8AoYN4/sIPNIwGNZJwDZgPdKsy3tskqAfeAaxXmzyhgePRxhaDAryVAjXHAhJwcDzSxyTqluDiLPuYP
+        AVr8JXA0J58Dk4EGwJUUF2dxRpYA7eq4PXQoYhcAC0P0Og4DU81WWrXNSS9AJQUoBZUqqhO7zO4TnrsA
+        eeAWcD8n59j4kgIuAJNCW9/8YmhHD9QFJQU8BlqFtgrUs9COHnhgeZ2Hc218SQFHgKWhrXIdn5fdA8OA
+        Xxbhl80eGZ5HDzxM2WkWVY6FogJU7/XCipD3y6xvbEJAXVFUgO4Gg2q/X4X+wG2zowdupkR7FmfZ+KIC
+        3tlvGj7Yb/RAS8vxgZZm8mC7kPudrQCJrW3Mi3ga/o2A9/YbBegYlxceAafNS8oYpfEeG3PJKFt9haPe
+        BSjPvRT/SCm9Tn+mUqwLTBfgjY2P6Gki9vtODbIPAie9wwXokNAkyUOnGJsCJ4DlYYGIeskOg+LmLjBa
+        DRfQEFhik+Wh3C588WBK4FA4gKYnH9pa+2REAWuBzTkpF2vMx8TELSwQdcPWO9uAM8CYxHsTzXscs2CR
+        W3TyJXeaxa42kYJKke5QYKo077BP0Ncuo5/CO8IGYLuM+cApC46NKTvNoiYWdgIHwsTTzP1JxMzS1VzC
+        9ZegSqUEXAXWp+y0FIcCd8wWFFjfgSd29uv7qwSr8Ag61K4DK2v0VENxsDplp6Woiqnioqh2EYLuD1vt
+        CN9ifb544U/J/0RShI5dF9mr3Is7dH+QiKR7fXF5pOxIiqjo4g7/HGsq4fYsSISOdaV2Jn4DeOcwgQ2p
+        h08AAAAASUVORK5CYII=
 </value>
   </data>
-  <data name="buscarUnAlbaranPorClienteYFechaToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="tsmiConectarDB.Size" type="System.Drawing.Size, System.Drawing">
+    <value>334, 34</value>
+  </data>
+  <data name="colModTrabajador.HeaderText" xml:space="preserve">
+    <value>Modificar</value>
+  </data>
+  <data name="colModCliente.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsmiBuscarAlbaranXNumero.Text" xml:space="preserve">
+    <value>Buscar un Albaran por número</value>
+  </data>
+  <data name="tsbSobreAutor.ToolTipText" xml:space="preserve">
+    <value>Sobre el Autor y sus Colaboradores...</value>
+  </data>
+  <data name="&gt;&gt;tsmiSalir.Name" xml:space="preserve">
+    <value>tsmiSalir</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn2.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsmiBalanceAnual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAH
+        JQAAByUBlR96zQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAKbSURBVFhH7ZdH
+        i1RREIU/40LMAXNcqBgwIaIiYhYVdTEmEMyKKGLOqGBAzDmgghlB1IWCK0H/mZzmPKgpenqe9PQsZA4U
+        L9x7u86re6rqNrSMkcBkoGceaDS2AG+AM8AB4A7wGBiaJzYCp4Btvh8ATAK6AgOBD8CINL8MOgNzgO1A
+        rzwYMRM4a4d3gWvAeeAdsBDoC7zIi2pguSP3DNgFLAGu50kRCrX2+wgwDzgBfAPGAC+BPsCFklEYDTwB
+        uqf3D9NzMxSDxfUBcMgO1wIrgDXAyrCmJfQAPnvbuoT3NQk8CtdOwGbgGLAY2OqobAAWpXXVoPUK9zJg
+        lAUtIvfyxIiLDt1q4LC/+icwzjqQNu63JqTgSJEa5kh8BeYD5/LkiMEWmdhvtHgUDTnV2DTgcl6UIKG+
+        Bmb7Y7QF/f18ugT5ilIlHqVgxCrgVRVRRUwH3tvxDOAj0M9j64DnNmXGhLS2GfQDt01EpkWqDcrnalDI
+        TwJXTHCTtyCSfRruRepqeK4L2lfpY4GVr+3alycFgQvaBtWYuqAKqVAqS7pZ7Z+AiXmi0WYE5lqcUnPv
+        UHAOpnzPqIvAIGC/1b3HoVZ6SSe3nCGt4Z8JjHcnVAmWYKRqQU1FX3wDGB7mK3WnArNsQ8KYUJqAnEr1
+        R4EpfqdKdtwtWuPVcrnJP7rX9iWNlybw1hVPZfeSI6CrDia1sDtEScg1vzSB9c7ZnVW63k3Xd5kyQCEv
+        0GYEakFOC8iZenyB/4OA0kutd6ktqlxoOAEVlx3u+TI1n4iGE9BLVbcCOhFFdBDoINAwAko/Vb9fVn5x
+        dPod7mV/wr2OW9/D8w+/K7NW5V2+5FO+K/+I4te0F3TMk2/G+jBZdLL2MjU++a5AZ/+il7eXySd/Advp
+        qS6dJBpPAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator14.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbBalanceMensual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiConectarDB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAGxSURBVEhLrZY7
+        SyRREIU/RU1cNdFVVkxkM80WWY0WFR9oYqKygSwIppqsuPgIxFB8baCB/lj54PZQc3va6ZnxQDHVVafO
+        7Z66XbehjHFgC7gAnoA74DH50YyZ05drjbWVWAKegWtgA/iaEz6AXGusVWMxJ6yluxjIE11AjUtgNQYf
+        gLkY6BHzSbMB/89b4Az4FhMdYhr4l7TUbKBYbRY4B/6n5unvAZupRz6lpm9sP/A1fTWiZvkiYCo1bB3Y
+        BY6S6RszJ6cVai3QC7paYBT4kgcrUGryrxiowEjNBZbzJntxGhYaismasMZaN0eh1UDxOMPA7zQC3BXG
+        r4Bj4A+wk0zfmDk5cq2xVo2oWb4I6E/zxa33Iz26pm/MnJxWqLVALyg1uQ6847pDsNTkgxiogINsMA+2
+        gD0qNdmR8AocAt+BvkhoA7nWWPuWtCp7sACchEPFX3fJDfA3mX4xrwqONda20qzV5DFgJpl+O3S8QKdo
+        0rz/YD9HODmd+e2glpoNeLx5zH3Gkeku8w1fyRPO9pcuD/3JcOir8TMnREwA2+kjoJhH+SdLYcUckmuN
+        tU14Bz2EUGR3F026AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;ListaClientes.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dgvListaTrabajadores.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbRegistrarFacturaGastos.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="tsbRegistrarProductoRechazado.Text" xml:space="preserve">
+    <value>toolStripButton3</value>
+  </data>
+  <data name="tsbEditarParte.ToolTipText" xml:space="preserve">
+    <value>Modificar un Parte de Trabajo...</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaDia.Name" xml:space="preserve">
+    <value>tsbConsultaDia</value>
+  </data>
+  <data name="&gt;&gt;codigoDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>codigoDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn1.HeaderText" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="tsbConsultaDia.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="colEliminarCliente.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsbNuevoCliente.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="tsmiInformacionAyuda.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAB
+        AAAAAQABTdB3JwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF6SURBVEhLtZbB
+        TQNBDEVfohSQQxKlAC5pJbQQpYOUkNACXXCGdMANCoEKEFIuQX9kI6+ZDRPQHizN2t//79qemeV8PtNn
+        wAK4Be6AJ+DNTGv5FFvkvA5HdhjxBNgDJ0COSyaMsJPMUxUAVsBrIHgHjsABWJtpLZ9ijlPO6gdfIt8C
+        n5bwAeyAUU4K+JFhhJVDuduqgL25kz8DN5mwz4S1HBf5/hIHqOZeFgHHFZIp8Gg2rcTHQURcpSceVJO8
+        LNU3Bzah3pscN4y+xMu1N18ZRZ+WXU4KyXPgxWye4wGnnmghTnGXWZZDE9Hb0Fazxvt0ibtsGD0cM/iv
+        ZiOshbjLrtTDIQOzAfey7M9m+0QLcZetr4d1BqakWWjyLMcTVptRC3E3CyyDwDLHLwk0lehKgU6Jmpp8
+        pUCnyU1j2ipQG9PWjdYq0N1o5mw5KvQiLlC9ZKpHhQV+PewM9yDLfov1H3YGGO64DsDhLpyQNNyVGUSG
+        u/ST0L9/W74AlgI1yS6ny1QAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaEdicionFacturaCliente.Name" xml:space="preserve">
+    <value>tsbConsultaEdicionFacturaCliente</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaAnual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="colEliminarCliente.HeaderText" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="tsmiBuscarAlbaran_Cliente_Fecha.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        rgAAAK4B+ff3XQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAQISURBVFhHpVdJ
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAQISURBVFhHpVdJ
         j1ZFFD3nqODAIAvsoBLBFhyCE8S0BjAKEheAMsSBhLBwIURRcYq6IOAASGLAEQMhISGBBWJHRWRQFI26
         Qo0JIbLll5jzuK+5Xf2+r183J7nfV1W3hvuq7j23CmiPawE8I+ljkj+S/IHkEZLHSH5D8qSkLwAsBXBd
         OfhyMF3SLpLHAbwIYAYAlZ0AEEAvgFdI/iRpJ4CpZaeR4BpJ75L8DsA9pbIFZttoSe8DuKpUDoeb/BUA
@@ -341,486 +1213,136 @@
         rfA/V5Tt5hAWR4kAAAAASUVORK5CYII=
 </value>
   </data>
-  <data name="crearUnaFácturaToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="tsmiSobrePrograma.Text" xml:space="preserve">
+    <value>Sobre el Programa...</value>
+  </data>
+  <data name="tsmiConsultaDia.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIlSURBVEhLrdZb
+        y85ZGMfxj72EQolsskshxcEcOMCBzSHZxuk0JieDbJpxRBnZzChOJOLAbsYLEEXMFJoMBkemKG/BG5B+
+        T5f6P/+e536e+863Vt1rreu61v/arGvddGYhDuMh3uJjjfx+gENY0FYaDlG6gcf4ATNq/ccaIWt7SuY6
+        5jf0O7ITL7EeY7Adt/EPXuPf2r+D3RiLDbUW2Y4cwX1MxmY8xwkswYiW7PLa+w87Sie6CemA7MK9UriE
+        W5jaFhqAKfgTV0s3NhKFfswuFyfhCk62BYbBKVwrT2JrVnPzJtZha8W7HY7hEk8SruQvie8jX/8Ic/E/
+        FvXX6YqEK2FK4lNdfV4cxPeVsM/4UJtHsaIHb36tfKa8D2QhmZ+OP6oCXuAi9lai31QCU4KbKgTj2lYb
+        pLoSqpmV8L5SDElMvnZ0XabU/E8Yj9X4hN9xBk+HOCQfGXJnvCuDUWoyocL0qsr2bGPvt7ongxFbsRnb
+        1tRkaVuqmIbLOIdtNXLAlrZgg2VlM7aHRVrGEzyr8fcQIeqa5CUHJIHxNIfk0G/GcfyMjTV+wbG2UK+s
+        rJCMarTrkXU5v2sLd0vinDa9uObN9yCPUUo8Zdwzp7GvMW8eEPZXk+uJVfirwvGV9gHZy3Oai9gVuWS5
+        YAlDkzTEOa21edXgJrbWO3Kh3ts2qaA8j23i1fn24mCsxd1BuuhAHoTIRie6Q5KO+r4aVjcjOvkb048v
+        A/tynjTF5loAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="tsbSobreAutor.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;colEliminarTrabajador.Name" xml:space="preserve">
+    <value>colEliminarTrabajador</value>
+  </data>
+  <data name="tsbConectarDB.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="ssDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Nº SS</value>
+  </data>
+  <data name="&gt;&gt;dgvClientes.Parent" xml:space="preserve">
+    <value>ListaClientes</value>
+  </data>
+  <data name="&gt;&gt;tsmiModParte.Name" xml:space="preserve">
+    <value>tsmiModParte</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator13.Name" xml:space="preserve">
+    <value>toolStripSeparator13</value>
+  </data>
+  <data name="dgvListaTrabajadores.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="&gt;&gt;nombreClienteDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoParte.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="&gt;&gt;productoBindingSource.Type" xml:space="preserve">
+    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dgvListaProductos.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="tsbBalanceTrimestral.ToolTipText" xml:space="preserve">
+    <value>Consultar Balance Trimestral de uno de los cuatro periodos del año...</value>
+  </data>
+  <data name="colModProducto.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="ListaTrabajadores.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 29</value>
+  </data>
+  <data name="toolStripSeparator2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="dniDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsmiBalanceAnual.Text" xml:space="preserve">
+    <value>Visualizar Balance Anual</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator5.Name" xml:space="preserve">
+    <value>toolStripSeparator5</value>
+  </data>
+  <data name="&gt;&gt;clientesToolStripMenuItem.Name" xml:space="preserve">
+    <value>clientesToolStripMenuItem</value>
+  </data>
+  <data name="tsmiNuevoAlbaran.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAALWSURBVFhH1ZdJ
-        yE9hFMZ/xoyZIlaGZChRiqUNkilzMqckUyEiVsq8MERmlgpLsZAkG6XYIMoYQllQUpQFPXXu7XzHfe/9
-        /vf7bzz1fP/7nfO+533ue897zr1Qji7AYeAt8Bv4A/wEvraBinXIYlfiKnAW6GMT1gNPgW5xYANQrHPA
-        leiIGAU8BtoH+3lgdbBFyL8mGh0UUzcyIjo8FgIXohFYBRyPRoflwBfb7oPR6XARWBCNHkuBU9FYYhe6
-        Ax/Mvw+YHgc4nAaWRKPHcGBqNFYI6A18BPYDu6MzoFJAV6B/NFYIELYCP4AbwIDodKgUsBg4GY2tECDs
-        BB4A74BB0WmoFJBaKGX32AHsAo4AG6PTkAvQkRgKDAvcklioTEAPiyUBe4B7wOQ4yJALmG/H5mHgm8RC
-        ZQLGAC+BT8Av4Ewc4JAL0B/9E5FaKGXP0AHY28gpWASciN6ShVJ2j57GMuQCOtv5jUgtlLI3ilzASGBm
-        9JYs5O1HgdfGO0AnYJ7taoqzbW5TcuCWZbk63Df7VSx1uxT1uCW0aQJ0xzq2EtDXMj8umnGGi5MLkPGy
-        c2RQ7z8QjUGA/NmxvW53Nqdg2zMOdnFyAar374F+ztkOuBsUZ0jtTKNoUYo3AU+AFVaY1EieA1MKqLvO
-        BOit5rv1fhUutePt1gtSVIVVrfinF0yy5qPneruEEupzYKJdKwckYFvBop6bUwJai5iEajbaGQlQ+71f
-        UNYzrnRxmiJAj+6aUa9pyp0hBY0to3YoQ1ME9HLBy14+ilBbgJJUfV7IklXbq45aVQdE5VmLQlQHHe03
-        JqECzy04/56zbHxtAeOBZXYtATqWa10Sfi74Gsq4wcWpLcDngB6HPrNEHa9G0BQBbcH/LUDZr0+rV/YC
-        OtCa1zOrCRMsOXUt2zobo0qoOZp7s64ANagXtuBoK0B6Cb0EjLVvw0dGXY8zn8YcszlKRh3faX8B9hTm
-        sxIYjeoAAAAASUVORK5CYII=
+        4wAAAOMBD+bfpwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAG1SURBVFhH7ddB
+        iE1RHMfxD8VONmRDWMlmZooSJVlKmMVYKlNYWVnYWChSyoKyU6SssBks7DSzmmYli1EWyMIkYmurf51b
+        p9N9b+67Z97YzK9+3e7/nv+/7zv3/M+5jw0N1izuVvhkWXBULeESzvfwY/zFqbLoKAqAXWWwo67iAZZx
+        tnzYVQ3ABFbwOfkHvuErfmbx7zidcgPgPqbxq+9MNAAn8DSLP0nvdy/ms/jNtG5CR/Ai+TUWs3GdNQzg
+        YVpogwByRY2oNbIGATzCAl7iXRZfN4Dt2IJN2JHF1w1gkP4LwB68whf8wbVywDgBNuM9ZtL9gXQf11xj
+        AziMuTTmID7iMm4U49YE4A0OFb6At7iH3ziWNqDrRZ1qgH14nm0sueNXX8F+HMcn7C7qVAMM07a0KX1I
+        szRZDhg3QBdVA8Smc7vlvF/Nt1JuNUDseOdazvzVHMdw5FYDhOJILrugcayDYaoG2IpnLR3Q+GiZWKga
+        oFbVADED0WbNl09XR86aLMJaVQPEDNxpabPGU2VioWqAaKUzLW3WeGeZWKgaoFZVAH3/mOSOGr0ALra8
+        776OWhtq1T969aftJrEvMgAAAABJRU5ErkJggg==
 </value>
   </data>
-  <data name="consultarUnaFácturaToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="tsmiBalanceMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAMuSURBVFhHtddp
-        yKdTGAbw31iSbPFhIvsHJcSUhsgSjRiUT8x80MRMmYlMSKRs8QEpkSFkSSh8UooaDSZZGmSbsTWIsox9
-        T7Z06f6/PZ2e5513mf9Vdz2dc59zrnOfe3uYPbbF+bh8inIZ9mw3mQ2Owye4cYoS3Y3Yu91opjgJq9vB
-        SRDdEIjs1U7OBEMEjsdNuA1nYZsaPw/P4CNc2ayZEVoCW+EBfFyH34GX8Qp27ehdWzJrtAQuxDrsjifw
-        Hg7EPXikozc2Am/iBCzBG+X5MfWO+B27lN7YCHyHPcrB1uIHLKq5vHusEYyNwKs4BRfgUdyJJ7EbfitL
-        BGMjcC7WY388hndweH3f3dEbG4HgZnyF+0vexdPYoaMzVgLBIZV2r8aJ7eQ4CJxcCaaV+9oFhS1OIElm
-        QY/MaxcUtjiBMyvMhuTWZt1mCSSl5gaXVLk9oFUojAhsXd4+JKl+sdLOtW5SAvvidbxduTwp9Ou6RQ7q
-        YkRgMb6fgnxbyWiQwHYVNvHeWGGEuXgB13fGgqEo2BwGCZyDNe1gYR/82DFjcGTF/OPTlA24uLPPBFK1
-        8u5DSKVLsRlhTvlKnLCVpOFne8YjZ2D7zj4TyKLJCLyGY9vBASydJA8M4mw8VzdrsV9Vu+4T9CF6R+BT
-        /ImFOLRVGkKcMDX9usbj02C8hKs6Y31IEfqyYv+aMneakhA/vVUeQmp5Nkg03FVOk7p+bxMZfZhfa5Oa
-        P8fPuBQP4aJWuQ9hGQt8gX/wFD7DN/i1anwayyGJ2XPzHH5UWS57pT9IHjioPXCE3Oz2aibTzSYRnYa/
-        q74n3jfV0/xRYZT63krm0gH9VIenG36/fCuXCKlerMLzVbPjgC+W5Bly8xBaWboxc8h0w3GEdEN580RS
-        bp7D84SJhjaJTSA3/QA7dcbixb9URgyJhF9+w0ZIjc/TdNcEh5Wp8+Yxe26ewz/E8kZ3Am/h1Haw6nlC
-        6EEsayfxcHW9LeJHsVaIpIbk2XJ4X2j/X6/jOH2T+Y+LmfO2N7STOKasM4SDcXQ72GJFp39vJTUhzvQv
-        bumZvwJ/NX8800Z6t/YPdjoSH0nymhH+A0n39GjI+1JbAAAAAElFTkSuQmCC
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAH
+        XgAAB14BODEn8gAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAALOSURBVFhH1ZZZ
+        6E1RFMZ/hkIyZMyQZC5lTKQUCQ+mByQvHiTTmzKUDMkQoUiRCBlSyhQvpqRkfCFzIjOZJeFB9NU6tfu6
+        99899/Dw/9Xu7r3WOufsu/da395Qy2nuhn9BHaCfG0tQD/gGNHRHUWYBv4HzwASgrgcE7YE/QEd3FOUG
+        8ArYDpwFngCLgZYWNyAm0N/shRgBPABGxq/+/UBgB/AZ2Af0idi5MYHZ9o5CnAJmRv8aMDbxtQWWxeo8
+        Bt4Ad4GXwMokrmp6xkuzpJoGXLAY0Q34lOy9KkGT6GpxudkFLE3GynL908GJTYwGTpvtftj6mr1i2gAf
+        gVZmnw8cMpu24n2smOgOfADWAs+Bi8AUoL49VyOrga1uBJrEy7uYfTrwE3gEfI+xUNKOj+p5DawDOtiz
+        JZGgKKPLNWW/8zSS8pI7Aq3QlsiXw8AwD0jZAOx0I9A0PuS1LrX8EXuucq2JFqEjv4Cp7sxoDNwC9gKD
+        gHaRbNeBzR4MtI48UAV8cWcJJkfcOXekNItEUm2/Cx2QyOjfOlqRm9HXSjQyv3MFmAQ8CwUtzLgQLaEt
+        6mz+FO39w0jQBcABD6iGOSHPQis1xPwpxxO5VlVp6zpZTG5WAcujfwKYaP6MHsBb2yIl/MZkXBW7gRnR
+        10qUO5DkW2E26YK0pdBlRrI7Jvo6iPwjIlNXVYyzH1joxjyoUnpHfx6wzfxCq/Q1zhNvLyos37Lo4WwJ
+        VV5HzC90t1CFSBEl5WnbE60i9AIpWdYkv1K1bKx/rw+lMWq9QoJVBTqwhA47bZn0wA++siwCrsbBorYe
+        OJmMNwHHkrHaZWAJ0CDGEjYJlg6ug3nvkZqAPpqHNTGBFMl9LiQuuiFrf+9E5lbabseq6Pmh/uJKORNy
+        exS4V0XTBLRVpa51FaEJjHJjTobX6glo+XWtchHJ0/S8X2ArRvcDF5BqWiHN/+/8BbuBwdLyrrurAAAA
+        AElFTkSuQmCC
 </value>
   </data>
-  <data name="tsmiInformacionAyuda.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAB
-        AAAAAQABTdB3JwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAF6SURBVEhLtZbB
-        TQNBDEVfohSQQxKlAC5pJbQQpYOUkNACXXCGdMANCoEKEFIuQX9kI6+ZDRPQHizN2t//79qemeV8PtNn
-        wAK4Be6AJ+DNTGv5FFvkvA5HdhjxBNgDJ0COSyaMsJPMUxUAVsBrIHgHjsABWJtpLZ9ijlPO6gdfIt8C
-        n5bwAeyAUU4K+JFhhJVDuduqgL25kz8DN5mwz4S1HBf5/hIHqOZeFgHHFZIp8Gg2rcTHQURcpSceVJO8
-        LNU3Bzah3pscN4y+xMu1N18ZRZ+WXU4KyXPgxWye4wGnnmghTnGXWZZDE9Hb0Fazxvt0ibtsGD0cM/iv
-        ZiOshbjLrtTDIQOzAfey7M9m+0QLcZetr4d1BqakWWjyLMcTVptRC3E3CyyDwDLHLwk0lehKgU6Jmpp8
-        pUCnyU1j2ipQG9PWjdYq0N1o5mw5KvQiLlC9ZKpHhQV+PewM9yDLfov1H3YGGO64DsDhLpyQNNyVGUSG
-        u/ST0L9/W74AlgI1yS6ny1QAAAAASUVORK5CYII=
-</value>
+  <data name="&gt;&gt;tsbRegistrarFacturaGastos.Name" xml:space="preserve">
+    <value>tsbRegistrarFacturaGastos</value>
   </data>
-  <data name="tsmiSobrePrograma.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAHuSURBVFhH7ZY9
-        Sx1BFIYfY2GCBhTyUSmmEkRFEQISMBhTBVEb/4CFKARELRQkRTARCwVBAwGrkDQSg2ChaECRiAYCgqWW
-        Kf0V8urZ6+w498Ku1+UWPnBg77k7877zdWbhniseAB3A24xCWtLM8QOYByYzigXgeyT+CNh03WTElmlT
-        DaxbsgJ4E5iyJNEW18mLNKUdM/AMmAXmbhHv4zp5CRrIktI0oD3QHVjXULyK93eDOqDGTzoEDTxNsAc+
-        AGXWTmZ6r/umHvgL7Nm+GgEqnf9F0EAa+uxIndkMCp3zIeAXMAN8A3Y8E0Ux8M5qyDLw0XJVwAGwaEda
-        S3EIjAHbjsmggYcF9kCTvePyExiw0Uej0zEcB/447w0DK8AG0Gy5oAHtAb9sRiEhnxfAkY1OM1Fuo50C
-        Bu2dLluiJeCz0zZoIA2RiROgxzaoTGg2xQTwD/jktSuaAaF11+y1AMe26yN0UnQqfIpqIA2lZeAc+J1x
-        SLN0ZiCNgVbniOo5KTkDj61AJOW5U6T0nBRpSvuSXavp7RlFv2nmiCqgf+Pli/+BnMqyOvXzoZCWNFOh
-        z+mYe6PTuZDulCfAmp8EGoEvfvIuaAC++kn78Fj1k8VC9XzU1k632n7gtpwGTp3fL/1ObsvrwDdCoaj1
-        O7gnxAXr9qmnjSbfRwAAAABJRU5ErkJggg==
-</value>
+  <data name="tsmiRegistrarGastos.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
   </data>
-  <data name="tsmiSobreAutor.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        6QAAAOkBVJIUSwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAL4SURBVFhHvZdZ
-        yE1RFMd/hswzT4YUMkSIjBnKTCTTgyczJWOIiELKgwcZEl6QISWJJ1GEPMiYORkflJKkPHnR//vWut/6
-        jnPuPT7u/de/u/Y+Z+/93+ustfa+UI0hwA3gM/CtjPwKPAXWAfVtbboDr4DB3lFmtAHOA5u8YzewyOwp
-        QEdgMdAemFkzroBVwN5/YD+gOfDaJzwLjDC7B9AMGAA0BnrXrFvAKGDeP7CDzSMBjWScA2YD3SrMt7bJ
-        KgH3gGsV5s8oYHj0cYWgwK8lQI1xwIScHA80sck6pbg4iz7mDwFa/CVwNCefA5OBBsCVFBdncUaWAO3q
-        uD10KGIXAAtD9DoOA1PNVlq1zUkvQCUFKAWVKqoTu8zuE567AHngFnA/J+fY+JICLgCTQlvf/GJoRw/U
-        BSUFPAZahbYK1LPQjh54YHmdh3NtfEkBR4Cloa1yHZ+X3QPDgF8W4ZfNHhmeRw88TNlpFlWOhaICVO/1
-        woqQ98usb2xCQF1RVIDuBoNqv1+F/sBts6MHbqZEexZn2fiiAt7Zbxo+2G/0QEvL8YGWZvJgu5D7na0A
-        ia1tzIt4Gv6NgPf2GwXoGJcXHgGnzUvKGKXxHhtzyShbfYWj3gUoz70U/0gpvU5/plKsC0wX4I2Nj+hp
-        Ivb7Tg2yDwInvcMF6JDQJMlDpxibAieA5WGBiHrJDoPi5i4wWg0X0BBYYpPlodwufPFgSuBQOICmJx/a
-        WvtkRAFrgc05KRdrzMfExC0sEHXD1jvbgDPAmMR7E817HLNgkVt08iV3msWuNpGCSpHuUGCqNO+wT9DX
-        LqOfwjvCBmC7jPnAKQuOjSk7zaImFnYCB8LE08z9ScTM0tVcwvWXoEqlBFwF1qfstBSHAnfMFhRY34En
-        dvbr+6sEq/AIOtSuAytr9FRDcbA6ZaelqIqp4qKodhGC7g9b7QjfYn2+eOFPyf9EUoSOXRfZq9yLO3R/
-        kIike31xeaTsSIqo6OIO/xxrKuH2LEiEjnWldiZ+A3jnMIENqYdPAAAAAElFTkSuQmCC
-</value>
+  <data name="&gt;&gt;ListaProductos.Parent" xml:space="preserve">
+    <value>PanelPestañas</value>
   </data>
-  <metadata name="BarraBotones.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>132, 17</value>
-  </metadata>
-  <data name="tsbConectarDB.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAGxSURBVEhLrZY7SyRREIU/RU1cNdFVVkxkM80WWY0WFR9o
-        YqKygSwIppqsuPgIxFB8baCB/lj54PZQc3va6ZnxQDHVVafO7Z66XbehjHFgC7gAnoA74DH50YyZ05dr
-        jbWVWAKegWtgA/iaEz6AXGusVWMxJ6yluxjIE11AjUtgNQYfgLkY6BHzSbMB/89b4Az4FhMdYhr4l7TU
-        bKBYbRY4B/6n5unvAZupRz6lpm9sP/A1fTWiZvkiYCo1bB3YBY6S6RszJ6cVai3QC7paYBT4kgcrUGry
-        rxiowEjNBZbzJntxGhYaismasMZaN0eh1UDxOMPA7zQC3BXGr4Bj4A+wk0zfmDk5cq2xVo2oWb4I6E/z
-        xa33Iz26pm/MnJxWqLVALyg1uQ6847pDsNTkgxiogINsMA+2gD0qNdmR8AocAt+BvkhoA7nWWPuWtCp7
-        sACchEPFX3fJDfA3mX4xrwqONda20qzV5DFgJpl+O3S8QKdo0rz/YD9HODmd+e2glpoNeLx5zH3Gkeku
-        8w1fyRPO9pcuD/3JcOir8TMnREwA2+kjoJhH+SdLYcUckmuNtU14Bz2EUGR3F026AAAAAElFTkSuQmCC
-</value>
+  <data name="&gt;&gt;trabajadoresToolStripMenuItem.Name" xml:space="preserve">
+    <value>trabajadoresToolStripMenuItem</value>
   </data>
-  <data name="tsbSalir.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAHZSURBVEhLtVW7TsMwFLVY2ZCA1r5paXyjIgYWkPgHBIjv
-        4PkD/AQjAhZGGJh4fAM7UCYWEKi2Ay0MSIBANyRR7fSRivZIZ8m1z4l9H2asC8KiX9IgNxXHSwOyZsB/
-        /6Os0TcNcsNw6bn7ekJDIDTg3g3glwH86cYbwG8DePxSrk65Om2hQK4aKL+5Qr3pNZUnV1w9C1rgdvxH
-        bQR6k/ZqEWy5uhHoz2lBHSqajtyZ/okeG/twxVtNMifRAiG9FoGnVrANjKhcu8I26bqqvGWDPEyDscHT
-        5OyoKsm5DD1/3kxWHrKiNhXH/UicStGqlthAi2DB3dQPSZNuhlGdW8EcBhqCHcPxyv3uUoFcZ4rjhRXI
-        Y1DCmR/GRqJGE6LhxtN1gGfMAN71Mngs4uvzBIYJFa9Wk/xRMuMKyxhQxzPKeFeDgv+YiHWDEf6igrKy
-        DbzmQA3iHnINhnxFQ09ytKhfg5xlGgKuMZrnw2i0eyh/Ro0WJ+ggDQ5oVNB7kuQpemDSahrEsBOiUS9N
-        F61NNGIHNa5DjsuWeAJ6LP794IDcdHUt0EkyzZeHQjRCjkuuXls0CzhuQO5SJWSEHMYnPsrceR5QmdHI
-        VYDnBuTt36tHlLfURFTnaSl2wC8itV6c2tdXCgAAAABJRU5ErkJggg==
-</value>
+  <data name="tsbBalanceTrimestral.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
   </data>
-  <data name="tsbNuevoCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAGESURBVEhLzdWxa1RBEMfxj5FEA4ZEBDuNiGBhEZBgp4Qg
-        RFBBC0Eigig2KoKkEQvRRkMICnZCtBHsxEKrGFGJ+nfYCtYWaQwDG1iGd+e9nEi+8OOW38zOvX27b5Yt
-        wjacwJ2i48X7J4zjI57gbFGMV7A/J7dlBN9wJAeKF7HI2TT3cDGbFZdwN5ttiNewI5sVEYucTfMpGw30
-        ktOR99idzYo9eJfNNlzG/WxWPMBsNtswgLe4mgO4hjclpy+G8BireFr0FY8wmJP7YSeOFsW4b3bhAhbw
-        vINif07lib1wBd8xh2M42KBDmC6toxUP8azF+409ilXEQZjMwcxpvMhmFybwA38qvcZwTtzgC8ay2YEo
-        Uhe/WY0Xc3JwGC+z2YVz6cmnqvHvph52Hrez2YUbpVjMOVlaSvwuFX9vnnCmnJpeiRuu0wp+Nt140bg+
-        tzg90SI+VEU3njwU+9FIfFjLpYHFcrtpH0bxCmul8C/cykUzcQdfx/xfNFPNiT86gO2V939YB6MqUpGF
-        f99HAAAAAElFTkSuQmCC
-</value>
+  <data name="tsbNuevoCliente.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
   </data>
-  <data name="tsbNuevoProducto.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIMSURBVEhLrZTPi81hFMY/MRRNygIroZlSFHYWLBgRCzYa
-        YSFRNpQdGxYU+TFKya+s2FhoLFBSRITs7BBl4w+wsddnem698879ft17zVOnzj3nec57v+d9z4H+sDM2
-        q7gFXAOOAc9j+sZu1uRB8BrYCpwHFsb0jZkbGD+At8CTOlHAnBy5feMocAbYDYwA24BTwA5gczgHgLPA
-        kUr7TywGbgP30oaXwHXgJ7AXmAC2JCdHrpqecTXi4YYDXsRKjpq+4Gdb2BezHNiUy90OXAQuAfuBV4O0
-        SFwG9tXBLpDjYT1jLjAG/AG+AL9qQgFzcuSqUduIeRmer/lH6xO3v+eAN8BoTN9YZw7kqlFrDWvNwAXg
-        Sl7Fh1yqT/M4sAdYDXyM6RszJ0euGrXWsNY0+K4fF7/nABtzme+Ah7nQdTF9Y+bkyFXTwWQxKyzKv1pa
-        EGqsAk4C32P6xpqwJF9k7alpfQasqVkVVgK/Y/ptsNbT1GYI2AXcBz4Dp4EVtSJ7x15r3faTGrXWsJZr
-        3drT4Gc5qY8yZCfSuoOZi8MxX4wxc3LkqlFrjUaU69f+Hcqnfsqa7hywIDFbK2eq111qzEBrsjigDa01
-        WpOzccC39LTbJYu2A9SotUYj3OnjwAPgfS7TgekMUX3A2rwcV7cvy827rMi3Yn5W840M4l3gTkzfmDk5
-        cv8bGzI4mn5P+AuxRnqIYJYjxQAAAABJRU5ErkJggg==
-</value>
-  </data>
-  <data name="tsbNuevoTrabajador.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAH8SURBVEhLrdVLyE5RFMbxHyEkl4mRiFJSMkG5GzARQwYk
-        ZUDGShQGJpKB+kIpIwyQictAjFxiIiGXiFCU5FKuybVV69TpnPf9vv3KU6uz9tmX/97rrL0OZVqAT/jT
-        gx1sLtJNi/E5J/VhY4G9LAVUi99NwPLmgJomYEr6d0oAVViuYHoB4DiupT8goL74KEwsAEzFjPT7BSzJ
-        sLzFeqzC5i6AONmami3N9/0CrnbIiMqagG2N/qIQBeAkxnWwoY2xwzC6ZiPz/YCAY+nvwp4ebFPOKwZE
-        er7owU7nvGLAv6oYcALnazarNm5shuUoltXeh/4L4GLelfv4idm1vmJAN0U2/cKW9L9gR62/KyBu7UN8
-        xGNcwDoMbg7EPTzNlI47sLLW1xEwGc/wFWdxANdz8rnM+UqL8CFPUVXaOHW1kRYgOuLlE0zDkLw4odX4
-        gb3ZDlCU4wjleAzCBvzOZ6gFWJG7iJ2Foq5Eu4Lsy5NFCOdm37za/NBlnEm/BdiNd7mbnVlTYpGIb8Dn
-        ZzueUY/Cj6w6VbPneaqOgNjh6/QP4VEucgNrMwWjvRBzcKmL7c81WoAqJDMb7SpEkYLfs+CVqAUYkbXk
-        Vn64MfnziI8fP5+I/zfcLLQY30rTOPp7vMkU3Zo3OW7pbRzu0SIKLU3CEbzKkDzAdgxvDizVX/KN0c5i
-        0BmGAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="tsbNuevoParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAICSURBVEhLlZZNiI9RFMZ/UxNGNpISUoPVNKEsbCx8lTQL
-        H2VlM1lYTJMSUVhJJLJhI6SURLKhGR/FYtJsWFtMQ9lQvrOQED3T886czvvO+3/fp546/3vOvc895573
-        3j/MYDmwFdjWgUvDnMY4DPwB/jXgF2BzXqAO2rkWvwCsBlbW8JlFfgGDeaHZsN2TerOjAg+BJ8ANzzkN
-        dOWgjAEHr8iOCkjgMbDQGWvebWBeDoxoI3C/4kzE8zkwoo2Ayrg38TVwKwdGZIHFFa0ZqfJEjLUVuFdR
-        gshrjpsL7ATeAq+AHUB3WHcaWWABsL6GPV74ved9Bb7ZfgNsSuuXBNYBBxI3hnjV/S/wAOjzmFp1g8ul
-        b2RLiC8JXK0oyyP7VH/t+E7of21gt22VTR/jO9tTyAJ1GPIOF4WxfMhrvN6eYiALaDdXEvfbdx14YVtj
-        8uksJmzvsu8jcMZ2SeAk8DLxkn03gee2NSbfD+Cz7RP2TfpLn0IWqMNx4Husb0WJlrgJiqxLAoeAp4lF
-        urpRfzvLApeBY+G3SqWsps8pC+wD7iYenJnPKe/wKDAnjM8PF+BwGC8JdILa86xFPgCjwIjbVx12JE9o
-        K1CgHzgHfHLfK7NVOUho8+BUYdzdNSuW+eAuNngyM5X9TzdGLRQgkXxFNKGuhtoXrYAyafK3JXJtpzf5
-        P/kCsto1FFhTAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="tsbEditarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAGeSURBVEhLnZY9KIdRFMZ/YmBhUSRfk8Vgk0gZ2RjYSEkZ
-        ZFEGpQxGZZPBYEDCZGA1S8nsswxkYGIg0VPn/bud/9e9/6eeuveec57n7b73PfeFfzQBu8Az8JvAL+AK
-        mAy08lAPPFrBt41j+RqYLXrhDCuWcAa0+GAZVAGjwA/wCdT6BOHEDAZ9IAGnptHnA8K5BTt9IAFbpjHs
-        A4I36AGmIzgB1FlNkkHKSZq3miSDEWA1gktAo9UkGVSCJINZYCeCm0CH1aybRn+gm4M3eCqw18U4ZzXq
-        BOP2XeTBGyh5KIK9xQQ9vEGl0IM1+EXBG2h/fc8R74AZVyu0AgfW+D6AbaAmTPAG2dxT/WY5LDTxG4tf
-        20NoPBYmeYNYhOLiGjBg470wsRKDUFxd+M3G2dpUmJxqEIof2X7rRGkLtfbg23aKQXMB8WrgMBDPPr4c
-        Ugw2LPc4ENcJ0to90O4LhJQLJzslekqJ79tc620+OUPsldlteS9Wc2nz21LiQqlLX3ubQe1ZOSH1R6GX
-        XhbFflsugn6jy/3d7t8FoMtp5OEP7HzNSOuV0OYAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="tsbVisualizarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAJDSURBVEhLtdXdy45ZFAbwnzCRwihNHBBCag4YzTQiaQZF
-        IYrR+ChTSMp8RMSBaMoINQczk+/PI0qNGUI+c6AkBxwMU3PuYA7mX5jW29pv97uf+/Hylquu7ufe+97r
-        2nvtda0HjuLKAHkSH+gHt/DhAHkaWzGyDtrEn/XAO+AXnMEP9UQTtcDcllQULq++DYH12F2N90Et8C5Y
-        gSXvU+AzLHxbgUW4k7yOOY33mutyTZ2iYfnsgyIwPnfTxk8wpfE+E2Mrgaiqe9hWxe8VmIEtXbgsL/8f
-        vMKF5DM8wr/4CL/hiyp+r8A8nHgDIzVrsRN/4Bp+xBPsyLGpVeweFIHhmNyF97Na4rkSozAEN9JsI3Ab
-        P1exe1AEJmB1C/dkjm9iIr7J9+D3OIjnON/NcEVgekvug09z10ey76zChuTXedmXsSlP1IEiML8l78G/
-        c3EE+7hlfnEWyKFMUweKwNCWZhaM+a/wHWZ1aR9RIHu7mbYMRnnVi4OR37iLMN8gTMJPyc9z7fFsGxcb
-        cXtRBEZjdsVow+HwqJ5vcTgrpszHCSN9UT2X0pAdKAKfNnZWGCk5gFO5y814mIY6ls7dj134K+c7UAQi
-        WCm/NoahXmRlrcl72Yi7+C9N+DKdPa5NYExLitoY1RQlG3+1j7Ed+/J3iE/LE3YIDATNZvclfm901DhR
-        z0nO4XVeZN2W++PVLILSrsMTRSSM+6Ds5FecbZhnae6oNlUbo+k1L7eIxMVHKnswuDJXmC6aWW26NkZ5
-        11hQ+tL/H9evroxqluQAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="tsbConsultaDia.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIlSURBVEhLrdZby85ZGMfxj72EQolsskshxcEcOMCBzSHZ
-        xuk0JieDbJpxRBnZzChOJOLAbsYLEEXMFJoMBkemKG/BG5B+T5f6P/+e536e+863Vt1rreu61v/arGvd
-        dGYhDuMh3uJjjfx+gENY0FYaDlG6gcf4ATNq/ccaIWt7SuY65jf0O7ITL7EeY7Adt/EPXuPf2r+D3RiL
-        DbUW2Y4cwX1MxmY8xwkswYiW7PLa+w87Sie6CemA7MK9UriEW5jaFhqAKfgTV0s3NhKFfswuFyfhCk62
-        BYbBKVwrT2JrVnPzJtZha8W7HY7hEk8SruQvie8jX/8Ic/E/FvXX6YqEK2FK4lNdfV4cxPeVsM/4UJtH
-        saIHb36tfKa8D2QhmZ+OP6oCXuAi9lai31QCU4KbKgTj2lYbpLoSqpmV8L5SDElMvnZ0XabU/E8Yj9X4
-        hN9xBk+HOCQfGXJnvCuDUWoyocL0qsr2bGPvt7ongxFbsRnb1tRkaVuqmIbLOIdtNXLAlrZgg2VlM7aH
-        RVrGEzyr8fcQIeqa5CUHJIHxNIfk0G/GcfyMjTV+wbG2UK+srJCMarTrkXU5v2sLd0vinDa9uObN9yCP
-        UUo8Zdwzp7GvMW8eEPZXk+uJVfirwvGV9gHZy3Oai9gVuWS5YAlDkzTEOa21edXgJrbWO3Kh3ts2qaA8
-        j23i1fn24mCsxd1BuuhAHoTIRie6Q5KO+r4aVjcjOvkb048vA/tynjTF5loAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="tsbConsultaMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAK4SURBVEhLlZTpy89pFMY/1igyRU3GmmUwyJoQXpH1lWkk
-        eccbM2SZZCmSJTNNo8zINmSbUsgydhqye8M7NSb+CP4CfZ6u++n2zaPHVaff+Z37nOt7n+2Gz2MMsBO4
-        B7wGZkb+j20XMLoZ1B58B1wC/gbmAF2ArcDciLo2z84AF4FRTZK2sBK4A4yobB2B36oPqGsr0NeYFZWt
-        TWwADgMdgEHAX8Bt4E+gb0Rdm2f66GuMsW3Cm2+K7u9D4DIwvuFXY0J89C2xm8P1Eay5Kf4BbI9tXMPH
-        hi8G5gHDG2fF11g55JKzFTbp26TqdEyqzhYCj9LwtcBG4DTwLzC78pucWDlGhrMFjpmTIAZnegrGps69
-        KlvBV8B54Mf8l/hKOIScLSPsLJebSGZd2wtJh0XMeiJwNGeOsDvUkqoz7dg5GQX7K10sBW7GZw+wF7iV
-        8t0A3gPdUn8/3DXcvAF+AQ4BB0JmDc2mYAlwItl5y1fAVaAnsAp4nA0Xcsglp9xMS4mUr+PUOTUuuB5i
-        byuZMe/S1C2pQIEchW+qhvnADxGX5lPwto7iM+B5duMtMKTpCAys+Bxp/suSmFJdlhqOqhNjifyQ+qKm
-        U3AsXHLK3dKoHmnyk6Z3BW/jbF8oN2sDcthkOW0+O4AFOTwIzPjY/4swK++UMOttKta9LNfQjFb9Uooj
-        wH3gbkTdx62GMcaWvsg5oByeqxbs5yxfjZfAlCyTov6i4bMbWB/diTtbH/qlB9W4OcsGdMp/U9dmJoq6
-        NqGPi1dKI4dc/fO/FcvziJmqTVqdUtQPWhM+B/r8lBhjfYOWNR0LTPEk0D3/+wH7gKd5TX+NqGv7Hfgm
-        vsacAtZVfJ/E99lYt7WGC6RNaW1eMD0xxrYLTtZx4FrS7d10APrkTB+Xywt8MQxaA/yTd8fmKera7NNn
-        iT8AZjCM+u6P/sIAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="toolStripButton17.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAD6SURBVEhL7dM/K4dRGMbxjz9RBiULmwwoGRCDksXmHVi8
-        A6uFMvmzYDGQSAqJlBfgjVl06lZPtz+D8/y237fuOve5znOuus/10KWDjGA1b7bFBj5wkYU26MERnrCZ
-        xVoGcYmt6HuTXsU03rCWhVpGcRbzHs9i0IfJqP4s/sYcznGP+SwmytiO423usvgTUzjERBaCoYjpQPQP
-        Da25/hfr8RZlZO8YbttgGyux3sdMjUHJ/G1k/hXLbRuMRYIKs9itNSiX7EQthMFpQ9urNXjEEhbx0gmD
-        fLBr8I2D+IFKlVhe4Tn6m4hreacS3bJX+us4+/XdSb60y598AhS8QlgxVcXwAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton18.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAG1SURBVFhH7ddBiE1RHMfxD8VONmRDWMlmZooSJVlKmMVY
-        KlNYWVnYWChSyoKyU6SssBks7DSzmmYli1EWyMIkYmurf51bp9N9b+67Z97YzK9+3e7/nv+/7zv3/M+5
-        jw0N1izuVvhkWXBULeESzvfwY/zFqbLoKAqAXWWwo67iAZZxtnzYVQ3ABFbwOfkHvuErfmbx7zidcgPg
-        Pqbxq+9MNAAn8DSLP0nvdy/ms/jNtG5CR/Ai+TUWs3GdNQzgYVpogwByRY2oNbIGATzCAl7iXRZfN4Dt
-        2IJN2JHF1w1gkP4LwB68whf8wbVywDgBNuM9ZtL9gXQf11xjAziMuTTmID7iMm4U49YE4A0OFb6At7iH
-        3ziWNqDrRZ1qgH14nm0sueNXX8F+HMcn7C7qVAMM07a0KX1IszRZDhg3QBdVA8Smc7vlvF/Nt1JuNUDs
-        eOdazvzVHMdw5FYDhOJILrugcayDYaoG2IpnLR3Q+GiZWKgaoFbVADED0WbNl09XR86aLMJaVQPEDNxp
-        abPGU2VioWqAaKUzLW3WeGeZWKgaoFZVAH3/mOSOGr0ALra8776OWhtq1T969aftJrEvMgAAAABJRU5E
-        rkJggg==
-</value>
-  </data>
-  <data name="toolStripButton1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAANRSURBVFhHrZfPb1VVEMe/nw0oFKsLoBugFIylQlDBhA2J
-        xpBodMGvGl02BpVf1cQfGxeUGH7pRhMVatC9Rgg/pFpQSwwsbEJMdKFr/xLzfZn3Mve8+/pe+/pN5t5z
-        Zu7MmXvOnDlzpN4xKOkgcBG4FfQz8H283f9K0gFJD5fK/WAr8KUHkHTM/fKDAJJGJJ1MzmwoP1oMHgI+
-        Bn6Q9HQp7AG7gavAOUkrSmE3bAR+iensF+Nha0spqMNOSe8C/0j6SNKbfdCLye4mYE7SWOK1A/jJHkt6
-        Pd5LJuA/SZPJ/PpwYjjxKlgJ/JX6qyQ941hIvJ4Rgfi5pHcSewtwp9YmcBr4M7qPAL9FEN62c5J2ABcy
-        SXqiMNNC7BrCiTwTB4Czqd/A48CVUDJekPSeG8CZ2AXrJe2LOHk+2ttiq3kLVpBstTkBXK8sBfCFpzsp
-        PQbclfQ+8GskFsunJa2J2ZpuUixXBclWdCtOPAVcagoHncniq6z0aPzpmsTrGcC9IjBfBWYknQq5x2w4
-        fljS28HMDvSLvTVb8y3gfsg95nhz+kfNWWYHapHGGAU+M2O2GUQLOHDE2cxbKGgOeJD6bpvX7DvzvVEa
-        MYrgnPHT61IKKwB+jwA6GTQFfJPkbk8l+WTotCGPAfxYMjo54J3wUqIJ4Oskd3sifxM6bWgbL5agTZhR
-        wx+JU/JlU7R9FLdQo9NA4cCsH87PbcKMGr4d8NIdN0V7KQ7M+eEDaMEgrOGvA+ZT0M1LWps/qNFpIPFb
-        Qej1axyTPSj1jE46iT/WzIavSTpaCCvoxF8InXQS3+WdM6QG4sTrqgR8G0Xop5I2S9pf0PZSp0Sy5Vwx
-        0GRejhqum5Id9UHlPP5kTardU+qUCP6zcYi14OP4ehclv/8FzgN/SHolov854DtJQ3U6JcwHrpW7xoJP
-        UkFSQcqWPjN2tSnXIGfYDI9RV5AYLsP/jrUt8WHMkNe/F7oh6YPSSOQPl32usGoxFJmxsqeXCc4dtu3K
-        akG49nPhuKkU9IHhsLmjFHSCZ+LmMl1MDoWtrn9ewuvkY9cR7kJ0sXDddy2K2o5r3gt8ofDltHn4dLqc
-        Gpad8PkSabYuoJcMZy0Xlr6ezwbNBPl67r5vxE6vq0vlTvgf80XEDf//jwAAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="toolStripButton2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAPtSURBVFhHpZfbq1ZVFMXHryxLLfPBJFPyWhmZmohFFyqV
-        HkxNpRtEDz2kqKmVUj6ImZoF0tULiRAI9pAlZmppnrJIn6wIJPK1vyTGdm6d3zr7fGef44D5fWuv69hr
-        zTnW3FJ7DJP0AvAJ8BNwEvge+AE4CpwG9khaJGl4OfhaMBHYC/woabWkqZKuKztJQtJkSeuAM8DHksaX
-        nQaCm4GtwDFJD5SNLfCgSQPbJN1QNvaHO/0WkpaWDYPA8phrUtnQBL/peuBfSZslvXYN9nSa9x6gx/+p
-        rjfsUJKek/RS/A/agP8krUnTjwZ+t0+lug7cCPydnu31syQNTXWtAZwAPpO0NlXf7fq+fOJd4K8o3wr8
-        DGx3eAWJ6cAH2bptaSxEAwmH8o70XGEq8E0MMuZJessF4P3YiTGSFkiaKenJKN8raVyEYAfSXL1IWD/s
-        6Lnz5xE29aBRwFmT8E44JCXNBvZLuiXCc39tcVwdSHPFYwcJr2XRqjDSqha98qBRkp7ygqmuNcLhsmM+
-        H2K2Jdr9Yje5vFzSyqisCbjhCUnzW5qP7LZMQNLjDaG5AjgX7askPVNvv8/yCgFvlx1Q0tthm4EL6dn9
-        PK5+3hSKmdEk1/kl76+OIbalcqJEoAc4FReOzWULSY0PgfOp3VZHkDEUOJJi/pXY6UzgeuA7V1TnnxuB
-        r4sbbUTU1bBKPpye88QrY/GFXiR8yX2r+yT7WbV2UdGNwMX0tn90IbAkyfB44JBN0utFP5dPX/65WtGN
-        wK+10wFfdiFQo/LwEgWBI/75rWxsIGCHerXw6JGpvSRgrbBv1Tfg+hhfEujxz6lU0ReBfpEmdkR48UdC
-        wh1hjzX4gMWp8gEr2X25MRGw2Yn6FaM0sRebG+U7gI9sEQm5ny+mT114sZbIkoCdDfgC+EfSo0XYOXo2
-        xmTlERgm3ksLUr8Nkpa54PNyHtBEoH4+LmmspGcj77PyeYErKAjcHlI7Idq2Snoj94sL6fJVH8fwUAOB
-        Ay4DX4VDrfC1bF33ImnBPLFFyou7n4/QkuzomZH6zc2XkTEZ+DZNcjDecnZLm5PC2c42LcqjJb0TZn2o
-        CMTb+xq/CmBnklMTcjLSkYB0sZ3J8boC+BN4r6w3rN8XJd1V1DsXqCNioOaxGU5OL/UlUsaYuHTscBWA
-        XcDhQdquNLdD8pdeW98AX5MWp5zH+1Ipc4D+LIfglJDySm/awDvhOLdGGM5i3xygDYmxL8euDvgzzTG6
-        xVtZXjyR/fhKzlZmRA61o9HWmIa3hXdjd+yIM2Vru8mZVDY7nGN/TXw9W377/AgZDEZEYrkvMqaz8fHp
-        xRzbNn8RL46+rfA/o47tCEYQnVkAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="toolStripButton3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton5.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton6.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton4.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton7.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton8.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton9.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton10.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton11.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="toolStripButton12.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAIFSURBVDhPpZLtS1NhGMbPPxJmmlYSgqHiKzGU1EDxg4iK
-        YKyG2WBogqMYJQOtCEVRFBGdTBCJfRnkS4VaaWNT5sqx1BUxRXxDHYxAJLvkusEeBaPAB+5z4Jzn+t3X
-        /aLhnEfjo8m+dCoa+7/C3O2Hqe0zDC+8KG+cRZHZhdzaaWTVTCLDMIY0vfM04Nfh77/G/sEhwpEDbO3t
-        I7TxE8urEVy99fT/AL5gWDLrTB/hnF4XsW0khCu5ln8DmJliT2AXrcNBsU1gj/MH4nMeKwBrPktM28xM
-        cX79DFKrHHD5d9D26hvicx4pABt2lpg10zYzU0zr7+e3xXGcrkEB2O2TNec9nJFwB3alZn5jZorfeDZh
-        6Q3g8s06BeCoKF4MRURoH1+BY2oNCbeb0TIclIYxOhzf8frTOuo7FxCbbVIAzpni0iceEc8vhzEwGkJD
-        lx83ymxifejdKjRNk/8PWnyIyTQqAJek0jqHwfEVscu31baIu8+90sTE4nY025dQ2/5FIPpnXlzKuK8A
-        HBUzHot52djqQ6HZhfR7IwK4mKpHtvEDMqvfCiQ6zaAAXM8x94aIWTNrLLG4kVUzgaTSPlzLtyJOZxbb
-        1wtfyg4Q+AfA3aZlButjSfxGcUJBk4g5tuP3haQKRKXcUQDOmbvNTpPOJeFFjordZmbWTNvMTHFUcpUC
-        nOccAdABIDXXE1nzAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <metadata name="colModCliente.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="colEliminarCliente.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="clienteBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>256, 17</value>
-  </metadata>
-  <metadata name="colModProducto.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="colEliminarProducto.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="productoBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>607, 17</value>
-  </metadata>
-  <metadata name="colModTrabajador.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="colEliminarTrabajador.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="trabajadorBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>422, 17</value>
-  </metadata>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAPY6AQD2OgEAAAAAAAAA
@@ -897,4 +1419,1275 @@
         gQvkQAIn+iAEX/6IEX//okX//8mT///0L/8=
 </value>
   </data>
+  <data name="&gt;&gt;colEliminarCliente.Name" xml:space="preserve">
+    <value>colEliminarCliente</value>
+  </data>
+  <data name="direccionDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>200</value>
+  </data>
+  <data name="&gt;&gt;ListaTrabajadores.Name" xml:space="preserve">
+    <value>ListaTrabajadores</value>
+  </data>
+  <data name="apellido1DataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>1er Apellido</value>
+  </data>
+  <data name="nombreClienteDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Cliente</value>
+  </data>
+  <data name="&gt;&gt;ListaProductos.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;telefonoDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>telefonoDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;BarraMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.MenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiBalanceMensual.Text" xml:space="preserve">
+    <value>Visualizar Balance Mensual</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator12.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PanelPestañas.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;emailDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoProducto.Size" type="System.Drawing.Size, System.Drawing">
+    <value>318, 34</value>
+  </data>
+  <data name="tsmiNuevoCliente.Text" xml:space="preserve">
+    <value>Registrar Nuevo Cliente</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoAlbaran.Name" xml:space="preserve">
+    <value>tsbNuevoAlbaran</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn2.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="codigoDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;tsbRegistrarFacturaGastos.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rendimientosToolStripMenuItem.Name" xml:space="preserve">
+    <value>rendimientosToolStripMenuItem</value>
+  </data>
+  <data name="tsbInfoAyuda.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAU9JREFUSEu1ls1NBDEMRh+IAjgAogAutAItIDqgBKAFuuAMdMANCoEKENJeQG8U
+        S5m/jEcwT7Lk2bE/7zpOstDmBLgE7oFn4KOYvp/5zpjVHAC3wA74WTBjjDUnxTnwXgl8Ai/AHXBRTN/P
+        fBdx5pjb5Br4LglfwA2wNwyq8J0xxppjrhqTWD3EX4GzYUADY82JIqNfYv+iLQbuDwOAQ+CpmP4Qc6KI
+        Wr01cZGiLXPf/Krqt/4U5ka71OxwzGJa7Occx8BbMf051Ijp6kbYWY5paS1oFjViutTuNowPjt1/oZaa
+        ane70gdne4mHYkuopaba3db3wQ3U4qhaZP0WahmndrrAaVVAv0WvQLZFawr0WpRd5DUFeoucHdNsgdGY
+        ZjdatsBoo0nmqDA4CsxdMpNHhWQOO3ksNkXzsJNNj+tg0wsn2PTKDDa99Gv+/LflF3VZqR0AJmNYAAAA
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="partesDeTrabajoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Partes de Trabajo</value>
+  </data>
+  <data name="tsbSobrePrograma.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="tsbConsultaMensual.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;tsmiBalanceMensual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiInformacionAyuda.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbConsultaAnual.ToolTipText" xml:space="preserve">
+    <value>Consultar el Rendimiento Anual de un Trabajador...</value>
+  </data>
+  <data name="tsbVisualizarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAkNJREFUSEu11d3LjlkUBvCfMJHCKE0cEEJqDhjNNCJpBkUhitH4KFNIynxExIFo
+        ygg1BzOT788jSo0ZQj5zoCQHHAxTc+5gDuZfmNbb2m/3u5/78fKWq67u59773uvae+11rQeO4soAeRIf
+        6Ae38OEAeRpbMbIO2sSf9cA74BecwQ/1RBO1wNyWVBQur74NgfXYXY33QS3wLliBJe9T4DMsfFuBRbiT
+        vI45jfea63JNnaJh+eyDIjA+d9PGTzCl8T4TYyuBqKp72FbF7xWYgS1duCwv/x+8woXkMzzCv/gIv+GL
+        Kn6vwDyceAMjNWuxE3/gGn7EE+zIsalV7B4UgeGY3IX3s1riuRKjMAQ30mwjcBs/V7F7UAQmYHUL92SO
+        b2Iivsn34Pc4iOc4381wRWB6S+6DT3PXR7LvrMKG5Nd52ZexKU/UgSIwvyXvwb9zcQT7uGV+cRbIoUxT
+        B4rA0JZmFoz5r/AdZnVpH1Ege7uZtgxGedWLg5HfuIsw3yBMwk/Jz3Pt8WwbFxtxe1EERmN2xWjD4fCo
+        nm9xOCumzMcJI31RPZfSkB0oAp82dlYYKTmAU7nLzXiYhjqWzt2PXfgr5ztQBCJYKb82hqFeZGWtyXvZ
+        iLv4L034Mp09rk1gTEuK2hjVFCUbf7WPsR378neIT8sTdggMBM1m9yV+b3TUOFHPSc7hdV5k3Zb749Us
+        gtKuwxNFJIz7oOzkV5xtmGdp7qg2VRuj6TUvt4jExUcqezC4MleYLppZbbo2RnnXWFD60v8f16+ujGqW
+        5AAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsbBalanceTrimestral.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn1.Name" xml:space="preserve">
+    <value>idDataGridViewTextBoxColumn1</value>
+  </data>
+  <data name="dgvListaTrabajadores.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="BarraBotones.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 33</value>
+  </data>
+  <data name="&gt;&gt;tsmiGenerarFacturaCliente.Name" xml:space="preserve">
+    <value>tsmiGenerarFacturaCliente</value>
+  </data>
+  <data name="toolStripSeparator17.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;BarraBotones.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tsbBuscarAlbaran_Cliente_Fecha.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiConectarDB.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceMensual.Name" xml:space="preserve">
+    <value>tsbBalanceMensual</value>
+  </data>
+  <data name="tsbNuevoTrabajador.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;ssDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="codigoDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;dgvListaTrabajadores.Parent" xml:space="preserve">
+    <value>ListaTrabajadores</value>
+  </data>
+  <data name="toolStripSeparator11.Size" type="System.Drawing.Size, System.Drawing">
+    <value>479, 6</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="tsbNuevoParte.ToolTipText" xml:space="preserve">
+    <value>Registrar Nuevo Parte de Trabajo</value>
+  </data>
+  <data name="direccionDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbSalir.Name" xml:space="preserve">
+    <value>tsbSalir</value>
+  </data>
+  <data name="tsbVisualizarParte.ToolTipText" xml:space="preserve">
+    <value>Buscar y Visualizar Partes de Trabajo...</value>
+  </data>
+  <data name="colEliminarProducto.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="albaranesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>106, 29</value>
+  </data>
+  <data name="&gt;&gt;ListaTrabajadores.Parent" xml:space="preserve">
+    <value>PanelPestañas</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaDia.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiSalir.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="colModProducto.HeaderText" xml:space="preserve">
+    <value>Modificar</value>
+  </data>
+  <data name="&gt;&gt;tsbRealizarFacturaCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbEditarParte.Name" xml:space="preserve">
+    <value>tsbEditarParte</value>
+  </data>
+  <data name="toolStripSeparator3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="tsmiNuevoParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAICSURBVEhLlZZN
+        iI9RFMZ/UxNGNpISUoPVNKEsbCx8lTQLH2VlM1lYTJMSUVhJJLJhI6SURLKhGR/FYtJsWFtMQ9lQvrOQ
+        ED3T886czvvO+3/fp546/3vOvc8955733j/MYDmwFdjWgUvDnMY4DPwB/jXgF2BzXqAO2rkWvwCsBlbW
+        8JlFfgGDeaHZsN2TerOjAg+BJ8ANzzkNdOWgjAEHr8iOCkjgMbDQGWvebWBeDoxoI3C/4kzE8zkwoo2A
+        yrg38TVwKwdGZIHFFa0ZqfJEjLUVuFdRgshrjpsL7ATeAq+AHUB3WHcaWWABsL6GPV74ved9Bb7ZfgNs
+        SuuXBNYBBxI3hnjV/S/wAOjzmFp1g8ulb2RLiC8JXK0oyyP7VH/t+E7of21gt22VTR/jO9tTyAJ1GPIO
+        F4WxfMhrvN6eYiALaDdXEvfbdx14YVtj8uksJmzvsu8jcMZ2SeAk8DLxkn03gee2NSbfD+Cz7RP2TfpL
+        n0IWqMNx4Husb0WJlrgJiqxLAoeAp4lFurpRfzvLApeBY+G3SqWsps8pC+wD7iYenJnPKe/wKDAnjM8P
+        F+BwGC8JdILa86xFPgCjwIjbVx12JE9oK1CgHzgHfHLfK7NVOUho8+BUYdzdNSuW+eAuNngyM5X9TzdG
+        LRQgkXxFNKGuhtoXrYAyafK3JXJtpzf5P/kCsto1FFhTAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="dgvListaProductos.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>62</value>
+  </data>
+  <data name="tsmiInformacion.Text" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="tsmiBalanceAnual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
+  </data>
+  <data name="toolStripSeparator10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;tsbRegistrarProductoRechazado.Name" xml:space="preserve">
+    <value>tsbRegistrarProductoRechazado</value>
+  </data>
+  <data name="toolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>490, 6</value>
+  </data>
+  <data name="tsmiBalanceTrimestral.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAH
+        XgAAB14BODEn8gAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAG4SURBVFhH7ZdN
+        LkVBEIU/IizAnImpDWAgwSYwYwN+EsFYYgUsgJEd+FmFkYgNmBoxQU7SnXQq1Z16feOZvJNU7q3q6lOn
+        q2+/dy9M4GMReAK+gJ8R7QNYt4SjQsVPgVk7EIBEvA8VoZXb4jPAFnCYTPeKWUiAig8SIZISa8Cr027F
+        Vk1unjtIRClAxT+Los/Jsq+xlcrcbhGZRC22K98DNo2Il2I7tH3zBVeXiCxA+1wWvwOWgRMjQLaR5lxU
+        To9ORxhZwJEhuUkCdP02Y3owW8icIdQEqOhtEqHrnwuwW6C2XxZdKMfyFtTQJcA+hBKgU7FvipcPYQ1d
+        AgSd8+gxXAKOk+m+RLcAQQW0ynLVeeXlb8AbcAVcp86VsJxNeMlqsfb5IJnubdvLeZbD+k1Ekr12j1WA
+        1+6xCvCKebGa34RNjrbbi9X8JmxytN1erOY3YZM94mis5jdhkz3iaKzmN2GTPeJorOY3kZOngd3k6x1A
+        lu8jMc2dMpwh5ORcfIjtGM4QcvK/Cciv5WqfCPQO0GPbiWMu/WuG8QicOd8GPRDHOfBgB1rQp5kmeC+X
+        o5o47oEFW2QC4Rc3YhrX8abrQQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsbNuevoParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAgJJREFUSEuVlk2Ij1EUxn9TE0Y2khJSg9U0oSxsLHyVNAsfZWUzWVhMkxJRWEkk
+        smEjpJREsqEZH8Vi0mxYW0xD2VC+s5AQPdPzzpzO+877f9+nnjr/e869zz3nnvfeP8xgObAV2NaBS8Oc
+        xjgM/AH+NeAXYHNeoA7auRa/AKwGVtbwmUV+AYN5odmw3ZN6s6MCD4EnwA3POQ105aCMAQevyI4KSOAx
+        sNAZa95tYF4OjGgjcL/iTMTzOTCijYDKuDfxNXArB0ZkgcUVrRmp8kSMtRW4V1GCyGuOmwvsBN4Cr4Ad
+        QHdYdxpZYAGwvoY9Xvi9530Fvtl+A2xK65cE1gEHEjeGeNX9L/AA6POYWnWDy6VvZEuILwlcrSjLI/tU
+        f+34Tuh/bWC3bZVNH+M721PIAnUY8g4XhbF8yGu83p5iIAtoN1cS99t3HXhhW2Py6SwmbO+y7yNwxnZJ
+        4CTwMvGSfTeB57Y1Jt8P4LPtE/ZN+kufQhaow3Hge6xvRYmWuAmKrEsCh4CniUW6ulF/O8sCl4Fj4bdK
+        paymzykL7APuJh6cmc8p7/AoMCeMzw8X4HAYLwl0gtrzrEU+AKPAiNtXHXYkT2grUKAfOAd8ct8rs1U5
+        SGjz4FRh3N01K5b54C42eDIzlf1PN0YtFCCRfEU0oa6G2hetgDJp8rclcm2nN/k/+QKy2jUUWFMAAAAA
+        SUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;ListaClientes.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="dgvListaProductos.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="tsmiSobrePrograma.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        4wAAAOMBD+bfpwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAHuSURBVFhH7ZY9
+        Sx1BFIYfY2GCBhTyUSmmEkRFEQISMBhTBVEb/4CFKARELRQkRTARCwVBAwGrkDQSg2ChaECRiAYCgqWW
+        Kf0V8urZ6+w498Ku1+UWPnBg77k7877zdWbhniseAB3A24xCWtLM8QOYByYzigXgeyT+CNh03WTElmlT
+        DaxbsgJ4E5iyJNEW18mLNKUdM/AMmAXmbhHv4zp5CRrIktI0oD3QHVjXULyK93eDOqDGTzoEDTxNsAc+
+        AGXWTmZ6r/umHvgL7Nm+GgEqnf9F0EAa+uxIndkMCp3zIeAXMAN8A3Y8E0Ux8M5qyDLw0XJVwAGwaEda
+        S3EIjAHbjsmggYcF9kCTvePyExiw0Uej0zEcB/447w0DK8AG0Gy5oAHtAb9sRiEhnxfAkY1OM1Fuo50C
+        Bu2dLluiJeCz0zZoIA2RiROgxzaoTGg2xQTwD/jktSuaAaF11+y1AMe26yN0UnQqfIpqIA2lZeAc+J1x
+        SLN0ZiCNgVbniOo5KTkDj61AJOW5U6T0nBRpSvuSXavp7RlFv2nmiCqgf+Pli/+BnMqyOvXzoZCWNFOh
+        z+mYe6PTuZDulCfAmp8EGoEvfvIuaAC++kn78Fj1k8VC9XzU1k632n7gtpwGTp3fL/1ObsvrwDdCoaj1
+        O7gnxAXr9qmnjSbfRwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsbBuscarAlbaran_Cliente_Fecha.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAA+1JREFUWEell9urVlUUxcevLEst88EkU/JaGZmaiEUXKpUeTE2lG0QPPaSoqZVS
+        PoiZmgXS1QuJEAj2kCVmammeskifrAgk8rW/JMZ2bp3fOvt8Z5/jgPl9a6/r2GvNOdbcUnsMk/QC8Anw
+        E3AS+B74ATgKnAb2SFokaXg5+FowEdgL/ChptaSpkq4rO0lC0mRJ64AzwMeSxpedBoKbga3AMUkPlI0t
+        8KBJA9sk3VA29oc7/RaSlpYNg8DymGtS2dAEv+l64F9JmyW9dg32dJr3HqDH/6muN+xQkp6T9FL8D9qA
+        /yStSdOPBn63T6W6DtwI/J2e7fWzJA1Nda0BnAA+k7Q2Vd/t+r584l3gryjfCvwMbHd4BYnpwAfZum1p
+        LEQDCYfyjvRcYSrwTQwy5kl6ywXg/diJMZIWSJop6cko3ytpXIRgB9JcvUhYP+zoufPnETb1oFHAWZPw
+        TjgkJc0G9ku6JcJzf21xXB1Ic8VjBwmvZdGqMNKqFr3yoFGSnvKCqa41wuGyYz4fYrYl2v1iN7m8XNLK
+        qKwJuOEJSfNbmo/stkxA0uMNobkCOBftqyQ9U2+/z/IKAW+XHVDS22GbgQvp2f08rn7eFIqZ0STX+SXv
+        r44htqVyokSgBzgVF47NZQtJjQ+B86ndVkeQMRQ4kmL+ldjpTOB64DtXVOefG4GvixttRNTVsEo+nJ7z
+        xCtj8YVeJHzJfav7JPtZtXZR0Y3AxfS2f3QhsCTJ8HjgkE3S60U/l09f/rla0Y3Ar7XTAV92IVCj8vAS
+        BYEj/vmtbGwgYId6tfDokam9JGCtsG/VN+D6GF8S6PHPqVTRF4F+kSZ2RHjxR0LCHWGPNfiAxanyASvZ
+        fbkxEbDZifoVozSxF5sb5TuAj2wRCbmfL6ZPXXixlsiSgJ0N+AL4R9KjRdg5ejbGZOURGCbeSwtSvw2S
+        lrng83Ie0ESgfj4uaaykZyPvs/J5gSsoCNweUjsh2rZKeiP3iwvp8lUfx/BQA4EDLgNfhUOt8LVsXfci
+        acE8sUXKi7ufj9CS7OiZkfrNzZeRMRn4Nk1yMN5ydkubk8LZzjYtyqMlvRNmfagIxNv7Gr8KYGeSUxNy
+        MtKRgHSxncnxugL4E3ivrDes3xcl3VXUOxeoI2Kg5rEZTk4v9SVSxpi4dOxwFYBdwOFB2q40t0Pyl15b
+        3wBfkxannMf7UilzgP4sh+CUkPJKb9rAO+E4t0YYzmLfHKANibEvx64O+DPNMbrFW1lePJH9+ErOVmZE
+        DrWj0daYhreFd2N37IgzZWu7yZlUNjucY39NfD1bfvv8CBkMRkRiuS8yprPx8enFHNs2fxEvjr6t8D+j
+        ju0IRhCdWQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbBuscarAlbaran_Cliente_Fecha.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsbNuevoProducto.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="dgvClientes.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tsmiInicio.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;facturaciónesToolStripMenuItem.Name" xml:space="preserve">
+    <value>facturaciónesToolStripMenuItem</value>
+  </data>
+  <data name="tsbInfoAyuda.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;direccionDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>direccionDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator7.Name" xml:space="preserve">
+    <value>toolStripSeparator7</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceAnual.Name" xml:space="preserve">
+    <value>tsbBalanceAnual</value>
+  </data>
+  <data name="tsmiModParte.Text" xml:space="preserve">
+    <value>Modificar un Parte de Trabajo existente</value>
+  </data>
+  <data name="tsmiModParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>487, 34</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoAlbaran.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="poblacionDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="tsmiConectarDB.Text" xml:space="preserve">
+    <value>Conectar a la Base de Datos</value>
+  </data>
+  <data name="&gt;&gt;colModTrabajador.Name" xml:space="preserve">
+    <value>colModTrabajador</value>
+  </data>
+  <data name="ListaClientes.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="dgvClientes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 9</value>
+  </data>
+  <data name="&gt;&gt;PanelPestañas.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoAlbaran.Name" xml:space="preserve">
+    <value>tsmiNuevoAlbaran</value>
+  </data>
+  <data name="tsbRealizarFacturaCliente.Text" xml:space="preserve">
+    <value>toolStripButton5</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoTrabajador.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="toolStripSeparator8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>484, 6</value>
+  </data>
+  <data name="tsbConsultaAnual.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;dgvListaTrabajadores.Name" xml:space="preserve">
+    <value>dgvListaTrabajadores</value>
+  </data>
+  <data name="BarraBotones.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1426, 33</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoParte.Name" xml:space="preserve">
+    <value>tsbNuevoParte</value>
+  </data>
+  <data name="tsbConsultaMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAArhJREFUSEuVlOnLz2kUxj/WKDJFTcaaZTDImhBekfWVaSR5xxszZJlkKZIlM02j
+        zMg2ZJtSyDJ2GrJ7wzs1Jv4I/gJ9nq776fbNo8dVp9/5nfuc63uf7YbPYwywE7gHvAZmRv6PbRcwuhnU
+        HnwHXAL+BuYAXYCtwNyIujbPzgAXgVFNkrawErgDjKhsHYHfqg+oayvQ15gVla1NbAAOAx2AQcBfwG3g
+        T6BvRF2bZ/roa4yxbcKbb4ru70PgMjC+4VdjQnz0LbGbw/URrLkp/gFsj21cw8eGLwbmAcMbZ8XXWDnk
+        krMVNunbpOp0TKrOFgKP0vC1wEbgNPAvMLvym5xYOUaGswWOmZMgBmd6Csamzr0qW8FXwHngx/yX+Eo4
+        hJwtI+wsl5tIZl3bC0mHRcx6InA0Z46wO9SSqjPt2DkZBfsrXSwFbsZnD7AXuJXy3QDeA91Sfz/cNdy8
+        AX4BDgEHQmYNzaZgCXAi2XnLV8BVoCewCnicDRdyyCWn3ExLiZSv49Q5NS64HmJvK5kx79LULalAgRyF
+        b6qG+cAPEZfmU/C2juIz4Hl24y0wpOkIDKz4HGn+y5KYUl2WGo6qE2OJ/JD6oqZTcCxccsrd0qgeafKT
+        pncFb+NsXyg3awNy2GQ5bT47gAU5PAjM+Nj/izAr75Qw620q1r0s19CMVv1SiiPAfeBuRN3HrYYxxpa+
+        yDmgHJ6rFuznLF+Nl8CULJOi/qLhsxtYH92JO1sf+qUH1bg5ywZ0yn9T12Ymiro2oY+LV0ojh1z9878V
+        y/OImapNWp1S1A9aEz4H+vyUGGN9g5Y1HQtM8STQPf/7AfuAp3lNf42oa/sd+Ca+xpwC1lV8n8T32Vi3
+        tYYLpE1pbV4wPTHGtgtO1nHgWtLt3XQA+uRMH5fLC3wxDFoD/JN3x+Yp6trs02eJPwBmMIz67o/+wgAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaDia.Name" xml:space="preserve">
+    <value>tsmiConsultaDia</value>
+  </data>
+  <data name="&gt;&gt;tsmiInformacionAyuda.Name" xml:space="preserve">
+    <value>tsmiInformacionAyuda</value>
+  </data>
+  <data name="tsmiConsultaDia.Text" xml:space="preserve">
+    <value>Consulta el Rendimiento de un Día concreto de un Trabajador</value>
+  </data>
+  <data name="tsmiVisualizarParte.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJDSURBVEhLtdXd
+        y45ZFAbwnzCRwihNHBBCag4YzTQiaQZFIYrR+ChTSMp8RMSBaMoINQczk+/PI0qNGUI+c6AkBxwMU3Pu
+        YA7mX5jW29pv97uf+/Hylquu7ufe+97r2nvtda0HjuLKAHkSH+gHt/DhAHkaWzGyDtrEn/XAO+AXnMEP
+        9UQTtcDcllQULq++DYH12F2N90Et8C5YgSXvU+AzLHxbgUW4k7yOOY33mutyTZ2iYfnsgyIwPnfTxk8w
+        pfE+E2Mrgaiqe9hWxe8VmIEtXbgsL/8fvMKF5DM8wr/4CL/hiyp+r8A8nHgDIzVrsRN/4Bp+xBPsyLGp
+        VeweFIHhmNyF97Na4rkSozAEN9JsI3AbP1exe1AEJmB1C/dkjm9iIr7J9+D3OIjnON/NcEVgekvug09z
+        10ey76zChuTXedmXsSlP1IEiML8l78G/c3EE+7hlfnEWyKFMUweKwNCWZhaM+a/wHWZ1aR9RIHu7mbYM
+        RnnVi4OR37iLMN8gTMJPyc9z7fFsGxcbcXtRBEZjdsVow+HwqJ5vcTgrpszHCSN9UT2X0pAdKAKfNnZW
+        GCk5gFO5y814mIY6ls7dj134K+c7UAQiWCm/NoahXmRlrcl72Yi7+C9N+DKdPa5NYExLitoY1RQlG3+1
+        j7Ed+/J3iE/LE3YIDATNZvclfm901DhRz0nO4XVeZN2W++PVLILSrsMTRSSM+6Ds5FecbZhnae6oNlUb
+        o+k1L7eIxMVHKnswuDJXmC6aWW26NkZ511hQ+tL/H9evroxqluQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoTrabajador.Text" xml:space="preserve">
+    <value>Registrar Nuevo Trabajador</value>
+  </data>
+  <data name="&gt;&gt;PanelPestañas.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator2.Name" xml:space="preserve">
+    <value>toolStripSeparator2</value>
+  </data>
+  <data name="&gt;&gt;tsmiBuscarAlbaranXNumero.Name" xml:space="preserve">
+    <value>tsmiBuscarAlbaranXNumero</value>
+  </data>
+  <data name="direccionDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Dirección</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn1.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="rendimientoDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Piezas/Hora</value>
+  </data>
+  <data name="tsmiConsultaDia.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsmiSobreAutor.Text" xml:space="preserve">
+    <value>Sobre el Autor y sus Colaboradores...</value>
+  </data>
+  <data name="colEliminarCliente.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsmiRegistrarProductoRechazado.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        5gAAAOYBIly6UQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAJBSURBVFhHxZe3
+        jhRBEEBfhBEmQbjLCHAS7mMQAj7gSDARwnvBH+CROP4FT4IIMAE+wIgMkIAE9E41aK5udsfsruZJI810
+        VZupqq6uhuYsB/YAN4HHwFfgTzy+PwKuA7uBZbnzKKwFrgI/gb/AC2AGuAQcjMf3OyFTR93LwJo8WBsW
+        AxeAH8Bn4BiwIStVsDF0v0Tfc8DCrFTHeuBZDHAaWJoVGmAfJ9ca99tYY0es/g2wNQs7sB14B3wAtmRh
+        xj938gfAyiwcgVURpO+B1VlYsAh4Gqu1w7hZAbwOd1TGhAH3fUxmH4TuMCbcNXOYKgXcpDkP/AbWlRuv
+        AZ86RntbTFLGmXPOYobTLEfm6s3jJHAgN1ZgYjqRGxPHw91L/Ngb2asuyRwKPZPMIBxYHRcxjM2ht9OP
+        W8DzrDGAw9FRa2SGyap4FSmeJ8DtLB1C1URVbXX4425JvlVtixrKE3aZXI7GGTN7nO7P0gYUE3eZXPYB
+        v3zpfQG9u8Dqpq8gvOeLJVZf2/CKL9Z5dmyaiEw2gzADqtMqERWpWJ8M41SDgcWF1lnBhf5PxeLBYED0
+        chiJla/H8Zly44SoPI6lqIC3ZcEYsd7U3RezQCzJrAUnXZK59SpLMtEVH4GHfRSlBbrARbwdkzs0e+Oy
+        vEBL6A5j4mzH3WG0G3D6/G6TP88YEw5QXM1MQJuyUgXqqOtWM9oNuAVZqQ35cvoSuBGJazoeyzRTujJ1
+        XLQ35XlbbRQ0qVdvBzag8vXcwDW57CpnuDr+AQ8KrVDSG5wsAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;tsbSobrePrograma.Name" xml:space="preserve">
+    <value>tsbSobrePrograma</value>
+  </data>
+  <data name="nifDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn1.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsbConsultaMensual.ToolTipText" xml:space="preserve">
+    <value>Consultar el Rendimiento Mensual de un Trabajador...</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn1.Name" xml:space="preserve">
+    <value>nombreDataGridViewTextBoxColumn1</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>idDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="dgvClientes.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>82</value>
+  </data>
+  <data name="colEliminarTrabajador.HeaderText" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="tsmiNuevoProducto.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIMSURBVEhLrZTP
+        i81hFMY/MRRNygIroZlSFHYWLBgRCzYaYSFRNpQdGxYU+TFKya+s2FhoLFBSRITs7BBl4w+wsddnem69
+        8879ft17zVOnzj3nec57v+d9z4H+sDM2q7gFXAOOAc9j+sZu1uRB8BrYCpwHFsb0jZkbGD+At8CTOlHA
+        nBy5feMocAbYDYwA24BTwA5gczgHgLPAkUr7TywGbgP30oaXwHXgJ7AXmAC2JCdHrpqecTXi4YYDXsRK
+        jpq+4Gdb2BezHNiUy90OXAQuAfuBV4O0SFwG9tXBLpDjYT1jLjAG/AG+AL9qQgFzcuSqUduIeRmer/lH
+        6xO3v+eAN8BoTN9YZw7kqlFrDWvNwAXgSl7Fh1yqT/M4sAdYDXyM6RszJ0euGrXWsNY0+K4fF7/nABtz
+        me+Ah7nQdTF9Y+bkyFXTwWQxKyzKv1paEGqsAk4C32P6xpqwJF9k7alpfQasqVkVVgK/Y/ptsNbT1GYI
+        2AXcBz4Dp4EVtSJ7x15r3faTGrXWsJZr3drT4Gc5qY8yZCfSuoOZi8MxX4wxc3LkqlFrjUaU69f+Hcqn
+        fsqa7hywIDFbK2eq111qzEBrsjigDa01WpOzccC39LTbJYu2A9SotUYj3OnjwAPgfS7TgekMUX3A2rwc
+        V7cvy827rMi3Yn5W840M4l3gTkzfmDk5cv8bGzI4mn5P+AuxRnqIYJYjxQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BarraBotones.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;tsmiInicio.Name" xml:space="preserve">
+    <value>tsmiInicio</value>
+  </data>
+  <data name="PanelPestañas.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="colEliminarTrabajador.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="codPostalDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="tsmiNuevoTrabajador.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsbBuscarAlbaran_Cliente_Fecha.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator10.Name" xml:space="preserve">
+    <value>toolStripSeparator10</value>
+  </data>
+  <data name="&gt;&gt;tsmiModParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbBalanceAnual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAptJREFUWEftl0eLVFEQhT/jQswBc1yoGDAhoiJiFhV1MSYQzIooYs6oYEDMOaCC
+        GUHUhYIrQf+ZnOY8qCl6ep709CxkDhQv3Hu7zqt7quo2tIyRwGSgZx5oNLYAb4AzwAHgDvAYGJonNgKn
+        gG2+HwBMAroCA4EPwIg0vww6A3OA7UCvPBgxEzhrh3eBa8B54B2wEOgLvMiLamC5I/cM2AUsAa7nSREK
+        tfb7CDAPOAF8A8YAL4E+wIWSURgNPAG6p/cP03MzFIPF9QFwyA7XAiuANcDKsKYl9AA+e9u6hPc1CTwK
+        107AZuAYsBjY6qhsABalddWg9Qr3MmCUBS0i9/LEiIsO3WrgsL/6JzDOOpA27rcmpOBIkRrmSHwF5gPn
+        8uSIwRaZ2G+0eBQNOdXYNOByXpQgob4GZvtjtAX9/Xy6BPmKUiUepWDEKuBVFVFFTAfe2/EM4CPQz2Pr
+        gOc2ZcaEtLYZ9AO3TUSmRaoNyudqUMhPAldMcJO3IJJ9Gu5F6mp4rgvaV+ljgZWv7dqXJwWBC9oG1Zi6
+        oAqpUCpLulntn4CJeaLRZgTmWpxSc+9QcA6mfM+oi8AgYL/VvcehVnpJJ7ecIa3hnwmMdydUCZZgpGpB
+        TUVffAMYHuYrdacCs2xDwphQmoCcSvVHgSl+p0p23C1a49Vyuck/utf2JY2XJvDWFU9l95IjoKsOJrWw
+        O0RJyDW/NIH1ztmdVbreTdd3mTJAIS/QZgRqQU4LyJl6fIH/g4DSS613qS2qXGg4ARWXHe75MjWfiIYT
+        0EtVtwI6EUV0EOgg0DACSj9Vv19WfnF0+h3uZX/CvY5b38PzD78rs1blXb7kU74r/4ji17QXdMyTb8b6
+        MFl0svYyNT75rkBn/6KXt5fJJ38B2+mpLp0kGk8AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;dgvListaProductos.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="dgvClientes.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;dgvClientes.Name" xml:space="preserve">
+    <value>dgvClientes</value>
+  </data>
+  <data name="PanelPestañas.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="tsmiConsultaAnual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAD6SURBVEhL7dM/
+        K4dRGMbxjz9RBiULmwwoGRCDksXmHVi8A6uFMvmzYDGQSAqJlBfgjVl06lZPtz+D8/y237fuOve5znOu
+        us/10KWDjGA1b7bFBj5wkYU26MERnrCZxVoGcYmt6HuTXsU03rCWhVpGcRbzHs9i0IfJqP4s/sYcznGP
+        +SwmytiO423usvgTUzjERBaCoYjpQPQPDa25/hfr8RZlZO8YbttgGyux3sdMjUHJ/G1k/hXLbRuMRYIK
+        s9itNSiX7EQthMFpQ9urNXjEEhbx0gmDfLBr8I2D+IFKlVhe4Tn6m4hreacS3bJX+us4+/XdSb60y598
+        AhS8QlgxVcXwAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;tsbInfoAyuda.Name" xml:space="preserve">
+    <value>tsbInfoAyuda</value>
+  </data>
+  <data name="tsbConsultaMensual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="emailDataGridViewTextBoxColumn1.HeaderText" xml:space="preserve">
+    <value>E-Mail</value>
+  </data>
+  <data name="&gt;&gt;tsmiVisualizarParte.Name" xml:space="preserve">
+    <value>tsmiVisualizarParte</value>
+  </data>
+  <data name="tsmiNuevoParte.Text" xml:space="preserve">
+    <value>Crear un Parte de Trabajo Nuevo</value>
+  </data>
+  <data name="&gt;&gt;tsmiBuscarAlbaran_Cliente_Fecha.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiConectarDB.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;poblacionDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiInformacion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiSalir.Text" xml:space="preserve">
+    <value>Salir del Programa</value>
+  </data>
+  <data name="&gt;&gt;tsbSalir.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiSobreAutor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>408, 34</value>
+  </data>
+  <data name="tsbConsultaDia.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAiVJREFUSEut1lvLzlkYx/GPvYRCiWyySyHFwRw4wIHNIdnG6TQmJ4NsmnFEGdnM
+        KE4k4sBuxgsQRcwUmgwGR6Yob8EbkH5Pl/o//57nfp77zrdW3Wut67rW/9qsa910ZiEO4yHe4mON/H6A
+        Q1jQVhoOUbqBx/gBM2r9xxoha3tK5jrmN/Q7shMvsR5jsB238Q9e49/av4PdGIsNtRbZjhzBfUzGZjzH
+        CSzBiJbs8tr7DztKJ7oJ6YDswr1SuIRbmNoWGoAp+BNXSzc2EoV+zC4XJ+EKTrYFhsEpXCtPYmtWc/Mm
+        1mFrxbsdjuESTxKu5C+J7yNf/whz8T8W9dfpioQrYUriU119XhzE95Wwz/hQm0exogdvfq18prwPZCGZ
+        n44/qgJe4CL2VqLfVAJTgpsqBOPaVhukuhKqmZXwvlIMSUy+dnRdptT8TxiP1fiE33EGT4c4JB8Zcme8
+        K4NRajKhwvSqyvZsY++3uieDEVuxGdvW1GRpW6qYhss4h201csCWtmCDZWUztodFWsYTPKvx9xAh6prk
+        JQckgfE0h+TQb8Zx/IyNNX7BsbZQr6yskIxqtOuRdTm/awt3S+KcNr245s33II9RSjxl3DOnsa8xbx4Q
+        9leT64lV+KvC8ZX2AdnLc5qL2BW5ZLlgCUOTNMQ5rbV51eAmttY7cqHe2zapoDyPbeLV+fbiYKzF3UG6
+        6EAehMhGJ7pDko76vhpWNyM6+RvTjy8D+3KeNMXmWgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultaAnual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="descripcionDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="tsbNuevoAlbaran.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="tsbBuscarAlbaranXNumero.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;tsmiConectarDB.Name" xml:space="preserve">
+    <value>tsmiConectarDB</value>
+  </data>
+  <data name="tsmiSalir.Size" type="System.Drawing.Size, System.Drawing">
+    <value>334, 34</value>
+  </data>
+  <data name="trabajadoresToolStripMenuItem.Text" xml:space="preserve">
+    <value>Trabajadores</value>
+  </data>
+  <data name="toolStripSeparator9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="tsmiProductos.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 29</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn2.HeaderText" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="apellido1DataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;tsmiBalanceAnual.Name" xml:space="preserve">
+    <value>tsmiBalanceAnual</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoCliente.Name" xml:space="preserve">
+    <value>tsmiNuevoCliente</value>
+  </data>
+  <data name="&gt;&gt;tsbConectarDB.Name" xml:space="preserve">
+    <value>tsbConectarDB</value>
+  </data>
+  <data name="apellido2DataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>2º Apellido</value>
+  </data>
+  <data name="tsbNuevoProducto.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="telefonoDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="&gt;&gt;tsmiBuscarAlbaranXNumero.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;poblacionDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>poblacionDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="toolStripSeparator15.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;tsmiVisualizarParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoTrabajador.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAH8SURBVEhLrdVL
+        yE5RFMbxHyEkl4mRiFJSMkG5GzARQwYkZUDGShQGJpKB+kIpIwyQictAjFxiIiGXiFCU5FKuybVV69Tp
+        nPf9vv3KU6uz9tmX/97rrL0OZVqAT/jTgx1sLtJNi/E5J/VhY4G9LAVUi99NwPLmgJomYEr6d0oAVViu
+        YHoB4DiupT8goL74KEwsAEzFjPT7BSzJsLzFeqzC5i6AONmami3N9/0CrnbIiMqagG2N/qIQBeAkxnWw
+        oY2xwzC6ZiPz/YCAY+nvwp4ebFPOKwZEer7owU7nvGLAv6oYcALnazarNm5shuUoltXeh/4L4GLelfv4
+        idm1vmJAN0U2/cKW9L9gR62/KyBu7UN8xGNcwDoMbg7EPTzNlI47sLLW1xEwGc/wFWdxANdz8rnM+UqL
+        8CFPUVXaOHW1kRYgOuLlE0zDkLw4odX4gb3ZDlCU4wjleAzCBvzOZ6gFWJG7iJ2Foq5Eu4Lsy5NFCOdm
+        37za/NBlnEm/BdiNd7mbnVlTYpGIb8DnZzueUY/Cj6w6VbPneaqOgNjh6/QP4VEucgNrMwWjvRBzcKmL
+        7c81WoAqJDMb7SpEkYLfs+CVqAUYkbXkVn64MfnziI8fP5+I/zfcLLQY30rTOPp7vMkU3Zo3OW7pbRzu
+        0SIKLU3CEbzKkDzAdgxvDizVX/KN0c5i0BmGAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="tsmiNuevoCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAF
+        hgAABYYBG6Yz4AAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAGESURBVEhLzdWx
+        a1RBEMfxj5FEA4ZEBDuNiGBhEZBgp4QgRFBBC0Eigig2KoKkEQvRRkMICnZCtBHsxEKrGFGJ+nfYCtYW
+        aQwDG1iGd+e9nEi+8OOW38zOvX27b5YtwjacwJ2i48X7J4zjI57gbFGMV7A/J7dlBN9wJAeKF7HI2TT3
+        cDGbFZdwN5ttiNewI5sVEYucTfMpGw30ktOR99idzYo9eJfNNlzG/WxWPMBsNtswgLe4mgO4hjclpy+G
+        8BireFr0FY8wmJP7YSeOFsW4b3bhAhbwvINif07lib1wBd8xh2M42KBDmC6toxUP8azF+409ilXEQZjM
+        wcxpvMhmFybwA38qvcZwTtzgC8ay2YEoUhe/WY0Xc3JwGC+z2YVz6cmnqvHvph52Hrez2YUbpVjMOVla
+        SvwuFX9vnnCmnJpeiRuu0wp+Nt140bg+tzg90SI+VEU3njwU+9FIfFjLpYHFcrtpH0bxCmul8C/cykUz
+        cQdfx/xfNFPNiT86gO2V939YB6MqUpGFf99HAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="tsmiConsultaMensual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>599, 34</value>
+  </data>
+  <data name="facturaciónesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>134, 29</value>
+  </data>
+  <data name="apellido2DataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Gestor de Producciones v1.0</value>
+  </data>
+  <data name="colModCliente.HeaderText" xml:space="preserve">
+    <value>Modificar</value>
+  </data>
+  <data name="tsmiGenerarFacturaCliente.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
+  </data>
+  <data name="ssDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoParte.Name" xml:space="preserve">
+    <value>tsmiNuevoParte</value>
+  </data>
+  <data name="ListaClientes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 29</value>
+  </data>
+  <data name="&gt;&gt;dgvClientes.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ListaProductos.Text" xml:space="preserve">
+    <value>Lista de Productos</value>
+  </data>
+  <data name="rendimientoDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="tsmiRegistrarProductoRechazado.Size" type="System.Drawing.Size, System.Drawing">
+    <value>493, 34</value>
+  </data>
+  <data name="nombreClienteDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;dniDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>dniDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;clienteBindingSource.Name" xml:space="preserve">
+    <value>clienteBindingSource</value>
+  </data>
+  <data name="tsbBalanceMensual.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAs5JREFUWEfVllnoTVEUxn+GQjJkzJBkLmVMpBQJD6YHJC8eJNObMpQMyRChSJEI
+        GVLKFC+mpGR8IXMiM5kl4UH01Tq1+7r33z338PD/1e7uvdY65+y791rf3lDLae6Gf0EdoJ8bS1AP+AY0
+        dEdRZgG/gfPABKCuBwTtgT9AR3cU5QbwCtgOnAWeAIuBlhY3ICbQ3+yFGAE8AEbGr/79QGAH8BnYB/SJ
+        2Lkxgdn2jkKcAmZG/xowNvG1BZbF6jwG3gB3gZfAyiSuanrGS7OkmgZcsBjRDfiU7L0qQZPoanG52QUs
+        TcbKcv3TwYlNjAZOm+1+2PqavWLaAB+BVmafDxwym7bifayY6A58ANYCz4GLwBSgvj1XI6uBrW4EmsTL
+        u5h9OvATeAR8j7FQ0o6P6nkNrAM62LMlkaAoo8s1Zb/zNJLykjsCrdCWyJfDwDAPSNkA7HQj0DQ+5LUu
+        tfwRe65yrYkWoSO/gKnuzGgM3AL2AoOAdpFs14HNHgy0jjxQBXxxZwkmR9w5d6Q0i0RSbb8LHZDI6N86
+        WpGb0ddKNDK/cwWYBDwLBS3MuBAtoS3qbP4U7f3DSNAFwAEPqIY5Ic9CKzXE/CnHE7lWVWnrOllMblYB
+        y6N/Apho/owewFvbIiX8xmRcFbuBGdHXSpQ7kORbYTbpgrSl0GVGsjsm+jqI/CMiU1dVjLMfWOjGPKhS
+        ekd/HrDN/EKr9DXOE28vKizfsujhbAlVXkfML3S3UIVIESXladsTrSL0AilZ1iS/UrVsrH+vD6Uxar1C
+        glUFOrCEDjttmfTAD76yLAKuxsGith44mYw3AceSsdplYAnQIMYSNgmWDq6Dee+RmoA+moc1MYEUyX0u
+        JC66IWt/70TmVtpux6ro+aH+4ko5E3J7FLhXRdMEtFWlrnUVoQmMcmNOhtfqCWj5da1yEcnT9LxfYCtG
+        9wMXkGpaIc3/7/wFu4HB0vKuu6sAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn2.Name" xml:space="preserve">
+    <value>nombreDataGridViewTextBoxColumn2</value>
+  </data>
+  <data name="tsbSobrePrograma.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;idDataGridViewTextBoxColumn2.Name" xml:space="preserve">
+    <value>idDataGridViewTextBoxColumn2</value>
+  </data>
+  <data name="tsmiGenerarFacturaCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        4wAAAOMBD+bfpwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAALWSURBVFhH1ZdJ
+        yE9hFMZ/xoyZIlaGZChRiqUNkilzMqckUyEiVsq8MERmlgpLsZAkG6XYIMoYQllQUpQFPXXu7XzHfe/9
+        /vf7bzz1fP/7nfO+533ue897zr1Qji7AYeAt8Bv4A/wEvraBinXIYlfiKnAW6GMT1gNPgW5xYANQrHPA
+        leiIGAU8BtoH+3lgdbBFyL8mGh0UUzcyIjo8FgIXohFYBRyPRoflwBfb7oPR6XARWBCNHkuBU9FYYhe6
+        Ax/Mvw+YHgc4nAaWRKPHcGBqNFYI6A18BPYDu6MzoFJAV6B/NFYIELYCP4AbwIDodKgUsBg4GY2tECDs
+        BB4A74BB0WmoFJBaKGX32AHsAo4AG6PTkAvQkRgKDAvcklioTEAPiyUBe4B7wOQ4yJALmG/H5mHgm8RC
+        ZQLGAC+BT8Av4Ewc4JAL0B/9E5FaKGXP0AHY28gpWASciN6ShVJ2j57GMuQCOtv5jUgtlLI3ilzASGBm
+        9JYs5O1HgdfGO0AnYJ7taoqzbW5TcuCWZbk63Df7VSx1uxT1uCW0aQJ0xzq2EtDXMj8umnGGi5MLkPGy
+        c2RQ7z8QjUGA/NmxvW53Nqdg2zMOdnFyAar374F+ztkOuBsUZ0jtTKNoUYo3AU+AFVaY1EieA1MKqLvO
+        BOit5rv1fhUutePt1gtSVIVVrfinF0yy5qPneruEEupzYKJdKwckYFvBop6bUwJai5iEajbaGQlQ+71f
+        UNYzrnRxmiJAj+6aUa9pyp0hBY0to3YoQ1ME9HLBy14+ilBbgJJUfV7IklXbq45aVQdE5VmLQlQHHe03
+        JqECzy04/56zbHxtAeOBZXYtATqWa10Sfi74Gsq4wcWpLcDngB6HPrNEHa9G0BQBbcH/LUDZr0+rV/YC
+        OtCa1zOrCRMsOXUt2zobo0qoOZp7s64ANagXtuBoK0B6Cb0EjLVvw0dGXY8zn8YcszlKRh3faX8B9hTm
+        sxIYjeoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="tsbRegistrarFacturaGastos.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="&gt;&gt;tsmiSobreAutor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rendimientoDataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>rendimientoDataGridViewTextBoxColumn</value>
+  </data>
+  <data name="&gt;&gt;ListaClientes.Parent" xml:space="preserve">
+    <value>PanelPestañas</value>
+  </data>
+  <data name="tsmiBuscarAlbaranXNumero.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        qAAAAKgBefSzxgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANXSURBVFhHrZfJ
+        j01BFMa/7yyMbVrQNqZuog0dc2IjISIhLMxhKWLWSAwbCy1i3pCYgz1BzLSpRViQiIQFa3+JfNe5nXPr
+        3dfvdb/+JfVu1Tn3VJ1XdepUXaB+RgFYb2bXSb7w8trM7uuptpldA7AOwNDUuBGmmtlVDQBgr9rpCw4B
+        tADoCM5MSF/qC0PM7BTJBwDmpco6WEjykZmdBTAoVdZiIsl3Pp2Nssn7ak0VZcwBcIjkbwDHAexsoKwM
+        /U4i2Q1gZpBVQvKVPAaw1Z/9LiT/AjgQum92JyYHWYHBJH+G9jAA8xULQVY3HoiXARwM4laSb0v7NLOT
+        JH94cyTJDx6Eb+QcgHYzOx8LgOlJNz34rqE7EWdinZmdCe2MaSQfupFYDuCwKmZ22ndBM4AVHifLvD7D
+        t5q2YIHQV4UTJJ8UlsLMrmi6g9EYkh8BHCH53hPLfDO7CWCEZkv1vPhyFQh9Zc3EiblmdiNXjlImy94q
+        Go32fzoiyOqG5OckMDeTfAnghOs1Zub4RgC7XRgdaJQlJVtzF8kvrteYm/Lpb5NkgB0oJYzRZmaXJOjK
+        g6gXB3Yom2kLeekm+T20VZcsbyvzbU87ETE4syXxdUmVBUh+8gDq8NJpZndyvdc7g/6A21QQxyD5PBVU
+        c0A7YVUo28zsVq73+rb4jttUUDGeL0GFMlIib/FTcrWK13UU91Bik5E40KUf5ecKZaRELge0dPtUvN4f
+        B7r1owOo1yAskY8j+S0E3TcAY+MLJTYZQf4/CH39smOyDqO6qWYT5DPzbLgFwJ5EWaCavDeq2QS5rnfK
+        kGjyE6+mkZnd1SXUzC4CmAJgbVJmpzYpudxzRVMmNLPbfoerZSRHdVApj88qSbWLU5sUly/yQ6wHHcdP
+        ahjp+cfMzpH8CmCNR/9SM7sHYHyZTYrkJB+nu0azcCFcSAqEbKkzY0GFcQkxw0Y0RtmFRAwh+cvXNuWY
+        ZsjXv2Yh+RTA0bQTzx+69umGVcp4z4yFPT1AKHeob92seqXdL46TUkUDTPY+21NFNTQTzwbow2SD91Xz
+        n6donXTsKsJ1Ee0rcxXtfqmtuub10Owfp/nhU+3jVEi3X+eLp9mygO43ylqb/fO8y8tLL/o87/IvYqXX
+        4alxNf4BkujEvqJHkMQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator12.Name" xml:space="preserve">
+    <value>toolStripSeparator12</value>
+  </data>
+  <data name="tsbBuscarAlbaranXNumero.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator14.Name" xml:space="preserve">
+    <value>toolStripSeparator14</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator15.Name" xml:space="preserve">
+    <value>toolStripSeparator15</value>
+  </data>
+  <data name="tsmiConsultaMensual.Text" xml:space="preserve">
+    <value>Consulta el Rendimiento Mensual de un Trabajador</value>
+  </data>
+  <data name="tsmiNuevoProducto.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="tsmiNuevoProducto.Text" xml:space="preserve">
+    <value>Registrar Nuevo Producto</value>
+  </data>
+  <data name="toolStripSeparator4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;tsbSobrePrograma.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaEdicionFacturaCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;albaranesToolStripMenuItem.Name" xml:space="preserve">
+    <value>albaranesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoTrabajador.Name" xml:space="preserve">
+    <value>tsmiNuevoTrabajador</value>
+  </data>
+  <data name="PanelPestañas.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;productoBindingSource.Name" xml:space="preserve">
+    <value>productoBindingSource</value>
+  </data>
+  <data name="&gt;&gt;ListaClientes.Name" xml:space="preserve">
+    <value>ListaClientes</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaAnual.Name" xml:space="preserve">
+    <value>tsbConsultaAnual</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoTrabajador.Name" xml:space="preserve">
+    <value>tsbNuevoTrabajador</value>
+  </data>
+  <data name="colModTrabajador.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="BarraMenu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1426, 33</value>
+  </data>
+  <data name="&gt;&gt;tsmiGenerarFacturaCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbNuevoTrabajador.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="poblacionDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="tsmiNuevoAlbaran.Text" xml:space="preserve">
+    <value>Registrar Nuevo Albaran</value>
+  </data>
+  <data name="ssDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;BarraBotones.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiNuevoParte.Size" type="System.Drawing.Size, System.Drawing">
+    <value>487, 34</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn.HeaderText" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator17.Name" xml:space="preserve">
+    <value>toolStripSeparator17</value>
+  </data>
+  <data name="colModTrabajador.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;tsmiProductos.Name" xml:space="preserve">
+    <value>tsmiProductos</value>
+  </data>
+  <data name="tsbRealizarFacturaCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAtZJREFUWEfVl0nIT2EUxn/GjJkiVoZkKFGKpQ2SKXMypyRTISJWyrwwRGaWCkux
+        kCQbpdggyhhCWVBSlAU9de7tfMd97/3+9/tvPPV8//ud877nfe57z3vOvVCOLsBh4C3wG/gD/AS+toGK
+        dchiV+IqcBboYxPWA0+BbnFgA1Csc8CV6IgYBTwG2gf7eWB1sEXIvyYaHRRTNzIiOjwWAheiEVgFHI9G
+        h+XAF9vug9HpcBFYEI0eS4FT0VhiF7oDH8y/D5geBzicBpZEo8dwYGo0VgjoDXwE9gO7ozOgUkBXoH80
+        VggQtgI/gBvAgOh0qBSwGDgZja0QIOwEHgDvgEHRaagUkFooZffYAewCjgAbo9OQC9CRGAoMC9ySWKhM
+        QA+LJQF7gHvA5DjIkAuYb8fmYeCbxEJlAsYAL4FPwC/gTBzgkAvQH/0TkVooZc/QAdjbyClYBJyI3pKF
+        UnaPnsYy5AI62/mNSC2UsjeKXMBIYGb0lizk7UeB18Y7QCdgnu1qirNtblNy4JZluTrcN/tVLHW7FPW4
+        JbRpAnTHOrYS0NcyPy6acYaLkwuQ8bJzZFDvPxCNQYD82bG9bnc2p2DbMw52cXIBqvfvgX7O2Q64GxRn
+        SO1Mo2hRijcBT4AVVpjUSJ4DUwqou84E6K3mu/V+FS614+3WC1JUhVWt+KcXTLLmo+d6u4QS6nNgol0r
+        ByRgW8GinptTAlqLmIRqNtoZCVD7vV9Q1jOudHGaIkCP7ppRr2nKnSEFjS2jdihDUwT0csHLXj6KUFuA
+        klR9XsiSVdurjlpVB0TlWYtCVAcd7TcmoQLPLTj/nrNsfG0B44Fldi0BOpZrXRJ+LvgayrjBxaktwOeA
+        Hoc+s0Qdr0bQFAFtwf8tQNmvT6tX9gI60JrXM6sJEyw5dS3bOhujSqg5mnuzrgA1qBe24GgrQHoJvQSM
+        tW/DR0ZdjzOfxhyzOUpGHd9pfwH2FOazEhiN6gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaDia.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiRegistrarGastos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAE
+        5QAABOUBfKMX8wAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAANlSURBVFhH1Zf7
+        y49nHMdfzizHkEOUmuZUQsNyzjBszucIk8MPSmZGW9OIhhRpc7bNYQzDbJjTDw4/LEMpJUr5W/Sqz7eu
+        rp6v57m/3+dR3nX33N/rvq77+tyfz/v9/lwPvIfoDmwFWuUP3gUaAX8CS4F/gSH5hIbGWmANcAqYAfwC
+        fAs0ySc2BPoCf0T6lwA7gb3AYuAa0DtfUJ9oBlwHPgeOALuBY8DsKMVk4CKwIl9YX9gOLABuxKY/AwuB
+        18B04ASwCXgCtM0XV4sRwEHgp9jsVmx4CBgQ45ZjOXA/VFLCK+BCcKYitAZuAvOAH4GTwMB8EjAl5smR
+        ccm4m6d/C8Ov/CLq/yWwMZ+QQCIawKpkrKoATPc24Pcg2ZUg42jgk/CEFH8Bi2JNCRUH0CW+aCXwVbzc
+        Tc3EN5GJq0C3ZM0s4P8IUjxPMua48q0zzgGfAZdiQ3VvJjSiX4F2QA/gTLamT/J7eJC1QxC3TfLsrVDr
+        bvJ3kKvEYC14PXAauBvPHBPW3eByGPzTUEudoa0a8bIwmY4xbklaAGMj/ZrRP8CHYUI5J4Rj/fPB2uAm
+        1k/tK78S9H5dUH50Bg4DcyOYVPviA2AQMCzKVRiST+JZihTW1SB0wpHA9xFECWbvhyiNBJTAckez0lPq
+        DMljkzHF5fAxcDwbMziztiM2lqRuPj6Cap7NL4umwBbgYRlvN8U6X5peVeMXnw2vcF1P4KOQr74iiQth
+        aDQgXyihRgGTgAPAmGzuUWAm8HX8/g24HR8zFdgQZS0Mv9Y0Poqmcz4UkMN0b46gxb44sDSO+ivny9ma
+        QlD3ytJLpeQwMPvFnPitMVlC694vgjYjVUFP0AFrwro4K9gznKf5fAq0THhhJivG4GgqXmo8h6dkVaNR
+        6aL746sl68RYl/aOwlBe6ZVD07kTLqoatHRJuTrM6kEopWLUFoAbdI17s2Af+A6YFgYlb55lawqhXAC+
+        3Lp7/FJmGpCbe0Tz/wflp2FJ3pfJukLwSP5fnI78Iu9Lrddn9vt7oXcJKF+8d672bf+wRBWrQDOxjr1C
+        BXbGkq0qMc+Ke4DHwIto125mZiSf5FSS7bP3FoK26ou8vC/BE5Ay07o9NXWKsngAsVV7nDcIrbhqTIir
+        JphiO6Bt2sOpVrwLmF/tlzco3gDXGay68SyAxAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="tsmiBalanceTrimestral.Size" type="System.Drawing.Size, System.Drawing">
+    <value>482, 34</value>
+  </data>
+  <data name="tsbNuevoProducto.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAgxJREFUSEutlM+LzWEUxj8xFE3KAiuhmVIUdhYsGBELNhphIVE2lB0bFhT5MUrJ
+        r6zYWGgsUFJEhOzsEGXjD7Cx12d6br3zzv1+3XvNU6fOPed5znu/533Pgf6wMzaruAVcA44Bz2P6xm7W
+        5EHwGtgKnAcWxvSNmRsYP4C3wJM6UcCcHLl94yhwBtgNjADbgFPADmBzOAeAs8CRSvtPLAZuA/fShpfA
+        deAnsBeYALYkJ0eump5xNeLhhgNexEqOmr7gZ1vYF7Mc2JTL3Q5cBC4B+4FXg7RIXAb21cEukONhPWMu
+        MAb8Ab4Av2pCAXNy5KpR24h5GZ6v+UfrE7e/54A3wGhM31hnDuSqUWsNa83ABeBKXsWHXKpP8ziwB1gN
+        fIzpGzMnR64atdaw1jT4rh8Xv+cAG3OZ74CHudB1MX1j5uTIVdPBZDErLMq/WloQaqwCTgLfY/rGmrAk
+        X2TtqWl9BqypWRVWAr9j+m2w1tPUZgjYBdwHPgOngRW1InvHXmvd9pMatdawlmvd2tPgZzmpjzJkJ9K6
+        g5mLwzFfjDFzcuSqUWuNRpTr1/4dyqd+ypruHLAgMVsrZ6rXXWrMQGuyOKANrTVak7NxwLf0tNsli7YD
+        1Ki1RiPc6ePAA+B9LtOB6QxRfcDavBxXty/LzbusyLdiflbzjQziXeBOTN+YOTly/xsbMjiafk/4C7FG
+        eohgliPFAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator15.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbConsultaMensual.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>1440, 822</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiSalir.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="&gt;&gt;tsbEditarParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsmiSobreAutor.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        4wAAAOMBD+bfpwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAL4SURBVFhHvZdZ
+        yE1RFMd/hswzT4YUMkSIjBnKTCTTgyczJWOIiELKgwcZEl6QISWJJ1GEPMiYORkflJKkPHnR//vWut/6
+        jnPuPT7u/de/u/Y+Z+/93+ustfa+UI0hwA3gM/CtjPwKPAXWAfVtbboDr4DB3lFmtAHOA5u8YzewyOwp
+        QEdgMdAemFkzroBVwN5/YD+gOfDaJzwLjDC7B9AMGAA0BnrXrFvAKGDeP7CDzSMBjWScA2YD3SrMt7bJ
+        KgH3gGsV5s8oYHj0cYWgwK8lQI1xwIScHA80sck6pbg4iz7mDwFa/CVwNCefA5OBBsCVFBdncUaWAO3q
+        uD10KGIXAAtD9DoOA1PNVlq1zUkvQCUFKAWVKqoTu8zuE567AHngFnA/J+fY+JICLgCTQlvf/GJoRw/U
+        BSUFPAZahbYK1LPQjh54YHmdh3NtfEkBR4Cloa1yHZ+X3QPDgF8W4ZfNHhmeRw88TNlpFlWOhaICVO/1
+        woqQ98usb2xCQF1RVIDuBoNqv1+F/sBts6MHbqZEexZn2fiiAt7Zbxo+2G/0QEvL8YGWZvJgu5D7na0A
+        ia1tzIt4Gv6NgPf2GwXoGJcXHgGnzUvKGKXxHhtzyShbfYWj3gUoz70U/0gpvU5/plKsC0wX4I2Nj+hp
+        Ivb7Tg2yDwInvcMF6JDQJMlDpxibAieA5WGBiHrJDoPi5i4wWg0X0BBYYpPlodwufPFgSuBQOICmJx/a
+        WvtkRAFrgc05KRdrzMfExC0sEHXD1jvbgDPAmMR7E817HLNgkVt08iV3msWuNpGCSpHuUGCqNO+wT9DX
+        LqOfwjvCBmC7jPnAKQuOjSk7zaImFnYCB8LE08z9ScTM0tVcwvWXoEqlBFwF1qfstBSHAnfMFhRY34En
+        dvbr+6sEq/AIOtSuAytr9FRDcbA6ZaelqIqp4qKodhGC7g9b7QjfYn2+eOFPyf9EUoSOXRfZq9yLO3R/
+        kIike31xeaTsSIqo6OIO/xxrKuH2LEiEjnWldiZ+A3jnMIENqYdPAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="tsbBuscarAlbaranXNumero.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAA1FJREFUWEetl89vVVUQx7+fDSgUqwugG6AUjKVCUMGEDYnGkGh0wa8aXTYGlV/V
+        xB8bF5QYfulGExVq0L1GCD+kWlBLDCxsQkx0oWv/EvN9mfcy97z7+l77+k3m3nNm7syZe86cOXOk3jEo
+        6SBwEbgV9DPwfbzd/0rSAUkPl8r9YCvwpQeQdMz98oMAkkYknUzObCg/WgweAj4GfpD0dCnsAbuBq8A5
+        SStKYTdsBH6J6ewX42FrSymow05J7wL/SPpI0pt90IvJ7iZgTtJY4rUD+MkeS3o93ksm4D9Jk8n8+nBi
+        OPEqWAn8lfqrJD3jWEi8nhGB+LmkdxJ7C3Cn1iZwGvgzuo8Av0UQ3rZzknYAFzJJeqIw00LsGsKJPBMH
+        gLOp38DjwJVQMl6Q9J4bwJnYBesl7Ys4eT7a22KreQtWkGy1OQFcrywF8IWnOyk9BtyV9D7wayQWy6cl
+        rYnZmm5SLFcFyVZ0K048BVxqCgedyeKrrPRo/OmaxOsZwL0iMF8FZiSdCrnHbDh+WNLbwcwO9Iu9NVvz
+        LeB+yD3meHP6R81ZZgdqkcYYBT4zY7YZRAs4cMTZzFsoaA54kPpum9fsO/O9URoxiuCc8dPrUgorAH6P
+        ADoZNAV8k+RuTyX5ZOi0IY8B/FgyOjngnfBSogng6yR3eyJ/EzptaBsvlqBNmFHDH4lT8mVTtH0Ut1Cj
+        00DhwKwfzs9twowavh3w0h03RXspDsz54QNowSCs4a8D5lPQzUtamz+o0Wkg8VtB6PVrHJM9KPWMTjqJ
+        P9bMhq9JOloIK+jEXwiddBLf5Z0zpAbixOuqBHwbReinkjZL2l/Q9lKnRLLlXDHQZF6OGq6bkh31QeU8
+        /mRNqt1T6pQI/rNxiLXg4/h6FyW//wXOA39IeiWi/zngO0lDdTolzAeulbvGgk9SQVJBypY+M3a1Kdcg
+        Z9gMj1FXkBguw/+OtS3xYcyQ178XuiHpg9JI5A+Xfa6wajEUmbGyp5cJzh227cpqQbj2c+G4qRT0geGw
+        uaMUdIJn4uYyXUwOha2uf17C6+Rj1xHuQnSxcN13LYrajmveC3yh8OW0efh0upwalp3w+RJpti6glwxn
+        LReWvp7PBs0E+Xruvm/ETq+rS+VO+B/zRcQN//+PAAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="&gt;&gt;tsbBuscarAlbaranXNumero.Name" xml:space="preserve">
+    <value>tsbBuscarAlbaranXNumero</value>
+  </data>
+  <data name="idDataGridViewTextBoxColumn2.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;BarraMenu.Name" xml:space="preserve">
+    <value>BarraMenu</value>
+  </data>
+  <data name="&gt;&gt;rendimientoDataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;apellido1DataGridViewTextBoxColumn.Name" xml:space="preserve">
+    <value>apellido1DataGridViewTextBoxColumn</value>
+  </data>
+  <data name="ListaClientes.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="tsbNuevoCliente.ToolTipText" xml:space="preserve">
+    <value>Registrar Nuevo Cliente</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultarFacturaParaEditar.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="tsbBalanceMensual.ToolTipText" xml:space="preserve">
+    <value>Consultar Balance de un Mes en concreto...</value>
+  </data>
+  <data name="tsmiBalanceTrimestral.Text" xml:space="preserve">
+    <value>Visualizar Balance Trimestral</value>
+  </data>
+  <data name="tsbInfoAyuda.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="&gt;&gt;colEliminarCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="BarraMenu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="&gt;&gt;nombreDataGridViewTextBoxColumn1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dgvClientes.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiProductos.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="telefonoDataGridViewTextBoxColumn.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
+  <data name="tsmiInformacionAyuda.Size" type="System.Drawing.Size, System.Drawing">
+    <value>408, 34</value>
+  </data>
+  <data name="&gt;&gt;tsbNuevoCliente.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PanelPestañas.Name" xml:space="preserve">
+    <value>PanelPestañas</value>
+  </data>
+  <data name="&gt;&gt;tsbVisualizarParte.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;facturaciónesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsbBalanceTrimestral.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="dgvListaTrabajadores.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;tsbSobreAutor.Name" xml:space="preserve">
+    <value>tsbSobreAutor</value>
+  </data>
+  <data name="ListaTrabajadores.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 5, 4, 5</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator11.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="nifDataGridViewTextBoxColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;telefonoDataGridViewTextBoxColumn1.Name" xml:space="preserve">
+    <value>telefonoDataGridViewTextBoxColumn1</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator8.Name" xml:space="preserve">
+    <value>toolStripSeparator8</value>
+  </data>
+  <data name="&gt;&gt;tsmiNuevoProducto.Name" xml:space="preserve">
+    <value>tsmiNuevoProducto</value>
+  </data>
+  <data name="toolStripSeparator5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 33</value>
+  </data>
+  <data name="&gt;&gt;tsbConectarDB.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tsmiConsultarFacturaParaEditar.Name" xml:space="preserve">
+    <value>tsmiConsultarFacturaParaEditar</value>
+  </data>
+  <data name="&gt;&gt;dgvListaProductos.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="nombreDataGridViewTextBoxColumn2.HeaderText" xml:space="preserve">
+    <value>Producto</value>
+  </data>
+  <data name="tsmiInicio.Text" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+  <data name="BarraMenu.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tsbNuevoCliente.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAW
+        JQAAFiUBSVIk8AAAAYRJREFUSEvN1bFrVEEQx/GPkUQDhkQEO42IYGERkGCnhCBEUEELQSKCKDYqgqQR
+        C9FGQwgKdkK0EezEQqsYUYn6d9gK1hZpDAMbWIZ3572cSL7w45bfzM69fbtvli3CNpzAnaLjxfsnjOMj
+        nuBsUYxXsD8nt2UE33AkB4oXscjZNPdwMZsVl3A3m22I17AjmxURi5xN8ykbDfSS05H32J3Nij14l802
+        XMb9bFY8wGw22zCAt7iaA7iGNyWnL4bwGKt4WvQVjzCYk/thJ44WxbhvduECFvC8g2J/TuWJvXAF3zGH
+        YzjYoEOYLq2jFQ/xrMX7jT2KVcRBmMzBzGm8yGYXJvADfyq9xnBO3OALxrLZgShSF79ZjRdzcnAYL7PZ
+        hXPpyaeq8e+mHnYet7PZhRulWMw5WVpK/C4Vf2+ecKacml6JG67TCn423XjRuD63OD3RIj5URTeePBT7
+        0Uh8WMulgcVyu2kfRvEKa6XwL9zKRTNxB1/H/F80U82JPzqA7ZX3f1gHoypSkYV/30cAAAAASUVORK5C
+        YII=
+</value>
+  </data>
+  <data name="$this.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>2862, 1607</value>
+  </data>
+  <data name="tsbConectarDB.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <data name="&gt;&gt;apellido2DataGridViewTextBoxColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="toolStripSeparator12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>479, 6</value>
+  </data>
+  <data name="tsmiInicio.Size" type="System.Drawing.Size, System.Drawing">
+    <value>70, 29</value>
+  </data>
+  <data name="tsbBalanceAnual.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 28</value>
+  </data>
+  <metadata name="BarraBotones.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>132, 17</value>
+  </metadata>
+  <metadata name="colEliminarProducto.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colModCliente.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colModProducto.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="clienteBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>256, 17</value>
+  </metadata>
+  <metadata name="colEliminarTrabajador.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colEliminarCliente.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="trabajadorBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>422, 17</value>
+  </metadata>
+  <metadata name="BarraBotones.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Language" type="System.Globalization.CultureInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>es-ES</value>
+  </metadata>
+  <metadata name="productoBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>607, 17</value>
+  </metadata>
+  <metadata name="colModTrabajador.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="BarraMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
 </root>
